@@ -51,7 +51,7 @@ Master UPS operations, battery testing, and load-bank procedures.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-operations-load-testing)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

@@ -202,7 +202,7 @@ November 8, 2026
 
 ### Data Center Commissioning Test Scripts: What Project Leads Should Review Before Witness Testing
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

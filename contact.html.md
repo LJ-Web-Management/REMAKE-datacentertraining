@@ -36,9 +36,9 @@ Data Center Training (datacentertraining.us) is a specialty training division of
 
 Browse the catalog, compare bundles, or take the career quiz to get a recommended track.
 
-- [Browse All Courses](https://datacentertraining.us/courses.html)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
-- [Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+- [All courses](https://datacentertraining.us/courses.html)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
+- [Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
 
 ---
 

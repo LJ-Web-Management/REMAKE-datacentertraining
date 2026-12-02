@@ -51,7 +51,7 @@ Understand how a facility's building envelope drives cooling load and energy cos
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-envelope-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

@@ -166,7 +166,7 @@ November 25, 2026
 
 ### Data Center Duty-Standby Pump Rotation: What Facilities Teams Should Verify Before Changing Lead Equipment
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

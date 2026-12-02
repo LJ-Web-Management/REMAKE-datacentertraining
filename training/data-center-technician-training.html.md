@@ -43,7 +43,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Server Room Ergonomics and Manual Handling Training](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html)
 
@@ -56,7 +56,7 @@ Safe lifting and ergonomic practices for server room and data hall work.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=server-room-ergonomics-manual-handling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
 
 ### [Data Center Raised Floor and Confined Space Awareness Training](https://datacentertraining.us/courses/data-center-raised-floor-confined-space.html)
 
@@ -69,7 +69,7 @@ Confined space awareness and safe practices for working under a raised floor.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-raised-floor-confined-space)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
 
 ### [UPS Systems Fundamentals](https://datacentertraining.us/courses/ups-systems-fundamentals.html)
 
@@ -82,7 +82,7 @@ Foundational UPS theory to complement hands-on operations and load testing.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
 
 ### [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html)
 
@@ -95,7 +95,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 ### [Facility Management Fundamentals](https://datacentertraining.us/courses/facility-management-fundamentals.html)
 
@@ -108,7 +108,7 @@ Core facility management principles for teams running critical infrastructure.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-management-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -121,7 +121,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 Save 52% with the bundle
 
@@ -129,8 +129,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## What should data center technician training cover?
 
@@ -167,7 +167,7 @@ After that, keep training current. Refresh safety training on your employer's sc
 
 **Want this as a plan for your role?** Choose your job, experience, and time budget to get a course list.
 
-[Open the Plan Builder](https://datacentertraining.us/tools/training-plan-builder.html)
+[Open the plan builder](https://datacentertraining.us/tools/training-plan-builder.html)
 
 ## Online vs. classroom vs. employer training programs
 
@@ -242,7 +242,7 @@ No. Online courses build knowledge and safety awareness. Your employer still has
 
 What the job involves, the skills employers look for, and how to start.
 
-See the role →
+See the role
 
 [Training](https://datacentertraining.us/training/data-center-safety-training.html)
 
@@ -250,7 +250,7 @@ See the role →
 
 The safety topics every person with floor access should cover.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/entry-level-data-center-jobs.html)
 
@@ -258,7 +258,7 @@ Read the guide →
 
 Roles that hire without data center experience, and how to land one.
 
-Explore jobs →
+Explore jobs
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -266,7 +266,7 @@ Explore jobs →
 
 Utility, generators, UPS, and PDUs, from the grid to the rack.
 
-Read the guide →
+Read the guide
 
 This guide is general educational information, not legal, safety, or compliance advice. Your employer decides who is trained and qualified for each task at your site. Follow your site's procedures and the equipment manufacturer's instructions.
 
@@ -274,8 +274,8 @@ This guide is general educational information, not legal, safety, or compliance 
 
 Begin with week-one safety, build your fundamentals, and train a whole team with one order and volume pricing.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

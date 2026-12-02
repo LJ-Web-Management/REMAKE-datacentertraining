@@ -1408,3 +1408,221 @@ body { overflow-wrap: break-word; }
       radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,0.14), rgba(0,0,0,0)) right center / 12px 100% no-repeat scroll;
   }
 }
+
+/* ════════════════════════════════════════════════════════════════
+   Remake: the unslop layer
+   Applied last so it wins. Sources: felipebasurto/unslop-ui,
+   brenoguerradsgn/senior-eye, bogdanptr/unslop. What it does:
+   - Type: IBM Plex, light display weights, no negative tracking under 24px,
+     no letter-spaced uppercase labels, no small bold (max 500 under 24px).
+   - No eyebrows, pulsing dots, or badges that show no state.
+   - Headings align with the content under them (left), never centered.
+   - Heroes and CTA bands are flat: page ground or solid ink, no gradients,
+     no blurred orbs, no gradient text.
+   - Icons in tinted tiles removed; link grids are ruled lists.
+   - Buttons: one filled style, soft-square, 150ms on named properties,
+     no lift. Bordered things change their border on hover.
+   - Colored edge stripes removed (callouts, answer boxes, compare cards).
+   ════════════════════════════════════════════════════════════════ */
+
+body { font-size: 16px; line-height: 1.55; color: var(--text-body); font-feature-settings: "ss02"; }
+h1, h2, h3, h4 { color: var(--text); text-wrap: balance; }
+b, strong { font-weight: 600; }
+::selection { background: var(--accent); color: var(--surface); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ── Labels: no eyebrows, no shouting ── */
+.section-head .eyebrow, .hero .eyebrow, .hub-hero .eyebrow, .eyebrow .dot { display: none; }
+.eyebrow { text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 500; }
+.nav-menu-label, .nav-feature-kicker, .footer-col h3, .topic-card-kicker, .guide-toc-title,
+.key-takeaways-title, .bundle-offer-kicker, .quiz-q-num, .quiz-review-title,
+.career-result > .career-result-match, .tool-panel-title, .search-section-label,
+.search-hit-type, .compare-card-label, .role-picker-result-tag, .course-hero-eyebrow {
+  text-transform: none; letter-spacing: 0; font-weight: 500;
+}
+.nav-menu-label, .footer-col h3, .search-section-label { font-size: 13px; color: var(--text-3); }
+.topic-card-kicker, .course-hero-eyebrow { font-size: 14px; color: var(--accent-link); }
+.hero-card-badge, .bundle-card-badge { display: none; }
+.search-hit-type, .search-hit-type[data-type] { background: none; padding: 0; color: var(--text-3); font-size: 12px; }
+.role-picker-result-tag { background: none; padding: 0; font-size: 14px; }
+
+/* ── Section heads: left, aligned with what follows ── */
+.section { padding: clamp(48px, 7vw, 96px) 0; }
+.section + .section-alt, .section-alt + .section { border-top: 1px solid var(--hairline); }
+.section-alt { background: var(--bg); }
+.section-head { margin: 0 0 clamp(24px, 4vw, 40px); max-width: 64ch; text-align: left; }
+.section-head h1, .section-head h2 {
+  margin-top: 0; font-size: clamp(26px, 3.2vw, 36px); font-weight: 400; letter-spacing: -0.01em; line-height: 1.15;
+}
+.section-head p { margin-top: 12px; font-size: 17px; color: var(--text-2); line-height: 1.55; }
+.cta-row { justify-content: flex-start; }
+
+/* ── Heroes: page ground, ink type, left aligned ── */
+.hero, .hub-hero {
+  background: var(--bg); color: var(--text); border-bottom: 1px solid var(--hairline);
+  padding: clamp(48px, 8vw, 96px) 0 clamp(40px, 6vw, 72px); text-align: left;
+}
+.hero-inner { align-items: start; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 96px); }
+.hero h1, .hub-hero h1 {
+  margin: 0; max-width: 18ch; color: var(--text);
+  font-size: clamp(36px, 5.4vw, 64px); font-weight: 300; letter-spacing: -0.02em; line-height: 1.04;
+}
+.hero h1 .accent-text, .hub-hero h1 .accent-text { display: inline; color: inherit; margin: 0; }
+.hero p.lede, .hub-hero .lede {
+  margin: 24px 0 0; max-width: 60ch; color: var(--text-2); font-size: clamp(17px, 1.6vw, 19px); line-height: 1.55;
+}
+.hero p.lede strong { font-weight: 500; color: var(--text); }
+.hero-ctas, .hub-hero .hero-ctas { justify-content: flex-start; margin-top: 32px; }
+.hub-hero .breadcrumb { justify-content: flex-start; color: var(--text-3); }
+.hub-hero .breadcrumb a { color: var(--text-2); }
+.hub-hero .breadcrumb span[aria-current] { color: var(--text); }
+.hub-hero h1, .hub-hero .lede { margin-left: 0; margin-right: 0; }
+
+/* Facts under the hero: a quiet line of figures, not a metric strip. */
+.hero-meta, .hub-hero .hero-meta { justify-content: flex-start; gap: 8px 32px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hairline); }
+.hero-meta li { font-size: 14px; color: var(--text-3); }
+.hero-meta strong { display: inline; color: var(--text); font-size: 14px; font-weight: 500; margin-right: 4px; font-variant-numeric: tabular-nums; }
+.hero-links { color: var(--text-3); font-size: 14px; gap: 4px 20px; }
+.hero-links a { color: var(--text); font-weight: 400; border-bottom: 1px solid var(--field); }
+.hero-links a:hover { border-bottom-color: var(--text); }
+
+/* The course snapshot: a fill step, no shadow, no badge. */
+.hero-card { background: var(--surface); box-shadow: none; border-radius: var(--r-card); padding: 24px; border: 1px solid var(--hairline); }
+.hero-card-title { font-size: 17px; font-weight: 500; }
+.hero-card-sub { font-size: 14px; }
+.hero-card-course-name { font-size: 14px; font-weight: 400; }
+.hero-card-course-hours { font-size: 14px; font-weight: 400; color: var(--text-3); font-family: var(--mono); }
+.hero-card-course:hover { margin: 0; padding: 11px 2px; border-radius: 0; background: none; }
+.hero-card-course:hover .hero-card-course-name { color: var(--accent-link); text-decoration: underline; text-underline-offset: 3px; }
+.hero-card-more { text-align: left; font-weight: 500; font-size: 14px; }
+
+/* ── Standards strip: a sentence with links, not floating pills ── */
+.trust-strip { background: var(--bg); padding: 20px 0; }
+.trust-strip-inner { justify-content: flex-start; text-align: left; gap: 8px 16px; font-weight: 400; font-size: 14px; }
+.trust-badges { justify-content: flex-start; gap: 4px 20px; }
+.badge, .badge:hover {
+  background: none; border: 0; box-shadow: none; transform: none; padding: 0; border-radius: 0;
+  font-size: 14px; font-weight: 400; color: var(--text); font-family: var(--mono);
+  text-decoration: underline; text-decoration-color: var(--field); text-underline-offset: 3px;
+}
+.badge:hover { color: var(--accent-link); text-decoration-color: currentColor; }
+
+/* ── Buttons ── */
+.btn {
+  height: 40px; padding: 0 20px; border-radius: var(--r-pill); font-size: 15px; font-weight: 500; letter-spacing: 0;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease; box-shadow: none;
+}
+.btn-lg { height: 48px; padding: 0 24px; font-size: 16px; }
+.btn-sm { height: 32px; padding: 0 12px; font-size: 14px; }
+.btn:hover, .btn-primary:hover, .btn-secondary:hover, .btn-dark:hover, .btn-outline-light:hover { transform: none; box-shadow: none; }
+.btn-primary { background: var(--accent); color: #fafbf8; box-shadow: none; }
+.btn-primary:hover { background: var(--accent-link); }
+.btn-secondary { background: transparent; border: 1px solid var(--field); color: var(--text); box-shadow: none; }
+.btn-secondary:hover { background: var(--hover); border-color: var(--text-3); }
+.btn-dark { background: var(--text); color: var(--surface); }
+.btn-dark:hover { background: #0f1613; }
+.btn-outline-light { background: transparent; border: 1px solid rgba(250,251,248,0.35); color: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.btn-outline-light:hover { background: rgba(250,251,248,0.08); border-color: var(--surface); }
+/* On the light hero the outline button is ink on paper. */
+.hero .btn-outline-light, .hub-hero .btn-outline-light { border-color: var(--field); color: var(--text); }
+.hero .btn-outline-light:hover, .hub-hero .btn-outline-light:hover { background: var(--hover); border-color: var(--text-3); }
+.text-link { font-weight: 500; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(23,86,56,0.35); }
+.text-link:hover { text-decoration-color: currentColor; }
+@media (max-width: 600px) { .btn, .btn-lg { min-height: 48px; } }
+
+/* ── Link grids: ruled lists, no icon tiles ── */
+.topic-card-icon, .feature-icon { display: none; }
+.topic-card h2, .topic-card h3, .feature-card h3, a.feature-card h3 { font-size: 17px; font-weight: 500; letter-spacing: 0; }
+.topic-card p, .feature-card p { font-size: 15px; line-height: 1.55; color: var(--text-2); }
+.topic-card-cta { font-size: 14px; font-weight: 500; }
+.topic-card, a.feature-card { padding: 20px 0 24px; }
+div.feature-card h3 { margin-top: 0; }
+.feature-grid:has(> div.feature-card) { gap: 32px; }
+.topic-card-score { background: none; padding: 0; color: var(--accent-link); font-weight: 500; border-radius: 0; }
+
+/* ── Figures ── */
+.stat-value { font-weight: 300; letter-spacing: -0.02em; color: var(--text); background: none; -webkit-text-fill-color: currentColor; font-variant-numeric: tabular-nums; }
+.stat-label { font-size: 15px; color: var(--text-2); }
+.stat-tile { border-top: 1px solid var(--hairline); padding-top: 16px; }
+
+/* ── CTA band: solid ink, left aligned ── */
+.cta-block, .cta-section { background: var(--text); box-shadow: none; border-radius: var(--r-panel); text-align: left; }
+.cta-section { border-radius: 0; }
+.cta-block::before, .cta-block::after { content: none; }
+.cta-block h2 { font-weight: 400; font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.01em; color: var(--surface); max-width: 24ch; }
+.cta-block p { margin: 12px 0 0; max-width: 60ch; color: rgba(250,251,248,0.75); font-size: 17px; }
+.cta-block .hero-ctas { justify-content: flex-start; }
+.cta-block .btn-primary { background: var(--surface); color: var(--text); }
+.cta-block .btn-primary:hover { background: #e3e6e0; }
+.glass-chip { color: var(--surface); }
+.glass-chip:hover { background: rgba(250,251,248,0.08); border-color: var(--surface); }
+
+/* ── Nav ── */
+.glass-nav { background: var(--bg); box-shadow: none; }
+html.nav-hidden .glass-nav { box-shadow: none; }
+.main-nav a.nav-feature, .main-nav a.nav-feature:hover { background: var(--text); box-shadow: none; transform: none; }
+.nav-feature-title { font-weight: 500; }
+.nav-feature-cta, .nav-link-title { font-weight: 500; }
+.nav-menu { box-shadow: var(--sh-overlay); }
+
+/* ── Course pages, bundles, panels ── */
+.course-hero-eyebrow { background: none; padding: 0; border-radius: 0; margin-bottom: 12px; }
+.course-hero h1 { font-weight: 400; letter-spacing: -0.015em; line-height: 1.1; font-size: clamp(30px, 4.2vw, 48px); }
+.bundle-card { box-shadow: none; border: 1px solid var(--hairline); border-radius: var(--r-card); background: var(--surface); }
+.bundle-card-featured { background: var(--text); box-shadow: none; border-color: var(--text); }
+.bundle-card h2, .bundle-card h3 { font-weight: 500; }
+.bundle-card-hours, .bundle-card-featured .bundle-card-hours { font-weight: 400; }
+.bundle-card-featured .btn-primary { background: var(--surface); color: var(--text); }
+.bundle-card-course-count, .bundle-card-savings { border-radius: var(--r-chip); font-weight: 500; }
+.role-picker-btn:hover { transform: none; box-shadow: none; border-color: var(--text-3); }
+.role-picker-btn.active { box-shadow: none; }
+.role-picker-result { box-shadow: none; border: 1px solid var(--hairline); }
+
+/* ── No colored edge stripes ── */
+.answer-box { border-left: 0; padding: 0; font-size: 18px; color: var(--text); }
+.callout { border-left: 0; padding: 16px 20px; background: var(--hover); border-radius: var(--r-card); }
+.compare-card { border-top: 1px solid var(--hairline); }
+.guide-toc .guide-toc-cta:hover { background: none; color: var(--accent-link); }
+
+/* ── Quizzes and tools: no gradient numbers, no heavy weights ── */
+.quiz-score { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: var(--text); font-weight: 300; letter-spacing: -0.02em; }
+.tool-result-main { font-weight: 300; letter-spacing: -0.02em; }
+.tool-stat-value { font-weight: 500; }
+.meter { background: var(--track); background-image: linear-gradient(to right, var(--live) 0 45%, #b8890c 45% 70%, var(--heat) 70% 100%); }
+.tool-rating, .tool-rating[data-level] { border-radius: var(--r-chip); font-weight: 500; }
+
+/* ── Small text never bolder than 500 ── */
+.faq-q, .panel .faq-q { font-weight: 500; letter-spacing: 0; }
+.catalog-subhead { font-weight: 500; letter-spacing: 0; }
+.search-hit-title, .hero-card-course-hours, .quiz-score-label { font-weight: 500; }
+.footer-col a, .site-footer { font-size: 14px; }
+
+/* Mono for codes, hours and standards */
+code, kbd, .nav-search-kbd, .search-kbd { font-family: var(--mono); }
+
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; text-align: left; }
+  .hero-copy { text-align: left; align-items: flex-start; }
+  .hero-ctas, .hero-meta, .hero-links { justify-content: flex-start; }
+  .hero-card { max-width: none; margin: 0; }
+}
+@media (max-width: 600px) {
+  .hero-meta:has(> li:nth-child(4):last-child) { text-align: left; margin-left: 0; max-width: none; }
+  .badge { border-radius: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation: none !important; }
+}
+
+/* The brand mark in ink, so the page keeps one accent hue. */
+.logo-img, .footer-logo img, .site-footer img[src*="logo"] { filter: grayscale(1) brightness(0.32) contrast(1.2); }
+/* Long-form headings: medium weight, not bold. */
+main h2 { font-weight: 500; letter-spacing: -0.01em; }
+main h3 { font-weight: 500; }
+/* Narrow reading columns line up with the page grid instead of floating centered. */
+@media (min-width: 900px) {
+  .section > .container-read { max-width: var(--max-grid); }
+  .section > .container-read > * { max-width: var(--max-read); }
+}
+.hero-card-title, .hero-card-sub { text-align: left; }
+.prose h2, .guide-body h2, .legal-page h2 { font-weight: 500; }

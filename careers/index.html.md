@@ -4,7 +4,7 @@ Data Center Careers
 
 Video calls, bank transfers, and AI answers all run through buildings full of switchgear, chillers, and servers that someone has to keep running. Here is what those jobs look like, how careers grow, and which training helps you get started.
 
-- [Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+- [Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
 - [Explore Job Roles](https://datacentertraining.us/careers/data-center-jobs.html)
 
 Why Data Centers
@@ -41,37 +41,37 @@ Data centers need far more than IT people. Most jobs fall into one of these fami
 
 Critical facilities technicians and electricians who keep switchgear, UPS systems, and generators ready for the next outage.
 
-See the roles →
+See the roles
 
 ### [Mechanical, Cooling & Controls](https://datacentertraining.us/careers/data-center-jobs.html#hvac-technician)
 
 HVAC and controls technicians who run chillers, CRAH units, and the building management system.
 
-See the roles →
+See the roles
 
 ### [IT & Network](https://datacentertraining.us/careers/data-center-jobs.html#data-center-technician)
 
 Data center and NOC technicians who install servers, run fiber, and watch every alarm on the floor.
 
-See the roles →
+See the roles
 
 ### [Operations & Management](https://datacentertraining.us/careers/data-center-jobs.html#facility-manager)
 
 Facility managers, operations managers, and capacity planners who own uptime, budgets, and growth.
 
-See the roles →
+See the roles
 
 ### [Engineering, Design & Construction](https://datacentertraining.us/careers/data-center-jobs.html#design-engineer)
 
 Design engineers, commissioning agents, and the construction trades who build and prove new capacity.
 
-See the roles →
+See the roles
 
 ### [Security, Compliance & Safety](https://datacentertraining.us/careers/data-center-jobs.html#security-officer)
 
 Security officers, compliance specialists, and EHS managers who protect people, equipment, and data.
 
-See the roles →
+See the roles
 
 Career Ladder
 
@@ -176,7 +176,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -189,7 +189,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -202,7 +202,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -215,7 +215,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -228,7 +228,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [Tier Infrastructure Fundamentals](https://datacentertraining.us/courses/tier-infrastructure-fundamentals.html)
 
@@ -241,7 +241,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 Save 52% with the bundle
 
@@ -249,8 +249,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Career Library
 
@@ -262,25 +262,25 @@ Practical guides for every stage, from choosing a role to your first week on sit
 
 What the job is, what it takes, and how to become one.
 
-Read the guide →
+Read the guide
 
 ### [Entry-Level Data Center Jobs](https://datacentertraining.us/careers/entry-level-data-center-jobs.html)
 
 The roles that hire people without data center experience.
 
-See the jobs →
+See the jobs
 
 ### [Data Center Salary Guide](https://datacentertraining.us/careers/data-center-technician-salary.html)
 
 What federal pay data shows for comparable occupations.
 
-See the pay data →
+See the pay data
 
 ### [Data Center Jobs by Location](https://datacentertraining.us/careers/data-center-jobs-by-location.html)
 
 Where the big data center markets are and how to find local openings.
 
-Find jobs near you →
+Find jobs near you
 
 Roles
 
@@ -353,9 +353,9 @@ Common entry points are data center technician roles for people with IT support 
 
 Find the role that fits you, then learn the systems, safety practices, and vocabulary employers expect, at your own pace.
 
-- [Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

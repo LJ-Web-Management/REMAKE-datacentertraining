@@ -51,7 +51,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

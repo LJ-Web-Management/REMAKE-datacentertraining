@@ -43,7 +43,7 @@ Understand the building automation systems that tie HVAC, power, and monitoring 
 $179.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-automation-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -56,7 +56,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html)
 
@@ -69,7 +69,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -82,7 +82,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 Save 42% with the bundle
 
@@ -90,8 +90,8 @@ Monitoring & Smart Facility Bundle
 
 4 courses · 22 hours · **$437.99** per seat, instead of ~~$756.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## What is the difference between BMS, EPMS, and DCIM?
 
@@ -143,7 +143,7 @@ Most integration trouble is mundane: inconsistent point names, wrong units or sc
 
 **Know your alarms from your trends?** Ten questions on data center operations and monitoring.
 
-[Take the Operations Quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
+[Take the operations quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
 
 ## How to build data center monitoring skills
 
@@ -203,7 +203,7 @@ New to the systems themselves? Read [data center BMS explained](https://datacent
 
 A step-by-step training path from week-one safety to specialization.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/critical-facilities-technician.html)
 
@@ -211,7 +211,7 @@ Read the guide →
 
 The role that lives in the BMS and EPMS on every shift.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-engineer.html)
 
@@ -219,7 +219,7 @@ See the role →
 
 Controls, electrical, mechanical, and operations engineering roles.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -227,7 +227,7 @@ See the role →
 
 Procedures, change control, maintenance, and incident response.
 
-Read the guide →
+Read the guide
 
 This guide is general educational information, not engineering, cybersecurity, or compliance advice. Follow your site's procedures, change control process, and the system manufacturer's instructions.
 
@@ -236,7 +236,7 @@ This guide is general educational information, not engineering, cybersecurity, o
 Our Monitoring & Smart Facility courses cover building automation, BMS and monitoring strategy, DCIM, and cabling for data center teams.
 
 - [See the Monitoring Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

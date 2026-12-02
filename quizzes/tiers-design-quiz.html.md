@@ -126,7 +126,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 ### [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html)
 
@@ -139,7 +139,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html)
 
@@ -152,7 +152,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -165,7 +165,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 Save 42% with the bundle
 
@@ -173,8 +173,8 @@ Design, Planning & Commissioning Bundle
 
 4 courses · 28 hours · **$586.99** per seat, instead of ~~$1,011.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Keep Going
 
@@ -184,19 +184,19 @@ Brush up with a guide, run the numbers, or read about commissioning.
 
 The guide behind this quiz: Tier I to IV and what certification means.
 
-Read the guide →
+Read the guide
 
 ### [Uptime Calculator](https://datacentertraining.us/tools/uptime-calculator.html)
 
 Turn an availability percentage into hours of downtime.
 
-Try the calculator →
+Try the calculator
 
 ### [Data Center Commissioning](https://datacentertraining.us/learn/data-center-commissioning.html)
 
 Levels 1 to 5, from factory tests to integrated systems testing.
 
-Read the guide →
+Read the guide
 
 ---
 

@@ -163,7 +163,7 @@ September 28, 2026
 
 ### How Facilities Managers Can Use PUE Trends to Separate Cooling Waste from IT Load Growth
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

@@ -138,7 +138,7 @@ Training helps most when it matches the target. A technician moving toward leade
 
 **Map out your next level.** Choose the role you want and get a course-by-course training plan.
 
-[Build My Training Plan](https://datacentertraining.us/tools/training-plan-builder.html)
+[Build my training plan](https://datacentertraining.us/tools/training-plan-builder.html)
 
 ## Courses for moving up
 
@@ -155,7 +155,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Incident Response & Troubleshooting](https://datacentertraining.us/courses/incident-response-troubleshooting.html)
 
@@ -168,7 +168,7 @@ Systematic troubleshooting and root-cause analysis to cut MTTR.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=incident-response-troubleshooting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -181,7 +181,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -194,7 +194,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -207,7 +207,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html)
 
@@ -220,7 +220,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 ### [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html)
 
@@ -233,7 +233,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 Save 52% with the bundle
 
@@ -241,8 +241,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -281,7 +281,7 @@ A technician does the hands-on work: installing, repairing, and maintaining equi
 
 Duties, a typical shift, requirements, and how to get hired.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-technician-salary.html)
 
@@ -289,7 +289,7 @@ Read the guide →
 
 BLS pay comparables, and what moves pay at each level.
 
-Read the pay guide →
+Read the pay guide
 
 [Careers](https://datacentertraining.us/careers/data-center-technician-resume.html)
 
@@ -297,7 +297,7 @@ Read the pay guide →
 
 An example resume and bullets that show progression.
 
-See the example →
+See the example
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -305,7 +305,7 @@ See the example →
 
 How procedures, maintenance, and change control keep sites running.
 
-Read the guide →
+Read the guide
 
 This guide is general career information, not employment advice. Level names, duties, and promotion criteria vary by employer. Hands-on electrical and mechanical work requires the qualifications your employer and jurisdiction set.
 
@@ -313,8 +313,8 @@ This guide is general career information, not employment advice. Level names, du
 
 Our self-paced courses cover operations, networking, power, cooling, and planning, so you can build the skills your next role asks for.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

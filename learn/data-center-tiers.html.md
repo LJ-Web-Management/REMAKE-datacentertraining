@@ -192,7 +192,7 @@ Notation and Tiers are related but not the same. Tier II is typically built with
 
 **Can you tell Tier III from Tier IV?** Ten questions on Tiers, redundancy, and design, with instant answers.
 
-[Take the Tiers & Design Quiz](https://datacentertraining.us/quizzes/tiers-design-quiz.html)
+[Take the Tiers and design quiz](https://datacentertraining.us/quizzes/tiers-design-quiz.html)
 
 ## Courses that go deeper
 
@@ -209,7 +209,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 ### [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html)
 
@@ -222,7 +222,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html)
 
@@ -235,7 +235,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -248,7 +248,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 ### [Disaster Recovery & Business Continuity](https://datacentertraining.us/courses/disaster-recovery-business-continuity.html)
 
@@ -261,7 +261,7 @@ Design resilient infrastructure and DR plans that survive real failures — not 
 $307.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=disaster-recovery-business-continuity)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
+- [Add to cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
 
 Save 42% with the bundle
 
@@ -269,8 +269,8 @@ Design, Planning & Commissioning Bundle
 
 4 courses · 28 hours · **$586.99** per seat, instead of ~~$1,011.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -302,7 +302,7 @@ The commonly cited figure is 99.982 percent availability, or about 1.6 hours of 
 
 UPS, generators, A/B feeds, and the redundancy behind every Tier.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-commissioning.html)
 
@@ -310,7 +310,7 @@ Read the guide →
 
 How Level 1 to Level 5 testing proves a design works.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#design-engineer)
 
@@ -318,7 +318,7 @@ Read the guide →
 
 What the role involves and the skills it takes.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/what-is-a-data-center.html)
 
@@ -326,7 +326,7 @@ See the role →
 
 New to the industry? Start with how a data center works.
 
-Read the guide →
+Read the guide
 
 This guide is general educational information, not engineering, legal, or compliance advice. Tier Certification is awarded only by Uptime Institute; consult Uptime Institute and the current standards for official requirements.
 
@@ -334,8 +334,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 Our Design, Planning & Commissioning courses cover Tier concepts, design fundamentals, commissioning, and capacity planning.
 
-- [See the Design Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the design bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

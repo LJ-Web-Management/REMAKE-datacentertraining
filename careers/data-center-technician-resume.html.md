@@ -123,7 +123,7 @@ Numbers help when they are true and you can explain them: ticket counts, ports c
 
 **Can you back up your resume in an interview?** Check your data center fundamentals in ten quick questions.
 
-[Take the Basics Quiz](https://datacentertraining.us/quizzes/data-center-basics-quiz.html)
+[Take the basics quiz](https://datacentertraining.us/quizzes/data-center-basics-quiz.html)
 
 ## How to show training on your resume
 
@@ -188,7 +188,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 ### [Data Center Electrical Safety Training](https://datacentertraining.us/courses/data-center-electrical-safety.html)
 
@@ -201,7 +201,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Server Room Ergonomics and Manual Handling Training](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html)
 
@@ -214,7 +214,7 @@ Safe lifting and ergonomic practices for server room and data hall work.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=server-room-ergonomics-manual-handling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
 
 ### [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html)
 
@@ -227,7 +227,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 ### [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html)
 
@@ -240,7 +240,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -253,7 +253,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 Save 52% with the bundle
 
@@ -261,8 +261,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -299,7 +299,7 @@ Many applications do not require one, but a short cover letter helps when you ar
 
 What the job involves and what employers ask for.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/entry-level-data-center-jobs.html)
 
@@ -307,7 +307,7 @@ Read the guide →
 
 The first roles people get hired into, and how to land one.
 
-See the roles →
+See the roles
 
 [Careers](https://datacentertraining.us/careers/data-center-certifications.html)
 
@@ -315,7 +315,7 @@ See the roles →
 
 Which credentials matter, and who offers them.
 
-Compare credentials →
+Compare credentials
 
 [Careers](https://datacentertraining.us/careers/interview-questions.html)
 
@@ -323,7 +323,7 @@ Compare credentials →
 
 Practice answers on safety, hardware, and scenarios.
 
-Start practicing →
+Start practicing
 
 This guide is general career information, not employment advice. The example resume is fictional. Only list experience, credentials, and training you actually have, and follow each employer's application instructions.
 
@@ -331,8 +331,8 @@ This guide is general career information, not employment advice. The example res
 
 Our self-paced courses cover cabling, safety, and operations, so you can list relevant training and speak the language in your interview.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

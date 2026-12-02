@@ -157,7 +157,7 @@ October 10, 2026
 
 ### Generator Fuel System Readiness: What Data Center Teams Should Verify Before a Load Test
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

@@ -176,7 +176,7 @@ September 29, 2026
 
 ### Emergency Power Off (EPO) Drill Readiness: What Data Center Operations Teams Should Verify Before Testing
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

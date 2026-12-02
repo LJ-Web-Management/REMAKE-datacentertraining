@@ -189,7 +189,7 @@ Operations is the longest phase: the building serves for decades while IT equipm
 
 **How well do you know the basics?** Ten questions on data center spaces, systems, and metrics, with instant answers.
 
-[Take the Basics Quiz](https://datacentertraining.us/quizzes/data-center-basics-quiz.html)
+[Take the basics quiz](https://datacentertraining.us/quizzes/data-center-basics-quiz.html)
 
 ## Who works in a data center
 
@@ -221,7 +221,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Facility Management Fundamentals](https://datacentertraining.us/courses/facility-management-fundamentals.html)
 
@@ -234,7 +234,7 @@ Core facility management principles for teams running critical infrastructure.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-management-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -247,7 +247,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Tier Infrastructure Fundamentals](https://datacentertraining.us/courses/tier-infrastructure-fundamentals.html)
 
@@ -260,7 +260,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -273,7 +273,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -286,7 +286,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 Save 52% with the bundle
 
@@ -294,8 +294,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -323,7 +323,7 @@ No. Many data center roles are filled by people with trade, military, or technic
 
 Follow power from the utility to the rack, through generators and UPS systems.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-cooling.html)
 
@@ -331,7 +331,7 @@ Read the guide →
 
 Every watt becomes heat. See how air and liquid systems remove it.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/how-to-get-into-data-centers.html)
 
@@ -339,7 +339,7 @@ Read the guide →
 
 Entry points, skills to build, and how people move up.
 
-Read the guide →
+Read the guide
 
 [Reference](https://datacentertraining.us/learn/glossary.html)
 
@@ -347,7 +347,7 @@ Read the guide →
 
 UPS, PDU, CRAH, PUE, and every other acronym in one place.
 
-Open the glossary →
+Open the glossary
 
 This guide is general educational information, not engineering, legal, or compliance advice. Facility designs, procedures, and requirements vary by site, owner, and jurisdiction.
 
@@ -355,8 +355,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 Our self-paced courses cover design, power, cooling, operations, safety, and security, so you can learn the whole facility or focus on one system.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

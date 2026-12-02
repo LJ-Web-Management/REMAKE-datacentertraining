@@ -74,15 +74,15 @@ Facility and IT planners, capacity managers and engineering leads responsible fo
 
 $149.99
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 - Certificate of completion on finish
 - Self-paced — start and stop anytime
 - Delivered by an IACET-accredited provider
 - Volume pricing available for teams
 
-This course is part of the **Design, Planning & Commissioning Bundle** (4 courses). Buy the bundle for $586.99 instead of $1,011.96 separately — [save $424.97 →](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
+This course is part of the **Design, Planning & Commissioning Bundle** (4 courses). Buy the bundle for $586.99 instead of $1,011.96 separately — [save $424.97](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
 
 ## Related Courses
 
@@ -116,9 +116,9 @@ $267.99
 
 Enroll online and pay by card, and learner logins arrive by email. For a bundle or purchase-order billing, send an enrollment request, or call or email us.
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
+- [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
 - [Call 1-866-429-6742](tel:18664296742)
-- [Email Us](mailto:info@hazwoper-osha.com)
+- [Email us](mailto:info@hazwoper-osha.com)
 
 ---
 

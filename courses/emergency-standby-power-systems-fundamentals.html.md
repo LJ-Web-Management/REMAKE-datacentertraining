@@ -78,15 +78,15 @@ OSHA's electrical standards in 29 CFR 1910 Subpart S apply, including 1910.308(b
 
 $149.99
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=emergency-standby-power-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
+- [Enroll](https://datacentertraining.us/checkout.html?item=emergency-standby-power-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
 
 - Certificate of completion on finish
 - Self-paced — start and stop anytime
 - Delivered by an IACET-accredited provider
 - Volume pricing available for teams
 
-This course is part of the **Power & Electrical Systems Bundle** (13 courses). Buy the bundle for $1,140.99 instead of $1,853.87 separately — [save $712.88 →](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+This course is part of the **Power & Electrical Systems Bundle** (13 courses). Buy the bundle for $1,140.99 instead of $1,853.87 separately — [save $712.88](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
 
 ## Related Courses
 
@@ -144,9 +144,9 @@ $149.99
 
 Enroll online and pay by card, and learner logins arrive by email. For a bundle or purchase-order billing, send an enrollment request, or call or email us.
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=emergency-standby-power-systems-fundamentals)
+- [Enroll](https://datacentertraining.us/checkout.html?item=emergency-standby-power-systems-fundamentals)
 - [Call 1-866-429-6742](tel:18664296742)
-- [Email Us](mailto:info@hazwoper-osha.com)
+- [Email us](mailto:info@hazwoper-osha.com)
 
 ---
 

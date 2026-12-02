@@ -68,7 +68,7 @@ In a data center, hospital, or other critical facility, maintenance work is itse
 
 **How well do you know operations?** Ten questions on operations and monitoring.
 
-[Take the Operations Quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
+[Take the operations quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
 
 ## Preventive maintenance and planning courses
 
@@ -85,7 +85,7 @@ Reduce emergency repairs with a structured preventive maintenance program.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=preventive-maintenance-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -98,7 +98,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Building Maintenance Fundamentals](https://datacentertraining.us/courses/building-maintenance-fundamentals.html)
 
@@ -111,7 +111,7 @@ Core building maintenance fundamentals for facilities teams supporting critical 
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-maintenance-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-maintenance-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-maintenance-fundamentals)
 
 ### [Generator Operations & Maintenance](https://datacentertraining.us/courses/generator-operations-maintenance.html)
 
@@ -124,7 +124,7 @@ Size, test, and maintain backup generators with confidence.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-operations-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
 
 ### [Roofing Systems Maintenance Fundamentals](https://datacentertraining.us/courses/roofing-systems-maintenance-fundamentals.html)
 
@@ -137,7 +137,7 @@ Preventive roofing maintenance to protect the facility below it.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=roofing-systems-maintenance-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=roofing-systems-maintenance-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=roofing-systems-maintenance-fundamentals)
 
 Save 42% with the bundle
 
@@ -145,8 +145,8 @@ Operations & Reliability Bundle
 
 10 courses · 44 hours · **$946.99** per seat, instead of ~~$1,633.90~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -184,7 +184,7 @@ Yes. Planning methods, scheduling, frequencies, and equipment fundamentals are w
 
 Build a program from asset list to KPIs.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/generator-training.html)
 
@@ -192,7 +192,7 @@ Read the guide →
 
 Standby generator operation and maintenance.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -200,7 +200,7 @@ See the training →
 
 MOPs, change control, and incidents.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/critical-facilities-technician.html)
 
@@ -208,7 +208,7 @@ Read the guide →
 
 The role that performs most PM work.
 
-See the role →
+See the role
 
 This page is general educational information. Follow the equipment manufacturer's instructions and your site's procedures for all maintenance work.
 
@@ -216,8 +216,8 @@ This page is general educational information. Follow the equipment manufacturer'
 
 Online preventive maintenance planning, mechanical, building, and generator maintenance courses with team seats and progress tracking.
 
-- [See the Operations Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the operations bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

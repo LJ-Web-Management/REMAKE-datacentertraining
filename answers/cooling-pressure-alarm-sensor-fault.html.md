@@ -51,7 +51,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

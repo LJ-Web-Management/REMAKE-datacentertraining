@@ -94,15 +94,15 @@ Auditors check that physical and logical controls exist and work as written: per
 
 $291.99
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 - Certificate of completion on finish
 - Self-paced — start and stop anytime
 - Delivered by an IACET-accredited provider
 - Volume pricing available for teams
 
-This course is part of the **Security & Compliance Bundle** (5 courses). Buy the bundle for $458.99 instead of $791.95 separately — [save $332.96 →](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
+This course is part of the **Security & Compliance Bundle** (5 courses). Buy the bundle for $458.99 instead of $791.95 separately — [save $332.96](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
 
 ## Related Courses
 
@@ -144,9 +144,9 @@ $99.99
 
 Enroll online and pay by card, and learner logins arrive by email. For a bundle or purchase-order billing, send an enrollment request, or call or email us.
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
+- [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
 - [Call 1-866-429-6742](tel:18664296742)
-- [Email Us](mailto:info@hazwoper-osha.com)
+- [Email us](mailto:info@hazwoper-osha.com)
 
 ---
 

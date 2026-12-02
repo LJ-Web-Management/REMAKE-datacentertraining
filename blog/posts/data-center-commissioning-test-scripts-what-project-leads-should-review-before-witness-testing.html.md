@@ -134,7 +134,7 @@ November 7, 2026
 
 ### Generator Control Panel Alarm Triage: What Data Center Technicians Should Verify Before Escalation
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

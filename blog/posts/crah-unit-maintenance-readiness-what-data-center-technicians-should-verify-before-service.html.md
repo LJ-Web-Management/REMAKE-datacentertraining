@@ -159,7 +159,7 @@ October 1, 2026
 
 ### ISO 27001 Physical Evidence: What Data Center Facility Managers Should Organize Before an Audit
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

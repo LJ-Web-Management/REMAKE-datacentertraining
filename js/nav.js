@@ -207,7 +207,7 @@ document.addEventListener('DOMContentLoaded', function () {
       document.body.appendChild(toast);
     }
     var cartLink = document.querySelector('.nav-cart');
-    toast.innerHTML = '<span>' + (n === 1 ? 'Course added to your cart.' : n + ' courses added to your cart.') + '</span><a href="' + (cartLink ? cartLink.getAttribute('href') : '/cart.html') + '">View cart &rarr;</a>';
+    toast.innerHTML = '<span>' + (n === 1 ? 'Course added to your cart.' : n + ' courses added to your cart.') + '</span><a href="' + (cartLink ? cartLink.getAttribute('href') : '/cart.html') + '">View cart</a>';
     toast.classList.add('show');
     clearTimeout(toast.timer);
     toast.timer = setTimeout(function () { toast.classList.remove('show'); }, 4000);

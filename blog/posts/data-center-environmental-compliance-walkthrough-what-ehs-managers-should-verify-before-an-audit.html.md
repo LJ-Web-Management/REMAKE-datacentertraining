@@ -152,7 +152,7 @@ October 16, 2026
 
 ### VRLA vs Lithium-Ion UPS Battery Maintenance: What Facility Managers Should Compare Before Standardizing
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

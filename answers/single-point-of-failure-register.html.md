@@ -51,7 +51,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

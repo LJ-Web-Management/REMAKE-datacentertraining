@@ -176,7 +176,7 @@ November 23, 2026
 
 ### Data Center Electrical Room Housekeeping: What Facility Managers Should Check Before a Safety Walk
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

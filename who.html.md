@@ -18,7 +18,7 @@ Electricians and power technicians working on utility interconnection, UPS syste
 
 All 13 courses, 45 hrs, in the **Power & Electrical Systems Bundle** for $1,140.99 — save $713.
 
-[See These Courses](https://datacentertraining.us/courses.html)
+[See these courses](https://datacentertraining.us/courses.html)
 
 Recommended
 
@@ -34,7 +34,7 @@ HVAC and facilities technicians who need both cooling design fundamentals and ha
 
 All 6 courses, 24 hrs, in the **Cooling & Facilities Efficiency Bundle** for $549.99 — save $399.
 
-[See These Courses](https://datacentertraining.us/courses.html)
+[See these courses](https://datacentertraining.us/courses.html)
 
 Recommended
 
@@ -50,7 +50,7 @@ Facility and operations managers who own uptime should complete this 10-course, 
 
 All 10 courses, 44 hrs, in the **Operations & Reliability Bundle** for $946.99 — save $687.
 
-[See These Courses](https://datacentertraining.us/courses.html)
+[See these courses](https://datacentertraining.us/courses.html)
 
 Recommended
 
@@ -66,7 +66,7 @@ Security and compliance leads building an audit-ready program should complete th
 
 All 5 courses, 19 hrs, in the **Security & Compliance Bundle** for $458.99 — save $333.
 
-[See These Courses](https://datacentertraining.us/courses.html)
+[See these courses](https://datacentertraining.us/courses.html)
 
 Recommended
 
@@ -81,7 +81,7 @@ Engineers and project leads taking a facility from design through launch should 
 
 All four courses, 28 hrs, in the **Design, Planning & Commissioning Bundle** for $586.99 — save $425.
 
-[See These Courses](https://datacentertraining.us/courses.html)
+[See these courses](https://datacentertraining.us/courses.html)
 
 Recommended
 
@@ -96,7 +96,7 @@ Teams building out monitoring, DCIM, building automation, and network cabling in
 
 All four courses, 22 hrs, in the **Monitoring & Smart Facility Bundle** for $437.99 — save $319.
 
-[See These Courses](https://datacentertraining.us/courses.html)
+[See these courses](https://datacentertraining.us/courses.html)
 
 Who It's For
 
@@ -130,8 +130,8 @@ Coordinate training across every role on the data center floor, from electrician
 
 Browse the full catalog or save with a role-based bundle.
 
-- [Browse All Courses →](https://datacentertraining.us/courses.html)
-- [See Bundles →](https://datacentertraining.us/bundles.html)
+- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See Bundles](https://datacentertraining.us/bundles.html)
 
 ---
 

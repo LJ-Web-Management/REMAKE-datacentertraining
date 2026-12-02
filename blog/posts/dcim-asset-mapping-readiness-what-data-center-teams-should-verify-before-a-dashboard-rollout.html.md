@@ -132,7 +132,7 @@ November 19, 2026
 
 ### Clean Agent Fire Suppression Readiness: What Data Center Teams Should Verify Before a Discharge Test
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

@@ -51,7 +51,7 @@ Practical security training for facility staff — access control, surveillance,
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=access-control-physical-security)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
+- [Add to cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

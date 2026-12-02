@@ -168,7 +168,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Tier Infrastructure Fundamentals](https://datacentertraining.us/courses/tier-infrastructure-fundamentals.html)
 
@@ -181,7 +181,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 ### [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html)
 
@@ -194,7 +194,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -207,7 +207,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -220,7 +220,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -233,7 +233,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 Save 42% with the bundle
 
@@ -241,8 +241,8 @@ Design, Planning & Commissioning Bundle
 
 4 courses · 28 hours · **$586.99** per seat, instead of ~~$1,011.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -283,7 +283,7 @@ Engineers who sign and seal design drawings need a Professional Engineer license
 
 The credentials people pursue, by role and issuer.
 
-Compare options →
+Compare options
 
 [Careers](https://datacentertraining.us/careers/data-center-electrician.html)
 
@@ -291,7 +291,7 @@ Compare options →
 
 The trade path into power systems and commissioning.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-facility-manager.html)
 
@@ -299,7 +299,7 @@ See the role →
 
 Where many engineers go next.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/data-center-commissioning.html)
 
@@ -307,7 +307,7 @@ See the role →
 
 Levels 1 to 5, from factory witness tests to IST.
 
-Read the guide →
+Read the guide
 
 This page is general career information, not legal, licensing, or employment advice. Pay figures are BLS national estimates for comparable occupations, not offers from any employer. Licensing rules are set by each state; certification details are set by each issuer.
 
@@ -315,8 +315,8 @@ This page is general career information, not legal, licensing, or employment adv
 
 Our Design, Planning & Commissioning courses cover design fundamentals, Tier concepts, capacity planning, and commissioning, the shared language of every data center engineering role.
 
-- [See the Design Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the design bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

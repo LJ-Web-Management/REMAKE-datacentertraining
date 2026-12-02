@@ -96,7 +96,7 @@ For the training side of all this, including who needs which skills, see [BMS an
 
 **Can you tell a trend from an alarm storm?** Ten questions on operations and monitoring.
 
-[Take the Operations Quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
+[Take the operations quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
 
 ## BMS, building automation, and DCIM courses
 
@@ -111,7 +111,7 @@ Understand the building automation systems that tie HVAC, power, and monitoring 
 $179.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-automation-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -124,7 +124,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html)
 
@@ -137,7 +137,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 Save 42% with the bundle
 
@@ -145,8 +145,8 @@ Monitoring & Smart Facility Bundle
 
 4 courses · 22 hours · **$437.99** per seat, instead of ~~$756.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -184,7 +184,7 @@ BACnet, defined by ANSI/ASHRAE Standard 135, is the most common building automat
 
 Who needs which monitoring skills, and alarm management.
 
-See the training →
+See the training
 
 [Training](https://datacentertraining.us/training/building-automation-training.html)
 
@@ -192,7 +192,7 @@ See the training →
 
 BAS courses, certifications, and a learning path.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/crah-units.html)
 
@@ -200,7 +200,7 @@ See the training →
 
 The white space cooling units the BMS watches most.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -208,9 +208,9 @@ Read the guide →
 
 Shifts, change control, maintenance, and incidents.
 
-Read the guide →
+Read the guide
 
-**Field answers:** short, sourced answers to BMS, DCIM, and monitoring questions, such as [How should BMS alarm priorities be set?](https://datacentertraining.us/answers/bms-alarm-priority-levels.html), [What controls apply to alarm shelving?](https://datacentertraining.us/answers/alarm-shelving-controls.html), [What makes a good BMS point naming convention?](https://datacentertraining.us/answers/bms-point-naming-convention.html). [See them all →](https://datacentertraining.us/answers/#monitoring)
+**Field answers:** short, sourced answers to BMS, DCIM, and monitoring questions, such as [How should BMS alarm priorities be set?](https://datacentertraining.us/answers/bms-alarm-priority-levels.html), [What controls apply to alarm shelving?](https://datacentertraining.us/answers/alarm-shelving-controls.html), [What makes a good BMS point naming convention?](https://datacentertraining.us/answers/bms-point-naming-convention.html). [See them all](https://datacentertraining.us/answers/#monitoring)
 
 This guide is general educational information, not engineering or cybersecurity advice. Follow your site's procedures, change control process, and the system manufacturer's instructions.
 
@@ -219,7 +219,7 @@ This guide is general educational information, not engineering or cybersecurity 
 Vendor-neutral courses on building automation, monitoring strategy, and DCIM for data center operators, controls technicians, and planners.
 
 - [See BMS & DCIM Training](https://datacentertraining.us/training/bms-dcim-training.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

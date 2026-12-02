@@ -48,7 +48,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center Electrical Safety Training](https://datacentertraining.us/courses/data-center-electrical-safety.html)
 
@@ -61,7 +61,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Power Distribution Systems Fundamentals](https://datacentertraining.us/courses/power-distribution-systems-fundamentals.html)
 
@@ -74,7 +74,7 @@ Core power distribution theory behind PDUs, panels, and branch circuits.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-distribution-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
 
 Save 38% with the bundle
 
@@ -82,8 +82,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Training is not authorization
 
@@ -180,7 +180,7 @@ Because arc flash training is part of NFPA 70E training, the same rule applies: 
 
 **Can you read an arc flash label?** Test yourself on boundaries, PPE, LOTO, and batteries.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## Frequently asked questions
 
@@ -221,7 +221,7 @@ It is the incident energy level associated with the onset of a second-degree bur
 
 Requirements, qualified persons, retraining, and documentation.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/lockout-tagout-training.html)
 
@@ -229,7 +229,7 @@ Read the page →
 
 How to establish an electrically safe work condition, step by step.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/data-center-safety-training.html)
 
@@ -237,7 +237,7 @@ Read the page →
 
 Every hazard category and the course that matches it.
 
-Read the page →
+Read the page
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -245,7 +245,7 @@ Read the page →
 
 The switchgear, UPS, and PDUs behind the arc flash labels.
 
-Read the guide →
+Read the guide
 
 This page is general educational information, not engineering, legal, or compliance advice. Follow your employer's electrical safety program, your site's arc flash study and labels, and the regulations that apply at your site. Data Center Training is not affiliated with OSHA, NFPA, or IEEE.
 
@@ -253,8 +253,8 @@ This page is general educational information, not engineering, legal, or complia
 
 Self-paced arc flash and electrical safety courses built around NFPA 70E and data center equipment, with a certificate of completion for every learner.
 
-- [See the Power Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the power bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

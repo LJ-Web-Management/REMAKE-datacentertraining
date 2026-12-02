@@ -111,7 +111,7 @@ A CDU holds a liquid-to-liquid heat exchanger, redundant pumps, filtration, an e
 
 **Sizing cooling for a dense row?** Convert IT kilowatts into BTU per hour and tons of cooling in seconds.
 
-[Try the Cooling Load Calculator](https://datacentertraining.us/tools/cooling-load-calculator.html)
+[Try the cooling load calculator](https://datacentertraining.us/tools/cooling-load-calculator.html)
 
 ## Living with liquid: water quality and leak detection
 
@@ -215,7 +215,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -228,7 +228,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -241,7 +241,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -254,7 +254,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html)
 
@@ -267,7 +267,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Energy Efficiency & PUE Optimization](https://datacentertraining.us/courses/energy-efficiency-pue-optimization.html)
 
@@ -280,7 +280,7 @@ Cut operating costs with a measurable PUE optimization roadmap.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=energy-efficiency-pue-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -293,7 +293,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 Save 52% with the bundle
 
@@ -301,8 +301,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -338,7 +338,7 @@ Higher-voltage DC distribution to AI racks raises shock and arc flash exposure a
 
 Chillers, CRAHs, and containment: the base liquid cooling builds on.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -346,7 +346,7 @@ Read the guide →
 
 Follow power from the utility to the rack.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/800-vdc-data-center-safety.html)
 
@@ -354,7 +354,7 @@ Read the guide →
 
 What high-voltage DC rack power changes for the people who maintain it.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-commissioning.html)
 
@@ -362,7 +362,7 @@ Read the guide →
 
 The levels of testing that prove a facility works before it goes live.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#hvac-technician)
 
@@ -370,7 +370,7 @@ Read the guide →
 
 The role liquid cooling is reshaping fastest.
 
-See the role →
+See the role
 
 This guide is general educational information, not engineering, legal, or compliance advice. Follow your site's procedures, the equipment manufacturers' instructions, and the codes adopted in your jurisdiction.
 
@@ -378,8 +378,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 The Complete Data Center Professional Bundle covers power, cooling, monitoring, design, and capacity planning: the full skill set AI-era facilities depend on.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

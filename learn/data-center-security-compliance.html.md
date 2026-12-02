@@ -123,7 +123,7 @@ On the walkthrough, auditors watch behavior as much as paperwork: whether people
 
 **Ready to check your knowledge?** Questions on access control, frameworks, and audit evidence.
 
-[Take the Security Quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
+[Take the security quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
 
 ## Environmental compliance basics
 
@@ -163,7 +163,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 ### [Access Control & Physical Security](https://datacentertraining.us/courses/access-control-physical-security.html)
 
@@ -176,7 +176,7 @@ Practical security training for facility staff — access control, surveillance,
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=access-control-physical-security)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
+- [Add to cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
 
 ### [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html)
 
@@ -189,7 +189,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 ### [Facility Environmental Compliance](https://datacentertraining.us/courses/facility-environmental-compliance.html)
 
@@ -202,7 +202,7 @@ Understand the environmental regulations that apply to your facility.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-environmental-compliance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -215,7 +215,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 Save 42% with the bundle
 
@@ -223,8 +223,8 @@ Security & Compliance Bundle
 
 5 courses · 19 hours · **$458.99** per seat, instead of ~~$791.95~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -252,7 +252,7 @@ Any technician who maintains, services, repairs, or disposes of equipment in a w
 
 How TIA-942, NFPA, OSHA, ASHRAE, and ISO fit together.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -260,7 +260,7 @@ Read the guide →
 
 Shifts, procedures, change control, and the records auditors sample.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#security-officer)
 
@@ -268,7 +268,7 @@ Read the guide →
 
 What the role involves and how to prepare for it.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#compliance-specialist)
 
@@ -276,9 +276,9 @@ See the role →
 
 The people who keep audits on track and evidence in order.
 
-See the role →
+See the role
 
-**Field answers:** short, sourced answers to security and compliance questions, such as [How do you find dormant badge access?](https://datacentertraining.us/answers/badge-access-review-dormant.html), [Who handles a door forced-open alarm?](https://datacentertraining.us/answers/door-forced-open-alarm.html), [How should camera blind spots be documented?](https://datacentertraining.us/answers/camera-coverage-blind-spots.html). [See them all →](https://datacentertraining.us/answers/#security)
+**Field answers:** short, sourced answers to security and compliance questions, such as [How do you find dormant badge access?](https://datacentertraining.us/answers/badge-access-review-dormant.html), [Who handles a door forced-open alarm?](https://datacentertraining.us/answers/door-forced-open-alarm.html), [How should camera blind spots be documented?](https://datacentertraining.us/answers/camera-coverage-blind-spots.html). [See them all](https://datacentertraining.us/answers/#security)
 
 This guide is general educational information, not legal, compliance, or engineering advice. Requirements depend on your contracts, the frameworks you are audited against, and the laws and codes in your jurisdiction.
 
@@ -286,8 +286,8 @@ This guide is general educational information, not legal, compliance, or enginee
 
 Our Security & Compliance courses cover access control, physical security, compliance frameworks, environmental programs, and fire suppression safety.
 
-- [See the Security Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the security bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

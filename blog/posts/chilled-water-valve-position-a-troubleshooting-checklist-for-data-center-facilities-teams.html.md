@@ -135,7 +135,7 @@ October 13, 2026
 
 ### Fiber Optic Pathway Readiness: What Data Center Facility Teams Should Verify Before a New Hall Goes Live
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

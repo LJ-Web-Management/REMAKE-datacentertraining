@@ -182,7 +182,7 @@ October 15, 2026
 
 ### Chilled Water Valve Position: A Troubleshooting Checklist for Data Center Facilities Teams
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

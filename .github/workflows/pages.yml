@@ -1,0 +1,61 @@
+name: Deploy remake to GitHub Pages
+
+# Publishes the static site to GitHub Pages. The site is served from a
+# project subpath (https://<owner>.github.io/<repo>/), so root-absolute URLs
+# ("/js/consent.js", "/search.html") are rewritten to include that subpath in
+# the deployed copy only. The source keeps root-relative URLs so it can go back
+# on its own domain unchanged.
+on:
+  push:
+    branches: [main, "claude/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Assemble the site for a project subpath
+        env:
+          BASE: /${{ github.event.repository.name }}
+        run: |
+          mkdir -p _site
+          tar --exclude=./.git --exclude=./.github --exclude=./_site \
+              --exclude=./scripts --exclude=./edge --exclude=./worker \
+              --exclude=./cli --exclude='./**/node_modules' -cf - . | tar -xf - -C _site
+          cd _site
+          rm -f CNAME
+          # HTML: href="/x", src="/x", action="/x" (but not protocol-relative "//")
+          find . -name '*.html' -print0 | xargs -0 sed -i -E \
+            "s#(href|src|action)=\"/([^/\"])#\1=\"${BASE}/\2#g; s#(href|src|action)=\"/\"#\1=\"${BASE}/\"#g"
+          # Scripts: string literals that start with a site path
+          sed -i -E \
+            "s#(['\"\`])/(js/|api/|search\.html|cart\.html|privacy\.html|courses\.html|learn/|course-request\.html)#\1${BASE}/\2#g" \
+            js/*.js
+          touch .nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

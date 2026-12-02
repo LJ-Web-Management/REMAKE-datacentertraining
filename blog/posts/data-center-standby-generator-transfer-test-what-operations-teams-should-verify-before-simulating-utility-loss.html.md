@@ -189,7 +189,7 @@ November 26, 2026
 
 ### Data Center Capacity Planning: What Facility Managers Should Validate Before Adding a New Rack Row
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

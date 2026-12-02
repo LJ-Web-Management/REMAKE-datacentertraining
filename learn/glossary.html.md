@@ -1030,7 +1030,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -1043,7 +1043,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -1056,7 +1056,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html)
 
@@ -1069,7 +1069,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Tier Infrastructure Fundamentals](https://datacentertraining.us/courses/tier-infrastructure-fundamentals.html)
 
@@ -1082,7 +1082,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 ### [Security & Compliance for Data Centers](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 
@@ -1095,7 +1095,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -1108,7 +1108,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 Save 52% with the bundle
 
@@ -1116,8 +1116,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Keep learning
 
@@ -1127,44 +1127,44 @@ See the terms in context, or test what you know.
 
 How the building, power, cooling, and network fit together.
 
-Read the guide →
+Read the guide
 
 ### [How Data Center Power Works](https://datacentertraining.us/learn/data-center-power.html)
 
 UPS, ATS, STS, PDU, and generators in one chain.
 
-Read the guide →
+Read the guide
 
 ### [How Data Center Cooling Works](https://datacentertraining.us/learn/data-center-cooling.html)
 
 CRAHs, chillers, containment, and economizers explained.
 
-Read the guide →
+Read the guide
 
 ### [Standards & Regulations](https://datacentertraining.us/learn/data-center-standards.html)
 
 TIA-942, NFPA, OSHA, ASHRAE, and ISO, sorted by topic.
 
-Read the guide →
+Read the guide
 
 ### [Data Center Basics Quiz](https://datacentertraining.us/quizzes/data-center-basics-quiz.html)
 
 Check how much of this vocabulary has stuck.
 
-Take the quiz →
+Take the quiz
 
 ### [Data Center Careers](https://datacentertraining.us/careers/)
 
 The roles that use these terms every shift.
 
-Explore careers →
+Explore careers
 
 ## Learn the Systems Behind the Terms
 
 The Complete Data Center Professional Bundle covers power, cooling, safety, security, design, and operations, with a certificate of completion for every course.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

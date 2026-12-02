@@ -44,7 +44,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -57,7 +57,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center UPS and Battery System Safety Training](https://datacentertraining.us/courses/data-center-ups-battery-safety.html)
 
@@ -70,7 +70,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 ### [Lithium-Ion Battery Thermal Runaway and Emergency Response Training](https://datacentertraining.us/courses/lithium-ion-thermal-runaway-emergency-response.html)
 
@@ -83,7 +83,7 @@ Recognize and respond to lithium-ion battery thermal runaway before it escalates
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=lithium-ion-thermal-runaway-emergency-response)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
+- [Add to cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
 
 ### [Data Center Emergency Power Off (EPO) Procedures Training](https://datacentertraining.us/courses/data-center-epo-procedures.html)
 
@@ -96,7 +96,7 @@ Safe activation and reset procedures for data center Emergency Power Off systems
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-epo-procedures)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -109,7 +109,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 ### [Data Center Raised Floor and Confined Space Awareness Training](https://datacentertraining.us/courses/data-center-raised-floor-confined-space.html)
 
@@ -122,7 +122,7 @@ Confined space awareness and safe practices for working under a raised floor.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-raised-floor-confined-space)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
 
 ### [Data Center Cooling System and Refrigerant Safety Training](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html)
 
@@ -135,7 +135,7 @@ Refrigerant handling and cooling system safety practices specific to data center
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-cooling-refrigerant-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
 
 Save 52% with the bundle
 
@@ -143,8 +143,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Online courses provide the knowledge. Equipment-specific instruction, hands-on practice, and the decision about who is qualified remain with the employer.
 
@@ -246,7 +246,7 @@ The free [Data Center Safety Checklist](https://datacentertraining.us/learn/data
 
 **How ready is your team?** Ten questions on arc flash, LOTO, batteries, and suppression.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## Frequently asked questions
 
@@ -289,7 +289,7 @@ The knowledge portion can. Online courses work well for hazard awareness, proced
 
 How each hazard shows up on the floor and how sites control it.
 
-Read the guide →
+Read the guide
 
 [Checklist](https://datacentertraining.us/learn/data-center-safety-checklist.html)
 
@@ -297,7 +297,7 @@ Read the guide →
 
 A free, printable walkthrough by area.
 
-Open the checklist →
+Open the checklist
 
 [Training](https://datacentertraining.us/training/nfpa-70e-training.html)
 
@@ -305,7 +305,7 @@ Open the checklist →
 
 Requirements, qualified persons, and retraining.
 
-Read the page →
+Read the page
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#ehs-manager)
 
@@ -313,7 +313,7 @@ Read the page →
 
 The role that runs safety programs at critical facilities.
 
-See the role →
+See the role
 
 This page is general educational information, not legal or compliance advice. Follow your employer's safety program, the manufacturer's instructions, and the regulations that apply at your site. Data Center Training is not affiliated with OSHA or NFPA.
 
@@ -321,8 +321,8 @@ This page is general educational information, not legal or compliance advice. Fo
 
 Self-paced safety courses for electrical, arc flash, batteries, EPO, fire suppression, confined spaces, refrigerants, and ergonomics, each with a certificate of completion.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

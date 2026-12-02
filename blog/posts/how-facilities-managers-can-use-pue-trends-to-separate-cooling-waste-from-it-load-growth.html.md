@@ -176,7 +176,7 @@ September 26, 2026
 
 ### Raised Floor and Confined Space Readiness: A Pre-Task Checklist for Data Center Maintenance Teams
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

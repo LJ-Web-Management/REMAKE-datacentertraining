@@ -176,7 +176,7 @@ September 24, 2026
 
 ### Data Center Commissioning Handover Checklist: What Facilities Managers Should Verify Before Operations Takeover
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

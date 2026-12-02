@@ -125,7 +125,7 @@ October 17, 2026
 
 ### Data Center Incident Response Handoffs: What Facilities and NOC Teams Should Confirm in the First 15 Minutes
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

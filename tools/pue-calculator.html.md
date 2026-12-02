@@ -118,7 +118,7 @@ Cut operating costs with a measurable PUE optimization roadmap.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=energy-efficiency-pue-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -131,7 +131,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Building Envelope Fundamentals](https://datacentertraining.us/courses/building-envelope-fundamentals.html)
 
@@ -144,7 +144,7 @@ Understand how a facility's building envelope drives cooling load and energy cos
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-envelope-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -157,7 +157,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 Save 42% with the bundle
 
@@ -165,8 +165,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -194,26 +194,26 @@ Estimates for planning and education only. Validate savings with metered data an
 
 Turn availability percentages into real minutes of downtime.
 
-Open the calculator →
+Open the calculator
 
 ### [Training Plan Builder](https://datacentertraining.us/tools/training-plan-builder.html)
 
 Get a course plan and price for your role in a minute.
 
-Build a plan →
+Build a plan
 
 ### [Cooling & HVAC Quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
 
 Ten questions on CRAHs, airflow, and efficiency.
 
-Take the quiz →
+Take the quiz
 
 ## Make Efficiency Part of the Job
 
 The Cooling & Facilities Efficiency courses give technicians and managers the skills to bring PUE down and keep it there.
 
-- [See the Cooling Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the cooling bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

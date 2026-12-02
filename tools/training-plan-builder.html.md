@@ -63,7 +63,7 @@ The plan is a starting point. Employers decide who is qualified for which duties
 
 **Not sure which role fits?** Take the 2-minute career quiz first.
 
-[Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+[Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
 
 ## Frequently asked questions
 
@@ -84,7 +84,7 @@ Yes. Select Enroll in All Courses and checkout lists every course in your plan a
 Tell us about your team and we will put together a plan, a quote, and purchase-order billing if you need it.
 
 - [Call 1-866-429-6742](tel:18664296742)
-- [Email Us](mailto:info@hazwoper-osha.com)
+- [Email us](mailto:info@hazwoper-osha.com)
 - [Courses by Role](https://datacentertraining.us/who.html)
 
 ---

@@ -107,7 +107,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -120,7 +120,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center Emergency Power Off (EPO) Procedures Training](https://datacentertraining.us/courses/data-center-epo-procedures.html)
 
@@ -133,7 +133,7 @@ Safe activation and reset procedures for data center Emergency Power Off systems
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-epo-procedures)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -146,7 +146,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 ### [Preventive Maintenance Planning](https://datacentertraining.us/courses/preventive-maintenance-planning.html)
 
@@ -159,7 +159,7 @@ Reduce emergency repairs with a structured preventive maintenance program.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=preventive-maintenance-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
 
 ## Frequently asked questions
 
@@ -199,7 +199,7 @@ Looking specifically for electrical safety? See [data center electrical safety t
 
 The federal baseline every state plan builds on.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/nfpa-70e-training.html)
 
@@ -207,7 +207,7 @@ Read the page →
 
 What 70E training covers and what a 70E certificate means.
 
-Read the page →
+Read the page
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs-by-location.html)
 
@@ -215,7 +215,7 @@ Read the page →
 
 Where the jobs are, market by market.
 
-See the markets →
+See the markets
 
 [Training](https://datacentertraining.us/training/data-center-safety-training.html)
 
@@ -223,7 +223,7 @@ See the markets →
 
 Every hazard in the facility and the training for it.
 
-Read the page →
+Read the page
 
 This page is general educational information, not legal or compliance advice. State plans, code adoptions and licensing rules change; confirm current requirements with the agency in your state and your employer's safety professional. Data Center Training is not affiliated with OSHA, any State Plan or NFPA.
 
@@ -232,7 +232,7 @@ This page is general educational information, not legal or compliance advice. St
 Online, self-paced safety courses for every site, with seats, progress tracking and purchase-order billing for teams.
 
 - [See Bundles](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

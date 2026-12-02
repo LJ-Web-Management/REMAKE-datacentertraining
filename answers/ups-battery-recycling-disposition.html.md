@@ -51,7 +51,7 @@ Master DC circuit fundamentals and battery behavior behind every backup power sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=batteries-dc-circuits)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=batteries-dc-circuits)
+- [Add to cart](https://datacentertraining.us/cart.html?add=batteries-dc-circuits)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

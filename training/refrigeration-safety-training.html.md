@@ -84,7 +84,7 @@ Industrial refrigeration, common in food processing, cold storage, and some dist
 
 **Know your A1 from your A2L?** Ten questions on cooling and HVAC.
 
-[Take the Cooling Quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
+[Take the cooling quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
 
 ## Refrigeration and cooling safety courses
 
@@ -99,7 +99,7 @@ Refrigerant handling and cooling system safety practices specific to data center
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-cooling-refrigerant-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
 
 ### [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html)
 
@@ -112,7 +112,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -125,7 +125,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Facility Environmental Compliance](https://datacentertraining.us/courses/facility-environmental-compliance.html)
 
@@ -138,7 +138,7 @@ Understand the environmental regulations that apply to your facility.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-environmental-compliance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
 
 ## Frequently asked questions
 
@@ -178,7 +178,7 @@ Rarely in the white space, but some large chiller plants and district cooling sy
 
 CDUs, cold plates, and liquid cooling safety.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/crah-units.html)
 
@@ -186,7 +186,7 @@ See the training →
 
 CRAH vs. CRAC and what each needs.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-hvac-technician.html)
 
@@ -194,7 +194,7 @@ Read the guide →
 
 Chillers, CRAH units, and refrigerant safety.
 
-See the role →
+See the role
 
 [Training](https://datacentertraining.us/training/lockout-tagout-training.html)
 
@@ -202,7 +202,7 @@ See the role →
 
 Controlling hazardous energy, including pressure.
 
-See the training →
+See the training
 
 This page is general educational information, not legal or engineering advice. Refrigerant regulations change as the HFC phasedown proceeds; check current EPA, OSHA, and state requirements.
 
@@ -211,7 +211,7 @@ This page is general educational information, not legal or engineering advice. R
 Online cooling and refrigerant safety, HVAC troubleshooting, and environmental compliance courses for facility technicians.
 
 - [See the Refrigerant Safety Course](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

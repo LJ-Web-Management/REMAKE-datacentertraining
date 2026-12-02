@@ -277,7 +277,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -290,7 +290,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [UPS Operations & Load Testing](https://datacentertraining.us/courses/ups-operations-load-testing.html)
 
@@ -303,7 +303,7 @@ Master UPS operations, battery testing, and load-bank procedures.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-operations-load-testing)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
 
 ### [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html)
 
@@ -316,7 +316,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -329,7 +329,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Incident Response & Troubleshooting](https://datacentertraining.us/courses/incident-response-troubleshooting.html)
 
@@ -342,7 +342,7 @@ Systematic troubleshooting and root-cause analysis to cut MTTR.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=incident-response-troubleshooting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
 
 ### [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html)
 
@@ -355,7 +355,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 Save 52% with the bundle
 
@@ -363,8 +363,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -392,7 +392,7 @@ Ask how new technicians are trained and qualified, how the shift rotation works,
 
 Know exactly what the role you are interviewing for involves.
 
-Explore the roles →
+Explore the roles
 
 [Careers](https://datacentertraining.us/careers/how-to-get-into-data-centers.html)
 
@@ -400,7 +400,7 @@ Explore the roles →
 
 Resume keywords, where to look, and your first 90 days.
 
-Read the plan →
+Read the plan
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -408,7 +408,7 @@ Read the plan →
 
 UPS, generators, transfer switches, and redundancy explained.
 
-Read the guide →
+Read the guide
 
 [Quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
 
@@ -416,7 +416,7 @@ Read the guide →
 
 Ten questions on the topics interviewers ask about most.
 
-Take the quiz →
+Take the quiz
 
 This guide is general career and educational information, not engineering, legal, or compliance advice. On the job, always follow your site's procedures, the equipment manufacturer's instructions, and your employer's safety program.
 
@@ -424,8 +424,8 @@ This guide is general career and educational information, not engineering, legal
 
 Learn the systems, safety practices, and procedures interviewers ask about, at your own pace, with a certificate of completion for every course.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

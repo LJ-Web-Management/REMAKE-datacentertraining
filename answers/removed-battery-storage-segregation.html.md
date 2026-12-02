@@ -51,7 +51,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

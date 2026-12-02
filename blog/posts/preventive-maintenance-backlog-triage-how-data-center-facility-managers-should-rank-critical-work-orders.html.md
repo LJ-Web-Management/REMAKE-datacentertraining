@@ -132,7 +132,7 @@ October 3, 2026
 
 ### CRAH Unit Maintenance Readiness: What Data Center Technicians Should Verify Before Service
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

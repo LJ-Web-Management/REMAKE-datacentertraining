@@ -100,7 +100,7 @@ That is why containment, blanking panels, and sealed floor openings matter so mu
 
 **Know your CRAH from your CRAC?** Ten questions on data center cooling.
 
-[Take the Cooling Quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
+[Take the cooling quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
 
 ## Courses for cooling teams
 
@@ -117,7 +117,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html)
 
@@ -130,7 +130,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -143,7 +143,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Data Center Cooling System and Refrigerant Safety Training](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html)
 
@@ -156,7 +156,7 @@ Refrigerant handling and cooling system safety practices specific to data center
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-cooling-refrigerant-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -169,7 +169,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 Save 42% with the bundle
 
@@ -177,8 +177,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -202,26 +202,26 @@ Estimates for planning and education only. Equipment selection and design are en
 
 Cooling is the biggest overhead. See what it costs you.
 
-Open the calculator →
+Open the calculator
 
 ### [AI & High-Density Facilities](https://datacentertraining.us/learn/ai-data-centers.html)
 
 What changes when racks reach tens of kilowatts.
 
-Read the guide →
+Read the guide
 
 ### [Training Plan Builder](https://datacentertraining.us/tools/training-plan-builder.html)
 
 Build a course plan for your cooling team.
 
-Build a plan →
+Build a plan
 
 ## Train the People Who Keep It Cool
 
 Cooling design, HVAC troubleshooting, mechanical maintenance, refrigerant safety, and efficiency, in one track.
 
-- [See the Cooling Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the cooling bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

@@ -158,7 +158,7 @@ October 24, 2026
 
 ### Data Center Fire Door Walkthrough: What Facility Managers Should Verify Before a Critical-Facilities Audit
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

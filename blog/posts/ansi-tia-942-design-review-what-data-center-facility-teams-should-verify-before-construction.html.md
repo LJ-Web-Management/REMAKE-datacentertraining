@@ -170,7 +170,7 @@ October 7, 2026
 
 ### BMS Alarm Setpoint Changes: A Change-Control Checklist for Data Center Facility Managers
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

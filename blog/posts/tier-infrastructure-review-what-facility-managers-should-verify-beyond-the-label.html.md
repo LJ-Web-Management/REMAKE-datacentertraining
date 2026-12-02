@@ -128,7 +128,7 @@ September 24, 2026
 
 ### How to Build a Role-Based Training Matrix for a Colocation Facility
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

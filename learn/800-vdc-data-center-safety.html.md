@@ -106,7 +106,7 @@ Master DC circuit fundamentals and battery behavior behind every backup power sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=batteries-dc-circuits)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=batteries-dc-circuits)
+- [Add to cart](https://datacentertraining.us/cart.html?add=batteries-dc-circuits)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -119,7 +119,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center UPS and Battery System Safety Training](https://datacentertraining.us/courses/data-center-ups-battery-safety.html)
 
@@ -132,7 +132,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 ### [Lithium-Ion Battery Thermal Runaway and Emergency Response Training](https://datacentertraining.us/courses/lithium-ion-thermal-runaway-emergency-response.html)
 
@@ -145,7 +145,7 @@ Recognize and respond to lithium-ion battery thermal runaway before it escalates
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=lithium-ion-thermal-runaway-emergency-response)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
+- [Add to cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -158,7 +158,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ## Frequently asked questions
 
@@ -197,7 +197,7 @@ NVIDIA announced its 800 VDC architecture in May 2025 and targets full-scale pro
 
 What high-density GPU racks change for power, cooling and operations.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -205,7 +205,7 @@ Read the guide →
 
 Follow power from the utility to the rack.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/nfpa-70e-training.html)
 
@@ -213,7 +213,7 @@ Read the guide →
 
 What 70E training covers and what a 70E certificate means.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/ups-battery-training.html)
 
@@ -221,7 +221,7 @@ Read the page →
 
 Batteries, stored energy and safe work around backup power.
 
-Read the page →
+Read the page
 
 This guide is general educational information, not engineering, legal, or compliance advice. 800 VDC designs are still evolving: follow the equipment manufacturers' instructions, your site's procedures, and the codes adopted in your jurisdiction.
 
@@ -230,7 +230,7 @@ This guide is general educational information, not engineering, legal, or compli
 Start with DC fundamentals and NFPA 70E-based electrical safety, then add manufacturer training and site sign-off.
 
 - [Batteries & DC Circuits](https://datacentertraining.us/courses/batteries-dc-circuits.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

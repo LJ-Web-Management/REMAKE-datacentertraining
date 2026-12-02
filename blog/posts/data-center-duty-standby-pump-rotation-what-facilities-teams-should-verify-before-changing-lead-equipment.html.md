@@ -178,7 +178,7 @@ November 22, 2026
 
 ### Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

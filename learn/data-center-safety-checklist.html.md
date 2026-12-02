@@ -202,7 +202,7 @@ This checklist does not replace your site-specific safety program, written proce
 
 **Know the hazards behind the checklist?** Ten questions on arc flash, LOTO, batteries, and suppression.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## Courses that go deeper
 
@@ -219,7 +219,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -232,7 +232,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center UPS and Battery System Safety Training](https://datacentertraining.us/courses/data-center-ups-battery-safety.html)
 
@@ -245,7 +245,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 ### [Lithium-Ion Battery Thermal Runaway and Emergency Response Training](https://datacentertraining.us/courses/lithium-ion-thermal-runaway-emergency-response.html)
 
@@ -258,7 +258,7 @@ Recognize and respond to lithium-ion battery thermal runaway before it escalates
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=lithium-ion-thermal-runaway-emergency-response)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
+- [Add to cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
 
 ### [Data Center Emergency Power Off (EPO) Procedures Training](https://datacentertraining.us/courses/data-center-epo-procedures.html)
 
@@ -271,7 +271,7 @@ Safe activation and reset procedures for data center Emergency Power Off systems
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-epo-procedures)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -284,7 +284,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 ### [Data Center Raised Floor and Confined Space Awareness Training](https://datacentertraining.us/courses/data-center-raised-floor-confined-space.html)
 
@@ -297,7 +297,7 @@ Confined space awareness and safe practices for working under a raised floor.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-raised-floor-confined-space)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
 
 ### [Server Room Ergonomics and Manual Handling Training](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html)
 
@@ -310,7 +310,7 @@ Safe lifting and ergonomic practices for server room and data hall work.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=server-room-ergonomics-manual-handling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
 
 Save 52% with the bundle
 
@@ -318,8 +318,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -358,7 +358,7 @@ Yes. Use your browser's print command to print it, or copy the items into your o
 
 The hazards behind every checklist item, explained.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/data-center-safety-training.html)
 
@@ -366,7 +366,7 @@ Read the guide →
 
 Courses by hazard, a role matrix, and refresher rules.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/lockout-tagout-training.html)
 
@@ -374,7 +374,7 @@ Read the page →
 
 Authorized, affected, and other employees under OSHA 1910.147.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/arc-flash-training.html)
 
@@ -382,7 +382,7 @@ Read the page →
 
 Labels, boundaries, and PPE categories.
 
-Read the page →
+Read the page
 
 This checklist is general educational information, not engineering, legal, or compliance advice. Follow your employer's safety program, the equipment manufacturer's instructions, and the codes and regulations that apply at your site.
 
@@ -390,8 +390,8 @@ This checklist is general educational information, not engineering, legal, or co
 
 Self-paced safety courses for electrical, arc flash, batteries, EPO, fire suppression, confined spaces, and ergonomics, each with a certificate of completion.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

@@ -51,7 +51,7 @@ Understand the standby power systems that carry a facility through a utility out
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=emergency-standby-power-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

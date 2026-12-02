@@ -154,7 +154,7 @@ The hard part is the trade itself: years of apprenticeship and a licensing exam.
 
 **How well do you know data center power?** Ten questions on UPS, generators, redundancy, and safety.
 
-[Take the Power Quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
+[Take the power quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
 
 ## AI data center electrician work
 
@@ -187,7 +187,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -200,7 +200,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [UPS Systems Fundamentals](https://datacentertraining.us/courses/ups-systems-fundamentals.html)
 
@@ -213,7 +213,7 @@ Foundational UPS theory to complement hands-on operations and load testing.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
 
 ### [Generator Fundamentals](https://datacentertraining.us/courses/generator-fundamentals.html)
 
@@ -226,7 +226,7 @@ Foundational generator theory to complement hands-on operations and load-bank tr
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
 
 ### [Power Distribution Systems Fundamentals](https://datacentertraining.us/courses/power-distribution-systems-fundamentals.html)
 
@@ -239,7 +239,7 @@ Core power distribution theory behind PDUs, panels, and branch circuits.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-distribution-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
 
 Save 38% with the bundle
 
@@ -247,8 +247,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -292,7 +292,7 @@ The electrician installs, maintains, and tests the equipment with their hands an
 
 Earn-while-you-learn programs that lead into data center trades.
 
-See the programs →
+See the programs
 
 [Careers](https://datacentertraining.us/careers/critical-facilities-technician.html)
 
@@ -300,7 +300,7 @@ See the programs →
 
 The operating-site role many electricians move into.
 
-See the role →
+See the role
 
 [Training](https://datacentertraining.us/training/nfpa-70e-training.html)
 
@@ -308,7 +308,7 @@ See the role →
 
 What electrical safety training covers and how often it is due.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -316,7 +316,7 @@ Read the guide →
 
 Utility to rack: switchgear, generators, UPS, and PDUs.
 
-Read the guide →
+Read the guide
 
 This page is general career information, not legal, licensing, or employment advice. Pay figures are BLS national estimates for comparable occupations, not offers from any employer. Licensing and apprenticeship rules vary by state and locality; check with your licensing authority and program sponsor.
 
@@ -324,8 +324,8 @@ This page is general career information, not legal, licensing, or employment adv
 
 Our Power & Electrical courses cover the data center power path, UPS systems, generators, distribution, and arc flash safety, so you can walk onto a live site ready to learn fast.
 
-- [See the Power Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the power bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

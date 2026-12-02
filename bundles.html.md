@@ -21,7 +21,7 @@ Every course in the catalog — all 6 role-based tracks in one enrollment. The s
 
 $3,377.99 $6,997.58 Save 52%
 
-[Enroll the Team](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+[Enroll the team](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
 
 ## Power & Electrical Systems Bundle
 
@@ -45,7 +45,7 @@ For electricians and power technicians who own the electrical chain end to end: 
 
 $1,140.99 $1,853.87 Save 38%
 
-[Enroll the Team](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+[Enroll the team](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
 
 ## Cooling & Facilities Efficiency Bundle
 
@@ -62,7 +62,7 @@ For HVAC and facilities technicians who need both the cooling design fundamental
 
 $549.99 $948.94 Save 42%
 
-[Enroll the Team](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+[Enroll the team](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
 
 ## Operations & Reliability Bundle
 
@@ -83,7 +83,7 @@ For operations and facility managers who own uptime — daily operations, disast
 
 $946.99 $1,633.90 Save 42%
 
-[Enroll the Team](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
+[Enroll the team](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
 
 ## Security & Compliance Bundle
 
@@ -99,7 +99,7 @@ For security and compliance leads building an audit-ready physical security, fir
 
 $458.99 $791.95 Save 42%
 
-[Enroll the Team](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
+[Enroll the team](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
 
 ## Design, Planning & Commissioning Bundle
 
@@ -114,7 +114,7 @@ For engineers and project leads taking a facility from design through TIER bench
 
 $586.99 $1,011.96 Save 42%
 
-[Enroll the Team](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
+[Enroll the team](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
 
 ## Monitoring & Smart Facility Bundle
 
@@ -129,16 +129,16 @@ For teams building out monitoring, DCIM, building automation, and the network ca
 
 $437.99 $756.96 Save 42%
 
-[Enroll the Team](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
+[Enroll the team](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
 
-**How to enroll:** choose *Enroll the Team*, set your seat count, and send the request. We confirm the order and set up learner accounts the same day. Pay by credit card or, for corporate accounts, purchase order. Questions? Call [1-866-429-6742](tel:18664296742) or email [info@hazwoper-osha.com](mailto:info@hazwoper-osha.com).
+**How to enroll:** choose *Enroll the team*, set your seat count, and send the request. We confirm the order and set up learner accounts the same day. Pay by credit card or, for corporate accounts, purchase order. Questions? Call [1-866-429-6742](tel:18664296742) or email [info@hazwoper-osha.com](mailto:info@hazwoper-osha.com).
 
 ## Not Sure Which Bundle Fits Your Team?
 
 See which courses your role needs, or browse the full catalog to build your own combination.
 
-- [Which Courses Do I Need? →](https://datacentertraining.us/who.html)
-- [Browse All Courses →](https://datacentertraining.us/courses.html)
+- [Which Courses Do I Need?](https://datacentertraining.us/who.html)
+- [Browse All Courses](https://datacentertraining.us/courses.html)
 
 ---
 

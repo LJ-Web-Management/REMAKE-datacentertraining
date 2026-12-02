@@ -130,7 +130,7 @@ October 14, 2026
 
 ### Data Center Anti-Tailgating Drills: How Security Leads Should Test Badge-and-Mantrap Controls
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

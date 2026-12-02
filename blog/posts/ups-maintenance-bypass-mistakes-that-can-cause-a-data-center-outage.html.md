@@ -145,7 +145,7 @@ September 24, 2026
 
 ### What Data Center Facility Managers Should Verify Before Commissioning Handover
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

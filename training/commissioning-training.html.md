@@ -99,7 +99,7 @@ Most of these require years of commissioning experience before the exam. Data ce
 
 **Know your IST from your FPT?** Ten questions on Tiers and design.
 
-[Take the Tiers Quiz](https://datacentertraining.us/quizzes/tiers-design-quiz.html)
+[Take the Tiers quiz](https://datacentertraining.us/quizzes/tiers-design-quiz.html)
 
 ## Commissioning and startup courses
 
@@ -114,7 +114,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 ### [UPS Operations & Load Testing](https://datacentertraining.us/courses/ups-operations-load-testing.html)
 
@@ -127,7 +127,7 @@ Master UPS operations, battery testing, and load-bank procedures.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-operations-load-testing)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
 
 ### [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html)
 
@@ -140,7 +140,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Data Center Electrical Safety Training](https://datacentertraining.us/courses/data-center-electrical-safety.html)
 
@@ -153,7 +153,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 Save 42% with the bundle
 
@@ -161,8 +161,8 @@ Design, Planning & Commissioning Bundle
 
 4 courses · 28 hours · **$586.99** per seat, instead of ~~$1,011.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -201,7 +201,7 @@ Build a foundation in electrical or mechanical systems, take commissioning and e
 
 Levels 1 to 5, IST, and handover.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/ups-battery-training.html)
 
@@ -209,7 +209,7 @@ Read the guide →
 
 UPS operation, testing, and battery safety.
 
-See the training →
+See the training
 
 [Careers](https://datacentertraining.us/careers/data-center-engineer.html)
 
@@ -217,7 +217,7 @@ See the training →
 
 Commissioning, controls, and operations engineering.
 
-See the role →
+See the role
 
 [Training](https://datacentertraining.us/training/data-center-electrical-safety-training.html)
 
@@ -225,7 +225,7 @@ See the role →
 
 NFPA 70E for anyone testing energized systems.
 
-See the training →
+See the training
 
 This page is general educational information. Commissioning scope and test procedures are set by the project's commissioning plan, the equipment manufacturers, and the owner.
 
@@ -234,7 +234,7 @@ This page is general educational information. Commissioning scope and test proce
 Online commissioning, UPS testing, design, and electrical safety courses for data center technicians and engineers.
 
 - [See the Commissioning Course](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

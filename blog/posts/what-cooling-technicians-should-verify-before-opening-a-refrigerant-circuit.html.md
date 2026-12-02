@@ -144,7 +144,7 @@ December 1, 2026
 
 ### Data Center Cooling Setpoint Changes: What Facilities Managers Should Validate Before Adjusting Supply Air
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

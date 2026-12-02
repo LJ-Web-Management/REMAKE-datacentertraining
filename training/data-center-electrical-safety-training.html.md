@@ -98,7 +98,7 @@ Online training covers the same NFPA 70E content in every state. For more market
 
 **Know your limited approach boundary?** Ten questions on power and electrical systems.
 
-[Take the Power Quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
+[Take the power quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
 
 ## Data center electrical safety courses
 
@@ -115,7 +115,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -128,7 +128,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -141,7 +141,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center UPS and Battery System Safety Training](https://datacentertraining.us/courses/data-center-ups-battery-safety.html)
 
@@ -154,7 +154,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 ### [Data Center Emergency Power Off (EPO) Procedures Training](https://datacentertraining.us/courses/data-center-epo-procedures.html)
 
@@ -167,7 +167,7 @@ Safe activation and reset procedures for data center Emergency Power Off systems
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-epo-procedures)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
 
 Save 38% with the bundle
 
@@ -175,8 +175,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## A data center electrical safety training path
 
@@ -235,7 +235,7 @@ The NFPA 70E content is the same, but Virginia (VOSH), California (Cal/OSHA), Ut
 
 Requirements, retraining, and online courses.
 
-See the training →
+See the training
 
 [Training](https://datacentertraining.us/training/switchgear-safety-training.html)
 
@@ -243,7 +243,7 @@ See the training →
 
 Racking, switching, and arc flash at the switchboard.
 
-See the training →
+See the training
 
 [Training](https://datacentertraining.us/training/data-center-safety-training-by-location.html)
 
@@ -251,7 +251,7 @@ See the training →
 
 State plans and markets across the U.S.
 
-See the markets →
+See the markets
 
 [Careers](https://datacentertraining.us/careers/data-center-electrician.html)
 
@@ -259,7 +259,7 @@ See the markets →
 
 Licensing, skills, and pay for the role.
 
-See the role →
+See the role
 
 This page is general educational information, not legal or engineering advice. Employers are responsible for determining who is qualified and for meeting OSHA, state plan, and NFPA 70E requirements at their site.
 
@@ -268,7 +268,7 @@ This page is general educational information, not legal or engineering advice. E
 Online NFPA 70E-aligned electrical safety, arc flash, UPS, and EPO courses for data center teams, with seat pricing and progress tracking.
 
 - [See the Power & Electrical Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

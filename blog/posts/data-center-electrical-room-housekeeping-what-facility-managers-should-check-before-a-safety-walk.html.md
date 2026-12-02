@@ -129,7 +129,7 @@ November 21, 2026
 
 ### DCIM Asset Mapping Readiness: What Data Center Teams Should Verify Before a Dashboard Rollout
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

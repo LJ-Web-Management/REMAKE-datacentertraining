@@ -165,7 +165,7 @@ For more on PUE, see the [Energy Efficiency & PUE guide](https://datacentertrain
 
 **Think you could run a shift?** Test yourself on procedures, maintenance, and incident response.
 
-[Take the Operations Quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
+[Take the operations quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
 
 ## Courses that go deeper
 
@@ -182,7 +182,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Preventive Maintenance Planning](https://datacentertraining.us/courses/preventive-maintenance-planning.html)
 
@@ -195,7 +195,7 @@ Reduce emergency repairs with a structured preventive maintenance program.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=preventive-maintenance-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
 
 ### [Incident Response & Troubleshooting](https://datacentertraining.us/courses/incident-response-troubleshooting.html)
 
@@ -208,7 +208,7 @@ Systematic troubleshooting and root-cause analysis to cut MTTR.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=incident-response-troubleshooting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -221,7 +221,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html)
 
@@ -234,7 +234,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 ### [Disaster Recovery & Business Continuity](https://datacentertraining.us/courses/disaster-recovery-business-continuity.html)
 
@@ -247,7 +247,7 @@ Design resilient infrastructure and DR plans that survive real failures — not 
 $307.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=disaster-recovery-business-continuity)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
+- [Add to cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
 
 ### [Facility Management Fundamentals](https://datacentertraining.us/courses/facility-management-fundamentals.html)
 
@@ -260,7 +260,7 @@ Core facility management principles for teams running critical infrastructure.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-management-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
 
 ### [Building Maintenance Fundamentals](https://datacentertraining.us/courses/building-maintenance-fundamentals.html)
 
@@ -273,7 +273,7 @@ Core building maintenance fundamentals for facilities teams supporting critical 
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-maintenance-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-maintenance-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-maintenance-fundamentals)
 
 Save 42% with the bundle
 
@@ -281,8 +281,8 @@ Operations & Reliability Bundle
 
 10 courses · 44 hours · **$946.99** per seat, instead of ~~$1,633.90~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -310,7 +310,7 @@ Alarm fatigue happens when operators see so many nuisance or low-value alarms th
 
 How a new site is tested, Levels 1 to 5, before operations takes over.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -318,7 +318,7 @@ Read the guide →
 
 The UPS, generator, and distribution systems operators run every day.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#critical-facilities-technician)
 
@@ -326,7 +326,7 @@ Read the guide →
 
 The shift role at the center of data center operations.
 
-See the role →
+See the role
 
 [Tool](https://datacentertraining.us/tools/uptime-calculator.html)
 
@@ -334,9 +334,9 @@ See the role →
 
 Turn availability percentages into minutes of downtime.
 
-Open the calculator →
+Open the calculator
 
-**Field answers:** short, sourced answers to operations and maintenance questions, such as [What is a method of procedure (MOP)?](https://datacentertraining.us/answers/method-of-procedure-mop.html), [SOP vs. MOP vs. EOP](https://datacentertraining.us/answers/sop-mop-eop-difference.html), [What should a work order closeout record?](https://datacentertraining.us/answers/work-order-closeout-evidence.html). [See them all →](https://datacentertraining.us/answers/#operations)
+**Field answers:** short, sourced answers to operations and maintenance questions, such as [What is a method of procedure (MOP)?](https://datacentertraining.us/answers/method-of-procedure-mop.html), [SOP vs. MOP vs. EOP](https://datacentertraining.us/answers/sop-mop-eop-difference.html), [What should a work order closeout record?](https://datacentertraining.us/answers/work-order-closeout-evidence.html). [See them all](https://datacentertraining.us/answers/#operations)
 
 This guide is general educational information, not engineering, legal, or compliance advice. Follow your site's procedures, the equipment manufacturer's instructions, and the codes adopted in your jurisdiction.
 
@@ -344,8 +344,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 Our Operations & Reliability courses cover operations management, maintenance planning, monitoring, incident response, and disaster recovery.
 
-- [See the Operations Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the operations bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

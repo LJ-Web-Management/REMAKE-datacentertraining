@@ -51,7 +51,7 @@ Size, test, and maintain backup generators with confidence.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-operations-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

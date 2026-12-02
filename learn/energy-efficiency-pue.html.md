@@ -186,7 +186,7 @@ Cut operating costs with a measurable PUE optimization roadmap.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=energy-efficiency-pue-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -199,7 +199,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Building Envelope Fundamentals](https://datacentertraining.us/courses/building-envelope-fundamentals.html)
 
@@ -212,7 +212,7 @@ Understand how a facility's building envelope drives cooling load and energy cos
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-envelope-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -225,7 +225,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html)
 
@@ -238,7 +238,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -251,7 +251,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 Save 42% with the bundle
 
@@ -259,8 +259,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -292,7 +292,7 @@ They express the same relationship in opposite directions. PUE is total facility
 
 The equipment behind the biggest slice of facility overhead.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/ai-data-centers.html)
 
@@ -300,7 +300,7 @@ Read the guide →
 
 How GPU density is changing power, cooling, and efficiency.
 
-Read the guide →
+Read the guide
 
 [Tool](https://datacentertraining.us/tools/pue-calculator.html)
 
@@ -308,7 +308,7 @@ Read the guide →
 
 PUE, DCiE, overhead cost, and savings from a target PUE.
 
-Open the tool →
+Open the tool
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#facility-manager)
 
@@ -316,7 +316,7 @@ Open the tool →
 
 The role that owns energy, maintenance, and budgets.
 
-See the role →
+See the role
 
 This guide is general educational information, not engineering, legal, or compliance advice. Validate any change to a live facility with qualified engineers and your site's change control process.
 
@@ -325,7 +325,7 @@ This guide is general educational information, not engineering, legal, or compli
 Our Cooling & Facilities Efficiency courses cover PUE improvement, cooling design, maintenance, and the building envelope.
 
 - [See the Cooling & Efficiency Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

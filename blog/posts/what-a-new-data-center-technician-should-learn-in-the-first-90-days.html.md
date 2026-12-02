@@ -127,7 +127,7 @@ October 9, 2026
 
 ### ANSI/TIA-942 Design Review: What Data Center Facility Teams Should Verify Before Construction
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

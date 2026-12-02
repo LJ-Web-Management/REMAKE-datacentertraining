@@ -169,7 +169,7 @@ November 20, 2026
 
 ### Data Center Maintenance Window Readiness: How Operations Managers Should Sequence Critical Work
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

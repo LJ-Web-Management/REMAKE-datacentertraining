@@ -185,7 +185,7 @@ Keep training records, procedure sign-offs, and qualification decisions together
 
 **How well do you know data center safety?** Test yourself on arc flash, LOTO, batteries, and suppression.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## Courses that go deeper
 
@@ -202,7 +202,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -215,7 +215,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center UPS and Battery System Safety Training](https://datacentertraining.us/courses/data-center-ups-battery-safety.html)
 
@@ -228,7 +228,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 ### [Lithium-Ion Battery Thermal Runaway and Emergency Response Training](https://datacentertraining.us/courses/lithium-ion-thermal-runaway-emergency-response.html)
 
@@ -241,7 +241,7 @@ Recognize and respond to lithium-ion battery thermal runaway before it escalates
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=lithium-ion-thermal-runaway-emergency-response)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
+- [Add to cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
 
 ### [Data Center Emergency Power Off (EPO) Procedures Training](https://datacentertraining.us/courses/data-center-epo-procedures.html)
 
@@ -254,7 +254,7 @@ Safe activation and reset procedures for data center Emergency Power Off systems
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-epo-procedures)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -267,7 +267,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 ### [Data Center Raised Floor and Confined Space Awareness Training](https://datacentertraining.us/courses/data-center-raised-floor-confined-space.html)
 
@@ -280,7 +280,7 @@ Confined space awareness and safe practices for working under a raised floor.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-raised-floor-confined-space)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
 
 Save 52% with the bundle
 
@@ -288,8 +288,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -317,7 +317,7 @@ Yes. A battery string stays energized no matter what the UPS is doing, and large
 
 The equipment behind the hazards, from switchgear to rack PDUs.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-standards.html)
 
@@ -325,7 +325,7 @@ Read the guide →
 
 OSHA, NFPA, ASHRAE, and TIA rules in one map.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#ehs-manager)
 
@@ -333,7 +333,7 @@ Read the guide →
 
 The role that runs safety programs at critical facilities.
 
-See the role →
+See the role
 
 [Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
@@ -341,7 +341,7 @@ See the role →
 
 Check what you learned with instant explanations.
 
-Take the quiz →
+Take the quiz
 
 This guide is general educational information, not engineering, legal, or compliance advice. Follow your employer's safety program, the equipment manufacturer's instructions, and the codes and regulations that apply at your site.
 
@@ -349,8 +349,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 Our safety courses cover arc flash, electrical safety, batteries, EPO, fire suppression, and confined spaces, with a certificate of completion for every course.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

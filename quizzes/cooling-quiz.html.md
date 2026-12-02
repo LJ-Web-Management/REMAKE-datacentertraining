@@ -126,7 +126,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html)
 
@@ -139,7 +139,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -152,7 +152,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Data Center Cooling System and Refrigerant Safety Training](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html)
 
@@ -165,7 +165,7 @@ Refrigerant handling and cooling system safety practices specific to data center
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-cooling-refrigerant-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
 
 ### [Energy Efficiency & PUE Optimization](https://datacentertraining.us/courses/energy-efficiency-pue-optimization.html)
 
@@ -178,7 +178,7 @@ Cut operating costs with a measurable PUE optimization roadmap.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=energy-efficiency-pue-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
 
 Save 42% with the bundle
 
@@ -186,8 +186,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Keep Going
 
@@ -197,19 +197,19 @@ Brush up with the guide, size a load with the calculator, or try another quiz.
 
 The guide behind this quiz, from airflow to chilled water.
 
-Read the guide →
+Read the guide
 
 ### [Cooling Load Calculator](https://datacentertraining.us/tools/cooling-load-calculator.html)
 
 Convert IT kW to BTU/hr and tons of cooling.
 
-Try the calculator →
+Try the calculator
 
 ### [Data Center Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 Arc flash, LOTO, batteries, and confined spaces.
 
-Take the quiz →
+Take the quiz
 
 ---
 

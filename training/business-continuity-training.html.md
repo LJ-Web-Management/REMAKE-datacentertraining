@@ -94,7 +94,7 @@ A hands-on planning course for building or stress-testing a business continuity 
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=business-continuity-disaster-recovery-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=business-continuity-disaster-recovery-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=business-continuity-disaster-recovery-planning)
 
 ### [Disaster Recovery & Business Continuity](https://datacentertraining.us/courses/disaster-recovery-business-continuity.html)
 
@@ -107,7 +107,7 @@ Design resilient infrastructure and DR plans that survive real failures — not 
 $307.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=disaster-recovery-business-continuity)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
+- [Add to cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
 
 ### [Incident Response & Troubleshooting](https://datacentertraining.us/courses/incident-response-troubleshooting.html)
 
@@ -120,7 +120,7 @@ Systematic troubleshooting and root-cause analysis to cut MTTR.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=incident-response-troubleshooting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -133,7 +133,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 Save 42% with the bundle
 
@@ -141,8 +141,8 @@ Operations & Reliability Bundle
 
 10 courses · 44 hours · **$946.99** per seat, instead of ~~$1,633.90~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -182,7 +182,7 @@ ISO 22301 is the international standard that specifies requirements for a busine
 
 Redundancy, concurrent maintainability, and fault tolerance.
 
-Read the guide →
+Read the guide
 
 [Tool](https://datacentertraining.us/tools/uptime-calculator.html)
 
@@ -190,7 +190,7 @@ Read the guide →
 
 Convert availability targets into downtime.
 
-Open the tool →
+Open the tool
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -198,7 +198,7 @@ Open the tool →
 
 Incident response and emergency procedures.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-facility-manager.html)
 
@@ -206,7 +206,7 @@ Read the guide →
 
 The role that owns site continuity.
 
-See the role →
+See the role
 
 This page is general educational information. Certification bodies set their own eligibility and exam requirements; check the issuer's current rules before you apply.
 
@@ -215,7 +215,7 @@ This page is general educational information. Certification bodies set their own
 Online business continuity, disaster recovery, and incident response courses for data center and IT operations teams.
 
 - [See the BC/DR Course](https://datacentertraining.us/courses/business-continuity-disaster-recovery-planning.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

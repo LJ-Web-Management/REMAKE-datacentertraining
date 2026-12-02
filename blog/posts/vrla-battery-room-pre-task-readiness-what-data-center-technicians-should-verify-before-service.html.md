@@ -147,7 +147,7 @@ November 16, 2026
 
 ### How Data Center Managers Should Link Training Records to High-Risk Maintenance Tasks
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

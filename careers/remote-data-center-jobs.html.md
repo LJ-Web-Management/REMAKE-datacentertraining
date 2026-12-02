@@ -129,7 +129,7 @@ The most reliable path to remote data center work starts on site. These steps he
 
 **Map out the skills for a remote-friendly role.** Build a training plan around monitoring, DCIM, and planning.
 
-[Open the Plan Builder](https://datacentertraining.us/tools/training-plan-builder.html)
+[Open the plan builder](https://datacentertraining.us/tools/training-plan-builder.html)
 
 ## Red flags in "remote data center technician" listings
 
@@ -158,7 +158,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -171,7 +171,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -184,7 +184,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 ### [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html)
 
@@ -197,7 +197,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Security & Compliance for Data Centers](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 
@@ -210,7 +210,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 Save 42% with the bundle
 
@@ -218,8 +218,8 @@ Monitoring & Smart Facility Bundle
 
 4 courses · 22 hours · **$437.99** per seat, instead of ~~$756.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -255,7 +255,7 @@ Find the same job on the company's official careers page, never pay for training
 
 How technicians grow into lead, planning, and engineering roles.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-facility-manager.html)
 
@@ -263,7 +263,7 @@ Read the guide →
 
 The management role that oversees operations and planning.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-certifications.html)
 
@@ -271,7 +271,7 @@ Read the guide →
 
 Which credentials help for planning, design, and operations roles.
 
-Compare credentials →
+Compare credentials
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -279,7 +279,7 @@ Compare credentials →
 
 How monitoring, maintenance, and change control fit together.
 
-Read the guide →
+Read the guide
 
 This guide is general career information, not legal or employment advice. Remote work policies, requirements, and pay vary by employer and change over time. Verify any job listing with the employer directly.
 
@@ -288,7 +288,7 @@ This guide is general career information, not legal or employment advice. Remote
 Self-paced courses on DCIM, monitoring, capacity planning, design, and compliance, each with a certificate of completion.
 
 - [See the Monitoring & Smart Facility Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

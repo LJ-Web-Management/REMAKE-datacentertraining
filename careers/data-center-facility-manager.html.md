@@ -140,7 +140,7 @@ Actual pay depends on site size, region, scope, and on-call duties. Many states 
 
 **Building a training program for your team?** Map courses to each role in a few clicks.
 
-[Open the Plan Builder](https://datacentertraining.us/tools/training-plan-builder.html)
+[Open the plan builder](https://datacentertraining.us/tools/training-plan-builder.html)
 
 ## Courses for data center managers
 
@@ -157,7 +157,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Facility Management Fundamentals](https://datacentertraining.us/courses/facility-management-fundamentals.html)
 
@@ -170,7 +170,7 @@ Core facility management principles for teams running critical infrastructure.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-management-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
 
 ### [Disaster Recovery & Business Continuity](https://datacentertraining.us/courses/disaster-recovery-business-continuity.html)
 
@@ -183,7 +183,7 @@ Design resilient infrastructure and DR plans that survive real failures — not 
 $307.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=disaster-recovery-business-continuity)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
+- [Add to cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -196,7 +196,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 ### [Preventive Maintenance Planning](https://datacentertraining.us/courses/preventive-maintenance-planning.html)
 
@@ -209,7 +209,7 @@ Reduce emergency repairs with a structured preventive maintenance program.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=preventive-maintenance-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
 
 ### [Security & Compliance for Data Centers](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 
@@ -222,7 +222,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 Save 42% with the bundle
 
@@ -230,8 +230,8 @@ Operations & Reliability Bundle
 
 10 courses · 44 hours · **$946.99** per seat, instead of ~~$1,633.90~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -273,7 +273,7 @@ Common measures include availability and customer-impacting incidents, preventiv
 
 The role most facility managers start in.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-engineer.html)
 
@@ -281,7 +281,7 @@ See the role →
 
 Eight engineering roles and how they work with managers.
 
-Compare roles →
+Compare roles
 
 [Careers](https://datacentertraining.us/careers/data-center-certifications.html)
 
@@ -289,7 +289,7 @@ Compare roles →
 
 Technical and management credentials compared.
 
-Compare options →
+Compare options
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -297,7 +297,7 @@ Compare options →
 
 Shifts, maintenance, change control, and incidents.
 
-Read the guide →
+Read the guide
 
 This page is general career information, not legal, compliance, or employment advice. Pay figures are BLS national estimates for comparable occupations, not offers from any employer. Certification details are set by each issuer and may change.
 
@@ -305,8 +305,8 @@ This page is general career information, not legal, compliance, or employment ad
 
 Our Operations & Reliability courses cover operations management, maintenance planning, incident response, and continuity, for managers and the teams they lead.
 
-- [See the Operations Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the operations bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

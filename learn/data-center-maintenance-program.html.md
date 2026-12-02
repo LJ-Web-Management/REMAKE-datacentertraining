@@ -116,7 +116,7 @@ Large sites separate planning from execution: a maintenance planner builds job p
 
 **How well do you know data center operations?** Ten questions on operations and monitoring.
 
-[Take the Operations Quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
+[Take the operations quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
 
 ## Maintenance program and planning courses
 
@@ -131,7 +131,7 @@ Reduce emergency repairs with a structured preventive maintenance program.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=preventive-maintenance-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -144,7 +144,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Building Maintenance Fundamentals](https://datacentertraining.us/courses/building-maintenance-fundamentals.html)
 
@@ -157,7 +157,7 @@ Core building maintenance fundamentals for facilities teams supporting critical 
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-maintenance-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-maintenance-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-maintenance-fundamentals)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -170,7 +170,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 Save 42% with the bundle
 
@@ -178,8 +178,8 @@ Operations & Reliability Bundle
 
 10 courses · 44 hours · **$946.99** per seat, instead of ~~$1,633.90~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -218,7 +218,7 @@ Rank every item by risk, separate safety-critical work, group tasks that share a
 
 Courses for maintenance planners and technicians.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -226,7 +226,7 @@ See the training →
 
 Shifts, MOPs, change control, and incidents.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/crah-units.html)
 
@@ -234,7 +234,7 @@ Read the guide →
 
 Components, failures, and maintenance tasks.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-facility-manager.html)
 
@@ -242,7 +242,7 @@ Read the guide →
 
 The role that owns the maintenance program.
 
-See the role →
+See the role
 
 This guide is general educational information. Maintenance frequencies and methods must follow the equipment manufacturer's instructions, the standards adopted for your site, and your insurer's requirements.
 
@@ -251,7 +251,7 @@ This guide is general educational information. Maintenance frequencies and metho
 Online preventive maintenance planning, mechanical maintenance, and operations courses for data center planners, technicians, and managers.
 
 - [See Maintenance Training](https://datacentertraining.us/training/preventive-maintenance-training.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

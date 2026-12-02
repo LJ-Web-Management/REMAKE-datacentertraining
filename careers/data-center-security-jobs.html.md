@@ -115,7 +115,7 @@ For security guards, BLS reports the lowest 10 percent earned less than $30,210 
 
 **How much do you know about data center security?** Ten questions on access control, audits, and compliance.
 
-[Take the Security Quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
+[Take the security quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
 
 ## How to find data center security jobs near me
 
@@ -151,7 +151,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 ### [Access Control & Physical Security](https://datacentertraining.us/courses/access-control-physical-security.html)
 
@@ -164,7 +164,7 @@ Practical security training for facility staff — access control, surveillance,
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=access-control-physical-security)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
+- [Add to cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
 
 ### [Security & Compliance for Data Centers](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 
@@ -177,7 +177,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -190,7 +190,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 ### [Facility Environmental Compliance](https://datacentertraining.us/courses/facility-environmental-compliance.html)
 
@@ -203,7 +203,7 @@ Understand the environmental regulations that apply to your facility.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-environmental-compliance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
 
 Save 42% with the bundle
 
@@ -211,8 +211,8 @@ Security & Compliance Bundle
 
 5 courses · 19 hours · **$458.99** per seat, instead of ~~$791.95~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -257,7 +257,7 @@ For more on the officer role, read [data center security guards: armed vs. unarm
 
 First roles that need little or no technical experience.
 
-See the jobs →
+See the jobs
 
 [Careers](https://datacentertraining.us/careers/data-center-certifications.html)
 
@@ -265,7 +265,7 @@ See the jobs →
 
 Security, technical, and management credentials compared.
 
-Compare options →
+Compare options
 
 [Careers](https://datacentertraining.us/careers/data-center-facility-manager.html)
 
@@ -273,7 +273,7 @@ Compare options →
 
 Where security supervisors often work side by side.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/data-center-security-compliance.html)
 
@@ -281,7 +281,7 @@ See the role →
 
 Layers of security and the audits that test them.
 
-Read the guide →
+Read the guide
 
 This page is general career information, not legal, licensing, or employment advice. Pay figures are BLS national estimates for comparable occupations, not offers from any employer. Security licensing rules are set by each state; certification details are set by each issuer.
 
@@ -289,8 +289,8 @@ This page is general career information, not legal, licensing, or employment adv
 
 Our Security & Compliance courses cover physical security, access control, compliance frameworks, fire suppression safety, and environmental compliance, online and self-paced.
 
-- [See the Security Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the security bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

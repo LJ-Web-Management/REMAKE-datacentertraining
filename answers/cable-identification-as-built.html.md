@@ -51,7 +51,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

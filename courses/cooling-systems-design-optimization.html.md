@@ -86,15 +86,15 @@ PUE is total facility energy divided by IT energy, and cooling is usually the la
 
 $298.99
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 - Certificate of completion on finish
 - Self-paced — start and stop anytime
 - Delivered by an IACET-accredited provider
 - Volume pricing available for teams
 
-This course is part of the **Cooling & Facilities Efficiency Bundle** (6 courses). Buy the bundle for $549.99 instead of $948.94 separately — [save $398.95 →](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+This course is part of the **Cooling & Facilities Efficiency Bundle** (6 courses). Buy the bundle for $549.99 instead of $948.94 separately — [save $398.95](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
 
 ## Related Courses
 
@@ -144,9 +144,9 @@ $99.99
 
 Enroll online and pay by card, and learner logins arrive by email. For a bundle or purchase-order billing, send an enrollment request, or call or email us.
 
-- [Enroll Now](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
+- [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
 - [Call 1-866-429-6742](tel:18664296742)
-- [Email Us](mailto:info@hazwoper-osha.com)
+- [Email us](mailto:info@hazwoper-osha.com)
 
 ---
 

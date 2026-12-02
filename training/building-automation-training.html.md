@@ -94,7 +94,7 @@ Online courses are the efficient way to learn concepts, standards, and vocabular
 
 **Ready to test your monitoring knowledge?** Ten questions on operations and monitoring.
 
-[Take the Operations Quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
+[Take the operations quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
 
 ## Building automation courses online
 
@@ -109,7 +109,7 @@ Understand the building automation systems that tie HVAC, power, and monitoring 
 $179.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-automation-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -122,7 +122,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 ### [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html)
 
@@ -135,7 +135,7 @@ Understand DCIM strategy and build the ROI case for implementation.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=dcim-platform-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=dcim-platform-fundamentals)
 
 ### [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html)
 
@@ -148,7 +148,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 Save 42% with the bundle
 
@@ -156,8 +156,8 @@ Monitoring & Smart Facility Bundle
 
 4 courses · 22 hours · **$437.99** per seat, instead of ~~$756.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -199,7 +199,7 @@ Yes. Data centers rely on building automation to run their cooling plants, and t
 
 Who needs which monitoring skills.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/data-center-bms.html)
 
@@ -207,7 +207,7 @@ See the training →
 
 What a BMS does and how it differs from DCIM.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-hvac-technician.html)
 
@@ -215,7 +215,7 @@ Read the guide →
 
 Chillers, CRAH units, controls, and pay.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/crah-units.html)
 
@@ -223,7 +223,7 @@ See the role →
 
 The cooling units the BAS controls most.
 
-Read the guide →
+Read the guide
 
 This page is general educational information. Certification and licensing requirements vary by state, employer, and platform; check them before relying on any credential.
 
@@ -232,7 +232,7 @@ This page is general educational information. Certification and licensing requir
 Vendor-neutral online BAS, monitoring, and DCIM courses with a certificate of completion, for individuals and teams.
 
 - [See the BAS Course](https://datacentertraining.us/courses/building-automation-systems-fundamentals.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

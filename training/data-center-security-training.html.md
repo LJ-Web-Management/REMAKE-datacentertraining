@@ -89,7 +89,7 @@ Physical and cyber security meet in the building systems themselves. Access cont
 
 **Audit-ready?** Ten questions on data center security and compliance.
 
-[Take the Security Quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
+[Take the security quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
 
 ## Data center security and compliance courses
 
@@ -104,7 +104,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 ### [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html)
 
@@ -117,7 +117,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 ### [Access Control & Physical Security](https://datacentertraining.us/courses/access-control-physical-security.html)
 
@@ -130,7 +130,7 @@ Practical security training for facility staff — access control, surveillance,
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=access-control-physical-security)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
+- [Add to cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
 
 ### [Facility Environmental Compliance](https://datacentertraining.us/courses/facility-environmental-compliance.html)
 
@@ -143,7 +143,7 @@ Understand the environmental regulations that apply to your facility.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-environmental-compliance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -156,7 +156,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 Save 42% with the bundle
 
@@ -164,8 +164,8 @@ Security & Compliance Bundle
 
 5 courses · 19 hours · **$458.99** per seat, instead of ~~$791.95~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -205,7 +205,7 @@ Walk your security layers from perimeter to rack, compare written procedures wit
 
 Armed vs. unarmed, duties, and training.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/anti-tailgating.html)
 
@@ -213,7 +213,7 @@ Read the guide →
 
 Mantraps, portals, and anti-passback.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-certifications.html)
 
@@ -221,7 +221,7 @@ Read the guide →
 
 Every major data center credential compared.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-security-jobs.html)
 
@@ -229,7 +229,7 @@ Read the guide →
 
 Roles, skills, and how to get hired.
 
-See the roles →
+See the roles
 
 This page is general educational information. Certification bodies set and change their own eligibility rules and exams; check the issuer's current requirements before you apply.
 
@@ -237,8 +237,8 @@ This page is general educational information. Certification bodies set and chang
 
 Online physical security, access control, compliance, and fire safety courses for data center security teams, with team seats and progress tracking.
 
-- [See the Security Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the security bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

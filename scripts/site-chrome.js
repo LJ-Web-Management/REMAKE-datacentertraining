@@ -227,7 +227,7 @@ function header(rel, d) {
       '          </div>'
     ).join('\n');
     const feature = g.feature
-      ? '\n          <a class="nav-feature" href="' + link(P, g.feature.href) + '"><span class="nav-feature-kicker">' + g.feature.kicker + '</span><span class="nav-feature-title">' + g.feature.title + '</span><span class="nav-feature-text">' + g.feature.text + '</span><span class="nav-feature-cta">' + g.feature.cta + ' &rarr;</span></a>'
+      ? '\n          <a class="nav-feature" href="' + link(P, g.feature.href) + '"><span class="nav-feature-kicker">' + g.feature.kicker + '</span><span class="nav-feature-title">' + g.feature.title + '</span><span class="nav-feature-text">' + g.feature.text + '</span><span class="nav-feature-cta">' + g.feature.cta + '</span></a>'
       : '';
     return [
       '      <div class="nav-item">',
@@ -241,7 +241,7 @@ function header(rel, d) {
   const blogCurrent = page === 'blog/index.html' ? ' aria-current="page"' : '';
   const cta = page === 'checkout.html'
     ? '<a href="' + link(P, 'courses.html') + '" class="btn btn-secondary btn-sm nav-cta">Back to Courses</a>'
-    : '<a href="' + link(P, 'courses.html') + '" class="btn btn-primary btn-sm nav-cta">View Courses</a>';
+    : '<a href="' + link(P, 'courses.html') + '" class="btn btn-primary btn-sm nav-cta">Courses</a>';
   return [
     '<header class="glass-nav">',
     '  <div class="container nav-inner">',
@@ -373,8 +373,8 @@ function footer(rel) {
     '        <p class="footer-cta-title">Not sure where to start?</p>',
     '        <p class="footer-cta-text">Find the data center role that fits you, then get a training plan built around it.</p>',
     '        <div class="footer-cta-actions">',
-    '          <a href="' + link(P, 'quizzes/career-quiz.html') + '" class="btn btn-primary btn-sm">Take the Career Quiz</a>',
-    '          <a href="' + link(P, 'tools/training-plan-builder.html') + '" class="text-link">Build a training plan &rarr;</a>',
+    '          <a href="' + link(P, 'quizzes/career-quiz.html') + '" class="btn btn-primary btn-sm">Take the career quiz</a>',
+    '          <a href="' + link(P, 'tools/training-plan-builder.html') + '" class="text-link">Build a training plan</a>',
     '        </div>',
     '        <div class="footer-contact-links">',
     '          <a href="tel:18664296742">',

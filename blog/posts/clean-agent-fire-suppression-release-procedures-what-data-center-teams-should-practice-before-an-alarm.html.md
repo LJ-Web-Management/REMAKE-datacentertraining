@@ -125,7 +125,7 @@ September 25, 2026
 
 ### Tier Infrastructure Review: What Facility Managers Should Verify Beyond the Label
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

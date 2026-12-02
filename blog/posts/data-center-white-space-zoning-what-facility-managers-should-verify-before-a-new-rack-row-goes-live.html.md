@@ -160,7 +160,7 @@ November 5, 2026
 
 ### Data Center Shift Handover Checklist: What Facility Managers Should Make Visible Before the Next Crew Takes Over
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

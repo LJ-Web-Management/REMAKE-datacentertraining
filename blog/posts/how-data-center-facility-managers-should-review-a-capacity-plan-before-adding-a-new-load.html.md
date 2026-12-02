@@ -147,7 +147,7 @@ October 2, 2026
 
 ### Arc Flash Boundary Walkthrough: What New Data Center Electricians Should Verify Before Energized Work
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

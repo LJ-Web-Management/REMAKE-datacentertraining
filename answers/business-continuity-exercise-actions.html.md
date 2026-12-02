@@ -51,7 +51,7 @@ A hands-on planning course for building or stress-testing a business continuity 
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=business-continuity-disaster-recovery-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=business-continuity-disaster-recovery-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=business-continuity-disaster-recovery-planning)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

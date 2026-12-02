@@ -45,7 +45,7 @@ Foundational UPS theory to complement hands-on operations and load testing.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
 
 ### [UPS Operations & Load Testing](https://datacentertraining.us/courses/ups-operations-load-testing.html)
 
@@ -58,7 +58,7 @@ Master UPS operations, battery testing, and load-bank procedures.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-operations-load-testing)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
 
 ### [Batteries and DC Circuits](https://datacentertraining.us/courses/batteries-dc-circuits.html)
 
@@ -71,7 +71,7 @@ Master DC circuit fundamentals and battery behavior behind every backup power sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=batteries-dc-circuits)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=batteries-dc-circuits)
+- [Add to cart](https://datacentertraining.us/cart.html?add=batteries-dc-circuits)
 
 ### [Data Center UPS and Battery System Safety Training](https://datacentertraining.us/courses/data-center-ups-battery-safety.html)
 
@@ -84,7 +84,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 ### [Lithium-Ion Battery Thermal Runaway and Emergency Response Training](https://datacentertraining.us/courses/lithium-ion-thermal-runaway-emergency-response.html)
 
@@ -97,7 +97,7 @@ Recognize and respond to lithium-ion battery thermal runaway before it escalates
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=lithium-ion-thermal-runaway-emergency-response)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
+- [Add to cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
 
 Save 38% with the bundle
 
@@ -105,8 +105,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Who needs UPS training?
 
@@ -200,7 +200,7 @@ Many sites go further as a practice, not a legal requirement: they review bypass
 
 **How well do you know UPS systems and batteries?** Ten questions on data center power, instant answers.
 
-[Take the Power Quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
+[Take the power quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
 
 ## The UPS and battery training path, course by course
 
@@ -258,7 +258,7 @@ Follow your employer's electrical safety program. NFPA 70E calls for electrical 
 
 Where the UPS sits between the utility, the generators, and the racks.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/generator-training.html)
 
@@ -266,7 +266,7 @@ Read the guide →
 
 The other half of backup power: generators, transfer switches, and load banks.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/arc-flash-training.html)
 
@@ -274,7 +274,7 @@ Read the guide →
 
 Arc flash hazards, boundaries, and PPE around switchgear and UPS systems.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-electrician.html)
 
@@ -282,7 +282,7 @@ Read the guide →
 
 What electricians do in data centers and how to move into the field.
 
-See the role →
+See the role
 
 This guide is general educational information, not engineering, legal, safety, or compliance advice. Follow your site's procedures, the equipment manufacturer's instructions, and the codes adopted in your jurisdiction. Your employer decides who is qualified for each task.
 
@@ -290,8 +290,8 @@ This guide is general educational information, not engineering, legal, safety, o
 
 Our Power & Electrical courses cover UPS theory and operations, load testing, DC fundamentals, battery safety, and lithium-ion emergency response.
 
-- [See the Power Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the power bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

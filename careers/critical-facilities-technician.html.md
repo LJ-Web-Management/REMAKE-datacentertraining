@@ -185,7 +185,7 @@ Side moves are common too: commissioning, controls, capacity planning, and EHS. 
 
 **Ready for the operations side?** Ten questions on MOPs, alarms, maintenance, and incident response.
 
-[Take the Operations Quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
+[Take the operations quiz](https://datacentertraining.us/quizzes/operations-quiz.html)
 
 ## Critical facilities training
 
@@ -202,7 +202,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Preventive Maintenance Planning](https://datacentertraining.us/courses/preventive-maintenance-planning.html)
 
@@ -215,7 +215,7 @@ Reduce emergency repairs with a structured preventive maintenance program.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=preventive-maintenance-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
 
 ### [Incident Response & Troubleshooting](https://datacentertraining.us/courses/incident-response-troubleshooting.html)
 
@@ -228,7 +228,7 @@ Systematic troubleshooting and root-cause analysis to cut MTTR.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=incident-response-troubleshooting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -241,7 +241,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -254,7 +254,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -267,7 +267,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 Save 42% with the bundle
 
@@ -275,8 +275,8 @@ Operations & Reliability Bundle
 
 10 courses · 44 hours · **$946.99** per seat, instead of ~~$1,633.90~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-operations-reliability)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -315,7 +315,7 @@ For people who like hands-on technical work and responsibility, it can be. The w
 
 Construction and critical power roles, pay, and apprenticeships.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-hvac-technician.html)
 
@@ -323,7 +323,7 @@ See the role →
 
 Chillers, CRAHs, liquid cooling, and EPA 608.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-technician-career-path.html)
 
@@ -331,7 +331,7 @@ See the role →
 
 How technicians grow into lead, engineer, and manager roles.
 
-Map your path →
+Map your path
 
 [Guide](https://datacentertraining.us/learn/data-center-operations.html)
 
@@ -339,7 +339,7 @@ Map your path →
 
 Shifts, maintenance, change control, and incident response.
 
-Read the guide →
+Read the guide
 
 This page is general career information, not legal, licensing, or employment advice. Pay figures are BLS national estimates for comparable occupations, not data center pay or offers from any employer. Job titles and requirements vary by employer and location.
 
@@ -347,8 +347,8 @@ This page is general career information, not legal, licensing, or employment adv
 
 Our Operations & Reliability courses cover operations management, maintenance planning, and incident response, alongside power, cooling, and BMS fundamentals for multi-trade technicians.
 
-- [See the Operations Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the operations bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

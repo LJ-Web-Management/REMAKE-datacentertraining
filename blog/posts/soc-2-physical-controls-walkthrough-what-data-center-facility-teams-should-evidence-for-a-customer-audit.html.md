@@ -140,7 +140,7 @@ October 31, 2026
 
 ### Raised Floor Access Readiness: What Data Center Technicians Should Check Before Opening Panels
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

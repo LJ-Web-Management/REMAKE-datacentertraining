@@ -194,7 +194,7 @@ September 24, 2026
 
 ### How Data Center Security Leads Should Audit Contractor Access Controls
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

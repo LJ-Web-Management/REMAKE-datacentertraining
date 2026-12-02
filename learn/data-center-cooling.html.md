@@ -46,7 +46,7 @@ Air also has to carry that heat to the coil. The standard sensible heat formula 
 
 **Size a room in seconds.** Convert IT load to BTU/hr, tons, and airflow, then size units with redundancy.
 
-[Try the Cooling Load Calculator](https://datacentertraining.us/tools/cooling-load-calculator.html)
+[Try the cooling load calculator](https://datacentertraining.us/tools/cooling-load-calculator.html)
 
 ## Temperature and humidity targets
 
@@ -191,7 +191,7 @@ Operators back this up with emergency procedures: confirm units restarted after 
 
 **How well do you know data center cooling?** Ten questions, instant answers.
 
-[Take the Cooling Quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
+[Take the cooling quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
 
 ## Courses that go deeper
 
@@ -208,7 +208,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html)
 
@@ -221,7 +221,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -234,7 +234,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Data Center Cooling System and Refrigerant Safety Training](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html)
 
@@ -247,7 +247,7 @@ Refrigerant handling and cooling system safety practices specific to data center
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-cooling-refrigerant-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
 
 ### [Energy Efficiency & PUE Optimization](https://datacentertraining.us/courses/energy-efficiency-pue-optimization.html)
 
@@ -260,7 +260,7 @@ Cut operating costs with a measurable PUE optimization roadmap.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=energy-efficiency-pue-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
 
 ### [Building Envelope Fundamentals](https://datacentertraining.us/courses/building-envelope-fundamentals.html)
 
@@ -273,7 +273,7 @@ Understand how a facility's building envelope drives cooling load and energy cos
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-envelope-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-envelope-fundamentals)
 
 Save 42% with the bundle
 
@@ -281,8 +281,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -314,7 +314,7 @@ Confirm that alarms reach the BMS and the on-call team, that setpoints and seque
 
 How cooling choices show up in PUE, and how to improve it.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/ai-data-centers.html)
 
@@ -322,7 +322,7 @@ Read the guide →
 
 Why GPU racks are pushing facilities toward liquid cooling.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#hvac-technician)
 
@@ -330,7 +330,7 @@ Read the guide →
 
 What the job involves and how to prepare for it.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -338,9 +338,9 @@ See the role →
 
 The other half of the critical infrastructure, from utility to rack.
 
-Read the guide →
+Read the guide
 
-**Field answers:** short, sourced answers to cooling questions, such as [What facility questions come before a liquid-cooled row?](https://datacentertraining.us/answers/liquid-cooling-facility-readiness.html), [Do containment door seal gaps matter?](https://datacentertraining.us/answers/containment-door-seal-gaps.html), [What causes compressor short cycling?](https://datacentertraining.us/answers/compressor-short-cycling.html). [See them all →](https://datacentertraining.us/answers/#cooling)
+**Field answers:** short, sourced answers to cooling questions, such as [What facility questions come before a liquid-cooled row?](https://datacentertraining.us/answers/liquid-cooling-facility-readiness.html), [Do containment door seal gaps matter?](https://datacentertraining.us/answers/containment-door-seal-gaps.html), [What causes compressor short cycling?](https://datacentertraining.us/answers/compressor-short-cycling.html). [See them all](https://datacentertraining.us/answers/#cooling)
 
 This guide is general educational information, not engineering, legal, or compliance advice. Follow your site's procedures, manufacturer instructions, and applicable codes and regulations.
 
@@ -348,8 +348,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 Our Cooling & Facilities Efficiency courses cover design, troubleshooting, maintenance, refrigerant safety, and PUE improvement.
 
-- [See the Cooling Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the cooling bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

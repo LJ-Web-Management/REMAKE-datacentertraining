@@ -45,7 +45,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -58,7 +58,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center UPS and Battery System Safety Training](https://datacentertraining.us/courses/data-center-ups-battery-safety.html)
 
@@ -71,7 +71,7 @@ Safety-focused training for anyone working around data center UPS and battery sy
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-ups-battery-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-ups-battery-safety)
 
 ### [Generator Operations & Maintenance](https://datacentertraining.us/courses/generator-operations-maintenance.html)
 
@@ -84,7 +84,7 @@ Size, test, and maintain backup generators with confidence.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-operations-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
 
 Save 38% with the bundle
 
@@ -92,8 +92,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Awareness is not authorization
 
@@ -192,7 +192,7 @@ Our courses are online and available anywhere in the United States, so teams acr
 
 **Know your LOTO steps?** Test yourself on lockout/tagout, arc flash, and battery hazards.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## Frequently asked questions
 
@@ -230,7 +230,7 @@ Yes. Electrical work on conductors and equipment is covered by OSHA's electrical
 
 Who needs it, what it covers, and how often to retrain.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/arc-flash-training.html)
 
@@ -238,7 +238,7 @@ Read the page →
 
 Boundaries, labels, and PPE categories explained.
 
-Read the page →
+Read the page
 
 [Training](https://datacentertraining.us/training/ups-battery-training.html)
 
@@ -246,7 +246,7 @@ Read the page →
 
 The stored energy that LOTO cannot switch off.
 
-Read the page →
+Read the page
 
 [Guide](https://datacentertraining.us/learn/data-center-safety.html)
 
@@ -254,7 +254,7 @@ Read the page →
 
 Every major data center hazard and how it is controlled.
 
-Read the guide →
+Read the guide
 
 This page is general educational information, not legal or compliance advice. Follow your employer's energy control program, written procedures, and the regulations that apply at your site. Data Center Training is not affiliated with OSHA.
 
@@ -262,8 +262,8 @@ This page is general educational information, not legal or compliance advice. Fo
 
 Self-paced electrical safety courses with lockout/tagout awareness for everyone with floor access, plus a certificate of completion for every learner.
 
-- [See the Power Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the power bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

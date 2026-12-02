@@ -136,7 +136,7 @@ Operations jobs include facility managers, engineers, data center technicians, c
 
 **Which of these jobs fits you?** Answer a few questions and get matched to a role family and training track.
 
-[Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+[Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
 
 ## Courses for the jobs data centers create
 
@@ -153,7 +153,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -166,7 +166,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -179,7 +179,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -192,7 +192,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html)
 
@@ -205,7 +205,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 ### [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html)
 
@@ -218,7 +218,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 ### [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html)
 
@@ -231,7 +231,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 Save 52% with the bundle
 
@@ -239,8 +239,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Starting from the trades? [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html) bridges construction and operations. Aiming for a permanent site role? Begin with [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html).
 
@@ -291,7 +291,7 @@ Many are commissioned by industry groups. The national PwC studies were commissi
 
 Who is hiring for the AI build-out, from trades to technicians.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs-by-location.html)
 
@@ -299,7 +299,7 @@ Read the guide →
 
 The U.S. markets where operators are building and hiring.
 
-Find your market →
+Find your market
 
 [Careers](https://datacentertraining.us/careers/data-center-apprenticeships.html)
 
@@ -307,7 +307,7 @@ Find your market →
 
 Paid paths into the trades and technician roles.
 
-Explore programs →
+Explore programs
 
 [Guide](https://datacentertraining.us/learn/what-is-a-data-center.html)
 
@@ -315,7 +315,7 @@ Explore programs →
 
 The systems inside the building, explained from the ground up.
 
-Read the guide →
+Read the guide
 
 This page is general educational information, not economic, legal, or investment advice. Figures come from the cited sources, use different methods and definitions, and can change. Data Center Training is not affiliated with any company, agency, or organization named here.
 
@@ -323,8 +323,8 @@ This page is general educational information, not economic, legal, or investment
 
 Learn the power, cooling, safety, and operations basics that construction crews and operations teams both rely on.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

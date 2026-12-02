@@ -127,7 +127,7 @@ For technicians, that means more data and better alerts, not fewer jobs. Someone
 
 **Know your cooling basics?** Ten questions on air, chilled water, and liquid cooling, with instant answers.
 
-[Take the Cooling Quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
+[Take the cooling quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
 
 ## Courses for AI data center work
 
@@ -144,7 +144,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -157,7 +157,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html)
 
@@ -170,7 +170,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -183,7 +183,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -196,7 +196,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html)
 
@@ -209,7 +209,7 @@ Build a 3–5 year capacity plan before you run out of power, cooling, or space.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=capacity-planning-forecasting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=capacity-planning-forecasting)
 
 Save 52% with the bundle
 
@@ -217,8 +217,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Coming from the trades? [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html) and [Capacity Planning & Forecasting](https://datacentertraining.us/courses/capacity-planning-forecasting.html) help you understand how operators run what you build.
 
@@ -265,7 +265,7 @@ Yes, in specific tasks. Google reported in 2016 that DeepMind machine learning c
 
 High-density power, liquid cooling, and what changes for operations.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/how-many-jobs-does-a-data-center-create.html)
 
@@ -273,7 +273,7 @@ Read the guide →
 
 Construction jobs, permanent jobs, and how studies count them.
 
-Read the answer →
+Read the answer
 
 [Careers](https://datacentertraining.us/careers/data-center-electrician.html)
 
@@ -281,7 +281,7 @@ Read the answer →
 
 Licensing, the work, and how to get onto data center projects.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs-by-location.html)
 
@@ -289,7 +289,7 @@ See the role →
 
 Where operators are building and hiring across the U.S.
 
-Find your market →
+Find your market
 
 This page is general career information, not legal, licensing, or employment advice. Data Center Training is not affiliated with any company or project named here. Project figures come from the cited public announcements and can change. Our courses award a certificate of completion and do not replace licensing, apprenticeship, or employer qualification.
 
@@ -297,8 +297,8 @@ This page is general career information, not legal, licensing, or employment adv
 
 Learn liquid cooling, high-power distribution, commissioning, and arc flash safety at your own pace, wherever you are.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

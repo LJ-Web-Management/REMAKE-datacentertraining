@@ -81,7 +81,7 @@ Most tailgating happens because people are polite. Training should make three ex
 
 **Know your mantrap from your portal?** Ten questions on data center security and compliance.
 
-[Take the Security Quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
+[Take the security quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
 
 ## Access control and physical security courses
 
@@ -96,7 +96,7 @@ Practical security training for facility staff — access control, surveillance,
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=access-control-physical-security)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
+- [Add to cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
 
 ### [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html)
 
@@ -109,7 +109,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 ### [Security & Compliance for Data Centers](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 
@@ -122,7 +122,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 Save 42% with the bundle
 
@@ -130,8 +130,8 @@ Security & Compliance Bundle
 
 5 courses · 19 hours · **$458.99** per seat, instead of ~~$791.95~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-security-compliance)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -169,7 +169,7 @@ Yes. A mantrap or portal in a path of egress must meet the life safety and build
 
 Layers of security plus SOC 2, ISO 27001, and PCI DSS.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-security-guards.html)
 
@@ -177,7 +177,7 @@ Read the guide →
 
 Armed and unarmed officers, duties, and training.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/data-center-security-training.html)
 
@@ -185,7 +185,7 @@ Read the guide →
 
 Certifications and courses for security teams.
 
-See the training →
+See the training
 
 [Careers](https://datacentertraining.us/careers/data-center-security-jobs.html)
 
@@ -193,7 +193,7 @@ See the training →
 
 Roles, skills, and how to get hired.
 
-See the roles →
+See the roles
 
 This guide is general educational information, not security engineering or code compliance advice. Door locking and egress arrangements must meet the codes your authority having jurisdiction has adopted.
 
@@ -202,7 +202,7 @@ This guide is general educational information, not security engineering or code 
 Online access control, physical security, and compliance courses for data center security officers, supervisors, and managers.
 
 - [See Security Training](https://datacentertraining.us/training/data-center-security-training.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

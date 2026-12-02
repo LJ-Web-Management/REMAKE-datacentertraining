@@ -171,7 +171,7 @@ Email info@hazwoper-osha.com or call 1-866-429-6742 and our team can help with c
 Call or email us and our team will help you find the right courses for your team.
 
 - [Call 1-866-429-6742](tel:18664296742)
-- [Email Us](mailto:info@hazwoper-osha.com)
+- [Email us](mailto:info@hazwoper-osha.com)
 
 ---
 

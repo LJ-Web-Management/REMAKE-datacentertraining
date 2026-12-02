@@ -174,7 +174,7 @@ For practice, work through our [data center technician interview questions](http
 
 **IT hardware or facilities?** A few questions will point you to the role family that fits your background.
 
-[Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+[Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
 
 ## Courses that prepare you for hyperscale roles
 
@@ -191,7 +191,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html)
 
@@ -204,7 +204,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -217,7 +217,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Incident Response & Troubleshooting](https://datacentertraining.us/courses/incident-response-troubleshooting.html)
 
@@ -230,7 +230,7 @@ Systematic troubleshooting and root-cause analysis to cut MTTR.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=incident-response-troubleshooting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
 
 ### [Server Room Ergonomics and Manual Handling Training](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html)
 
@@ -243,7 +243,7 @@ Safe lifting and ergonomic practices for server room and data hall work.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=server-room-ergonomics-manual-handling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
 
 ### [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html)
 
@@ -256,7 +256,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 Save 52% with the bundle
 
@@ -264,8 +264,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Building toward a facilities role such as DCEO or CET? Start with [Data Center Electrical Safety](https://datacentertraining.us/courses/data-center-electrical-safety.html), then add power and cooling fundamentals. Heading for a technician role? [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html) and [Server Room Ergonomics and Manual Handling](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html) cover daily tasks on the floor.
 
@@ -318,7 +318,7 @@ For pay context, see our [data center technician salary guide](https://datacente
 
 The U.S. markets where operators are building and hiring.
 
-Find your market →
+Find your market
 
 [Careers](https://datacentertraining.us/careers/ai-data-center-jobs.html)
 
@@ -326,7 +326,7 @@ Find your market →
 
 Who is hiring for the AI build-out and which skills matter most.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-technician.html)
 
@@ -334,7 +334,7 @@ Read the guide →
 
 What the job involves and how to become one.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/interview-questions.html)
 
@@ -342,7 +342,7 @@ See the role →
 
 Practice answers on safety, power, cooling, and scenarios.
 
-Start practicing →
+Start practicing
 
 This page is general career information, not legal or employment advice. Company names and trademarks belong to their owners. Job titles, programs, and requirements change often; confirm everything on the employer's official site before you apply.
 
@@ -350,8 +350,8 @@ This page is general career information, not legal or employment advice. Company
 
 Our self-paced courses cover the power, cooling, safety, and operations knowledge that hyperscale and colocation postings ask for.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

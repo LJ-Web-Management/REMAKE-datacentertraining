@@ -51,7 +51,7 @@ Core facility management principles for teams running critical infrastructure.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-management-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-management-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

@@ -155,7 +155,7 @@ For more detail, read [what a new data center technician should learn in the fir
 
 **Not sure which lane to pick?** Answer a few questions and get matched to a data center role.
 
-[Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+[Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
 
 ## Courses for getting started
 
@@ -172,7 +172,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Raised Floor and Confined Space Awareness Training](https://datacentertraining.us/courses/data-center-raised-floor-confined-space.html)
 
@@ -185,7 +185,7 @@ Confined space awareness and safe practices for working under a raised floor.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-raised-floor-confined-space)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -198,7 +198,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -211,7 +211,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -224,7 +224,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Preventive Maintenance Planning](https://datacentertraining.us/courses/preventive-maintenance-planning.html)
 
@@ -237,7 +237,7 @@ Reduce emergency repairs with a structured preventive maintenance program.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=preventive-maintenance-planning)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
+- [Add to cart](https://datacentertraining.us/cart.html?add=preventive-maintenance-planning)
 
 ### [Server Room Ergonomics and Manual Handling Training](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html)
 
@@ -250,7 +250,7 @@ Safe lifting and ergonomic practices for server room and data hall work.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=server-room-ergonomics-manual-handling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
 
 Save 52% with the bundle
 
@@ -258,8 +258,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -287,7 +287,7 @@ There is no fixed timeline. People with transferable trade, military, or IT expe
 
 Fifteen roles, what each one does, and how to prepare.
 
-Explore the roles →
+Explore the roles
 
 [Careers](https://datacentertraining.us/careers/interview-questions.html)
 
@@ -295,7 +295,7 @@ Explore the roles →
 
 Practice the safety, technical, and scenario questions you will hear.
 
-Start practicing →
+Start practicing
 
 [Guide](https://datacentertraining.us/learn/data-center-safety.html)
 
@@ -303,7 +303,7 @@ Start practicing →
 
 Arc flash, LOTO, batteries, and confined spaces explained.
 
-Read the guide →
+Read the guide
 
 [Quiz](https://datacentertraining.us/quizzes/data-center-basics-quiz.html)
 
@@ -311,7 +311,7 @@ Read the guide →
 
 Check how well you know the building before your interview.
 
-Take the quiz →
+Take the quiz
 
 This guide is general career information, not legal, licensing, or employment advice. Requirements for licenses and credentials vary by state and employer, so confirm them with the issuing organization.
 
@@ -319,8 +319,8 @@ This guide is general career information, not legal, licensing, or employment ad
 
 Build the safety foundations and system knowledge that make you a stronger candidate, at your own pace.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

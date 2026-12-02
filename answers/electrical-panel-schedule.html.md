@@ -51,7 +51,7 @@ Core power distribution theory behind PDUs, panels, and branch circuits.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-distribution-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

@@ -125,7 +125,7 @@ October 5, 2026
 
 ### Preventive Maintenance Backlog Triage: How Data Center Facility Managers Should Rank Critical Work Orders
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

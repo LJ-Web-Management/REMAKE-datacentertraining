@@ -144,7 +144,7 @@ October 12, 2026
 
 ### Data Center Roof Maintenance Planning: How Facility Managers Can Protect Uptime During Exterior Work
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

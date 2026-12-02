@@ -187,7 +187,7 @@ September 24, 2026
 
 ### Generator Maintenance Readiness: A Data Center Manager's Pre-Task Checklist
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

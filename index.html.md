@@ -1,22 +1,20 @@
-# Data Center Training for Every Role on the Floor
-
-Data Center Training · Online Courses & Bundles
+# Data center training for every role on the floor
 
 42 online courses and 182 hours of training covering the full data center discipline: **design** and **Tier infrastructure** for engineers, **power** and **cooling systems** for electricians and HVAC techs, **security and compliance** for audit-ready teams, and **operations, DR, and monitoring** for facility managers. Buy courses individually or enroll the whole catalog in one bundle.
 
-- [See All 42 Courses](https://datacentertraining.us/courses.html)
-- [Browse Bundles](https://datacentertraining.us/bundles.html)
+- [See all 42 courses](https://datacentertraining.us/courses.html)
+- [Bundles](https://datacentertraining.us/bundles.html)
 
-- **42 Courses** 182 hrs total
-- **1-8 Hrs** self-paced, per course
-- **Instant** certificate
-- **Up to 52%** off with bundles
+- **42** courses, 182 hours
+- **1 to 8 hours** each, self-paced
+- **Certificate** on completion
+- **Up to 52%** off in bundles
 
 Free resources: [Knowledge Center](https://datacentertraining.us/learn/) [Training by Topic](https://datacentertraining.us/training/) [Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html) [Calculators](https://datacentertraining.us/tools/) [Careers](https://datacentertraining.us/careers/)
 
 42 Courses, 7 Bundles
 
-Course Snapshot
+Core courses
 
 Buy exactly the courses your team needs.
 
@@ -26,7 +24,7 @@ Buy exactly the courses your team needs.
 - [Security & Compliance for Data Centers 8 hrs](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 - [UPS Operations & Load Testing 4 hrs](https://datacentertraining.us/courses/ups-operations-load-testing.html)
 
-[See all 42 courses ↓](https://datacentertraining.us/courses.html)
+[All 42 courses](https://datacentertraining.us/courses.html)
 
 Standards referenced, by course:
 
@@ -39,11 +37,11 @@ Courses teach to these standards; TIA, Uptime Institute, NFPA, AICPA, and ISO ha
 
 Training
 
-## Everything You Need to Plan Your Team's Training
+## Plan your team's training
 
-Data Center Training covers 42 courses across six disciplines. Dig into the full catalog, bundle pricing, role-based recommendations, accreditation, or common questions.
+42 courses across six disciplines. Start from the catalog, the bundles, your role, or what the certificate covers.
 
-### [Course Catalog](https://datacentertraining.us/courses.html)
+### [Course catalog](https://datacentertraining.us/courses.html)
 
 Search, sort, and filter all 42 courses by track, duration, or price, starting at $99.99.
 
@@ -51,9 +49,9 @@ Search, sort, and filter all 42 courses by track, duration, or price, starting a
 
 Save up to 52% with a role-based track bundle or the Complete Data Center Professional Bundle.
 
-### [Who It's For](https://datacentertraining.us/who.html)
+### [Courses by role](https://datacentertraining.us/who.html)
 
-Find the courses built for your role — electricians, HVAC techs, security officers, engineers, and more.
+Courses matched to electricians, HVAC techs, security officers, engineers, and managers.
 
 ### [Certifications](https://datacentertraining.us/certifications.html)
 
@@ -61,37 +59,37 @@ IACET accreditation, BBB, Trustpilot, and Google reviews, plus what a certificat
 
 Free Resources
 
-## Your One-Stop Resource for Everything Data Center
+## Free guides and tools
 
-Learn how facilities work, explore careers, test what you know, and run the numbers. When you're ready to turn knowledge into job skills, every topic links to the course that covers it.
+How facilities work, what the jobs are, and calculators for the numbers. Each topic links to the course that covers it.
 
-### [Knowledge Center](https://datacentertraining.us/learn/)
+### [Knowledge center](https://datacentertraining.us/learn/)
 
 Plain-English guides to power, cooling, Tier levels, safety, security, operations, and standards, plus a glossary of more than 200 terms.
 
-Start learning →
+Start learning
 
 ### [Careers](https://datacentertraining.us/careers/)
 
 The jobs inside a data center, what each one does day to day, how to break in, and how to ace the interview.
 
-Explore careers →
+Explore careers
 
 ### [Quizzes](https://datacentertraining.us/quizzes/)
 
 Find the career that fits you, then test yourself on power, cooling, safety, security, Tiers, and operations.
 
-Take a quiz →
+Take a quiz
 
 ### [Tools](https://datacentertraining.us/tools/)
 
 Training plan builder plus PUE, uptime and downtime, and cooling load calculators.
 
-Open the tools →
+Open the tools
 
 Careers
 
-## An Industry That Needs More People
+## Operators need more people
 
 Data centers are using a growing share of the nation's power, and operators are struggling to find qualified staff. That's an opening for electricians, HVAC techs, operators, and career changers.
 
@@ -113,34 +111,34 @@ operators report trouble retaining staff, finding qualified candidates, or both.
 
 Source: [Uptime Institute, 2025 survey](https://intelligence.uptimeinstitute.com/resource/uptime-institute-global-data-center-survey-2025)
 
-- [Which Career Fits You? Take the Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
-- [Explore data center careers →](https://datacentertraining.us/careers/)
+- [Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+- [Explore data center careers](https://datacentertraining.us/careers/)
 
 Training a Team
 
-## Enrollment, Tracking, and Delivery Options for Teams
+## Training a team
 
 Courses run on the learning management system of our parent company, HAZWOPER OSHA Training, LLC, which trains workforces across industries.
 
-### Team Enrollment
+### Enrollment
 
 Set your seat count at checkout and enroll the whole team in one order. Volume pricing applies from 2 seats, and corporate accounts can pay by purchase order.
 
-### Learner Management
+### Learner management
 
 A training manager or supervisor enrolls as many learners as needed, then assigns or changes learners from the dashboard after purchase.
 
-### Progress & Completion Records
+### Progress and records
 
 Track each learner's progress, grades, and course completions in real time. Every learner gets a downloadable certificate you can [verify online](https://datacentertraining.us/certifications.html#verify).
 
-### Other Delivery Formats
+### Other formats
 
 HAZWOPER OSHA Training also offers SCORM packages for your own LMS, live virtual instructor-led sessions, and on-site training. [Ask us](mailto:info@hazwoper-osha.com) whether a data center topic can be delivered that way.
 
 FAQ
 
-## Common Questions
+## Questions
 
 **What's the difference between Comprehensive Programs and Modular Specializations?**
 
@@ -178,15 +176,15 @@ Yes. Pay by credit or debit card at checkout, or use a purchase order number for
 
 Send us a [course request](https://datacentertraining.us/course-request.html). It opens an email to our sales team with the topic, audience, and timeline you need, and the team will let you know whether it can offer it.
 
-[See All FAQs →](https://datacentertraining.us/faq.html)
+[All questions](https://datacentertraining.us/faq.html)
 
-## Ready to Train Your Data Center Team?
+## Train your team
 
 Pick a course and pay by card online, and learner logins arrive by email. For a bundle or purchase-order billing, send an enrollment request, or call or email us.
 
-- [Choose Courses](https://datacentertraining.us/courses.html)
+- [Choose courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
-- [Email Us](mailto:info@hazwoper-osha.com)
+- [Email us](mailto:info@hazwoper-osha.com)
 
 ---
 

@@ -159,7 +159,7 @@ November 8, 2026
 
 ### Data Center White-Space Zoning: What Facility Managers Should Verify Before a New Rack Row Goes Live
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

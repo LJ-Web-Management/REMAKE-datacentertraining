@@ -137,7 +137,7 @@ If you want to broaden beyond mechanical work, the [critical facilities technici
 
 **Think you know data center cooling?** Ten questions on CRAHs, chillers, containment, and PUE.
 
-[Take the Cooling Quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
+[Take the cooling quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
 
 ## Data center mechanical engineer jobs
 
@@ -158,7 +158,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html)
 
@@ -171,7 +171,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -184,7 +184,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Data Center Cooling System and Refrigerant Safety Training](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html)
 
@@ -197,7 +197,7 @@ Refrigerant handling and cooling system safety practices specific to data center
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-cooling-refrigerant-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
 
 ### [Energy Efficiency & PUE Optimization](https://datacentertraining.us/courses/energy-efficiency-pue-optimization.html)
 
@@ -210,7 +210,7 @@ Cut operating costs with a measurable PUE optimization roadmap.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=energy-efficiency-pue-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
 
 Save 42% with the bundle
 
@@ -218,8 +218,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -259,7 +259,7 @@ A data center mechanical engineer designs, analyzes, or manages the cooling syst
 
 The multi-trade role that combines HVAC, electrical, and controls.
 
-See the role →
+See the role
 
 [Careers](https://datacentertraining.us/careers/data-center-engineer.html)
 
@@ -267,7 +267,7 @@ See the role →
 
 Mechanical, electrical, controls, and commissioning engineers compared.
 
-Compare roles →
+Compare roles
 
 [Careers](https://datacentertraining.us/careers/entry-level-data-center-jobs.html)
 
@@ -275,7 +275,7 @@ Compare roles →
 
 First roles that lead into facilities and operations.
 
-See the jobs →
+See the jobs
 
 [Guide](https://datacentertraining.us/learn/data-center-cooling.html)
 
@@ -283,7 +283,7 @@ See the jobs →
 
 Air, chilled water, and liquid cooling explained.
 
-Read the guide →
+Read the guide
 
 This page is general career information, not legal, regulatory, or employment advice. Pay figures are BLS national estimates for comparable occupations, not offers from any employer. Follow EPA rules, your employer's procedures, and equipment manufacturers' instructions for refrigerant work.
 
@@ -291,8 +291,8 @@ This page is general career information, not legal, regulatory, or employment ad
 
 Our Cooling & Facilities Efficiency courses cover data center cooling design, troubleshooting, maintenance, refrigerant safety, and PUE, built for technicians moving into mission-critical work.
 
-- [See the Cooling Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the cooling bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

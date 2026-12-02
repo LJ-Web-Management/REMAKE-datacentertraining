@@ -151,7 +151,7 @@ September 24, 2026
 
 ### Lithium-Ion Battery Thermal Runaway: What Data Center Teams Should Rehearse Before an Incident
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

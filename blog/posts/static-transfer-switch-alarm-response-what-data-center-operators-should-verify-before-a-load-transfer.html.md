@@ -145,7 +145,7 @@ October 4, 2026
 
 ### How Data Center Facility Managers Should Review a Capacity Plan Before Adding a New Load
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

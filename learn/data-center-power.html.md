@@ -138,7 +138,7 @@ Even technicians who never open a panel need awareness training, because they wo
 
 **How much do you know about data center power?** Ten questions, instant answers.
 
-[Take the Power Quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
+[Take the power quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
 
 ## Courses that go deeper
 
@@ -155,7 +155,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [UPS Systems Fundamentals](https://datacentertraining.us/courses/ups-systems-fundamentals.html)
 
@@ -168,7 +168,7 @@ Foundational UPS theory to complement hands-on operations and load testing.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
 
 ### [UPS Operations & Load Testing](https://datacentertraining.us/courses/ups-operations-load-testing.html)
 
@@ -181,7 +181,7 @@ Master UPS operations, battery testing, and load-bank procedures.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-operations-load-testing)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
 
 ### [Generator Fundamentals](https://datacentertraining.us/courses/generator-fundamentals.html)
 
@@ -194,7 +194,7 @@ Foundational generator theory to complement hands-on operations and load-bank tr
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
 
 ### [Emergency/Standby Power Systems Fundamentals](https://datacentertraining.us/courses/emergency-standby-power-systems-fundamentals.html)
 
@@ -207,7 +207,7 @@ Understand the standby power systems that carry a facility through a utility out
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=emergency-standby-power-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
 
 ### [Power Distribution Systems Fundamentals](https://datacentertraining.us/courses/power-distribution-systems-fundamentals.html)
 
@@ -220,7 +220,7 @@ Core power distribution theory behind PDUs, panels, and branch circuits.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-distribution-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -233,7 +233,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 Save 38% with the bundle
 
@@ -241,8 +241,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -270,7 +270,7 @@ Work on or near exposed energized parts is limited to people the employer has de
 
 Every watt of power becomes heat. See how it gets removed.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-tiers.html)
 
@@ -278,7 +278,7 @@ Read the guide →
 
 How redundancy turns into Tier I through Tier IV.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#electrician)
 
@@ -286,7 +286,7 @@ Read the guide →
 
 What the job involves and how to prepare for it.
 
-See the role →
+See the role
 
 [Reference](https://datacentertraining.us/learn/glossary.html)
 
@@ -294,9 +294,9 @@ See the role →
 
 ATS, STS, PDU, RPP, and every other acronym in one place.
 
-Open the glossary →
+Open the glossary
 
-**Field answers:** short, sourced answers to power and electrical questions, such as [When is an ATS alarm a failed transfer?](https://datacentertraining.us/answers/ats-alarm-failed-transfer.html), [What should a UPS load bank test record include?](https://datacentertraining.us/answers/ups-load-bank-test-record.html), [Why reconcile electrical panel schedules?](https://datacentertraining.us/answers/electrical-panel-schedule.html). [See them all →](https://datacentertraining.us/answers/#power)
+**Field answers:** short, sourced answers to power and electrical questions, such as [When is an ATS alarm a failed transfer?](https://datacentertraining.us/answers/ats-alarm-failed-transfer.html), [What should a UPS load bank test record include?](https://datacentertraining.us/answers/ups-load-bank-test-record.html), [Why reconcile electrical panel schedules?](https://datacentertraining.us/answers/electrical-panel-schedule.html). [See them all](https://datacentertraining.us/answers/#power)
 
 This guide is general educational information, not engineering, legal, or compliance advice. Follow your site's procedures, the equipment manufacturer's instructions, and the codes adopted in your jurisdiction.
 
@@ -304,8 +304,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 Our Power & Electrical courses cover the full electrical chain, from fundamentals to UPS, generators, batteries, and arc flash safety.
 
-- [See the Power Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the power bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

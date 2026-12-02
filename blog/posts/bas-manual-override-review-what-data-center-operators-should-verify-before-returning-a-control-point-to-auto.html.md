@@ -131,7 +131,7 @@ October 18, 2026
 
 ### Data Center Environmental Compliance Walkthrough: What EHS Managers Should Verify Before an Audit
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

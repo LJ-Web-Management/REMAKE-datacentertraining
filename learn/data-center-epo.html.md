@@ -108,7 +108,7 @@ For the wider safety picture, read the [data center safety guide](https://datace
 
 **Could you find the EPO in your data hall blindfolded?** Ten questions on data center safety.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## EPO training for data center teams
 
@@ -125,7 +125,7 @@ Safe activation and reset procedures for data center Emergency Power Off systems
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-epo-procedures)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-epo-procedures)
 
 ### [Data Center Electrical Safety Training](https://datacentertraining.us/courses/data-center-electrical-safety.html)
 
@@ -138,7 +138,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -151,7 +151,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Incident Response & Troubleshooting](https://datacentertraining.us/courses/incident-response-troubleshooting.html)
 
@@ -164,7 +164,7 @@ Systematic troubleshooting and root-cause analysis to cut MTTR.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=incident-response-troubleshooting)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
+- [Add to cart](https://datacentertraining.us/cart.html?add=incident-response-troubleshooting)
 
 ## Frequently asked questions
 
@@ -206,7 +206,7 @@ Everyone who works unescorted in the IT space should know where the EPO stations
 
 Switchgear, UPS, PDUs, and where the EPO cuts in.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-safety.html)
 
@@ -214,7 +214,7 @@ Read the guide →
 
 Arc flash, LOTO, batteries, EPO, and clean agents.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/data-center-electrical-safety-training.html)
 
@@ -222,7 +222,7 @@ Read the guide →
 
 NFPA 70E, switching, and qualified-person training.
 
-See the training →
+See the training
 
 [Course](https://datacentertraining.us/courses/data-center-epo-procedures.html)
 
@@ -230,7 +230,7 @@ See the training →
 
 Activation, shutdown sequences, testing, and recovery.
 
-View the course →
+View the course
 
 This guide is general educational information, not engineering or code compliance advice. Your authority having jurisdiction and the edition of the NEC and NFPA 75 it has adopted decide what your facility needs.
 
@@ -239,7 +239,7 @@ This guide is general educational information, not engineering or code complianc
 Online EPO, electrical safety, and incident response courses for data center operators and technicians, with team seats and progress tracking.
 
 - [See the EPO Course](https://datacentertraining.us/courses/data-center-epo-procedures.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

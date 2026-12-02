@@ -180,7 +180,7 @@ November 4, 2026
 
 ### Data Center Cooling Tower Blowdown Checks: What Facilities Teams Should Verify Before Chemical Service
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

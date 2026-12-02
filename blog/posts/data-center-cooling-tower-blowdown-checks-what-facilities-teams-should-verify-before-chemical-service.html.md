@@ -128,7 +128,7 @@ November 1, 2026
 
 ### Data Center Electrical One-Line Review: What Supervisors Should Verify Before Switching
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

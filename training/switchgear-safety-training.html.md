@@ -76,7 +76,7 @@ Arc flash calculations assume that breakers trip as designed. A breaker that has
 
 **Main, tie, or feeder?** Ten questions on power and electrical systems.
 
-[Take the Power Quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
+[Take the power quiz](https://datacentertraining.us/quizzes/power-electrical-quiz.html)
 
 ## Switchgear and power distribution safety courses
 
@@ -91,7 +91,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 ### [Data Center Electrical Safety Training](https://datacentertraining.us/courses/data-center-electrical-safety.html)
 
@@ -104,7 +104,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Power Distribution Systems Fundamentals](https://datacentertraining.us/courses/power-distribution-systems-fundamentals.html)
 
@@ -117,7 +117,7 @@ Core power distribution theory behind PDUs, panels, and branch circuits.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-distribution-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-distribution-systems-fundamentals)
 
 Save 38% with the bundle
 
@@ -125,8 +125,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -165,7 +165,7 @@ Yes. Medium-voltage switchgear has different equipment, approach boundaries, tes
 
 Boundaries, labels, PPE, and requirements.
 
-See the training →
+See the training
 
 [Training](https://datacentertraining.us/training/data-center-electrical-safety-training.html)
 
@@ -173,7 +173,7 @@ See the training →
 
 NFPA 70E, OSHA, and in-house programs.
 
-See the training →
+See the training
 
 [Training](https://datacentertraining.us/training/lockout-tagout-training.html)
 
@@ -181,7 +181,7 @@ See the training →
 
 Controlling hazardous energy in critical facilities.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -189,7 +189,7 @@ See the training →
 
 From utility service to rack PDU.
 
-Read the guide →
+Read the guide
 
 This page is general educational information, not engineering advice. Follow your site's electrical safety program, switching procedures, and the equipment manufacturer's instructions.
 
@@ -198,7 +198,7 @@ This page is general educational information, not engineering advice. Follow you
 Online arc flash, electrical safety, and power distribution courses for data center electricians and critical facilities technicians.
 
 - [See the Power & Electrical Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

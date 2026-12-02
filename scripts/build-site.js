@@ -1523,7 +1523,10 @@ function headBlock(mdPath) {
     '<!-- dct:head -->',
     '<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src \'none\'; base-uri \'self\'">',
     '<meta name="referrer" content="strict-origin-when-cross-origin">',
-    '<meta name="theme-color" content="#ffffff">',
+    '<meta name="theme-color" content="#f3f4f1">',
+    '<link rel="preconnect" href="https://fonts.googleapis.com">',
+    '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
+    '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap">',
     mdPath ? '<link rel="alternate" type="text/markdown" href="/' + mdPath + '" title="Markdown">' : null,
     '<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">',
     '<link rel="alternate" type="application/json" href="/.well-known/mcp.json" title="WebMCP manifest">',
@@ -1701,7 +1704,7 @@ function hoursLabel(h) {
 
 // Add to Cart works without JavaScript too: the link opens cart.html?add=<slug>.
 function cartButtonHtml(P, slug, title, cls) {
-  return '<a class="' + cls + '" href="' + P + 'cart.html?add=' + slug + '" data-cart-add="' + slug + '" data-cart-name="' + esc(title) + '" rel="nofollow">Add to Cart</a>';
+  return '<a class="' + cls + '" href="' + P + 'cart.html?add=' + slug + '" data-cart-add="' + slug + '" data-cart-name="' + esc(title) + '" rel="nofollow">Add to cart</a>';
 }
 
 function courseRowsHtml(slugs, d, P, rel) {
@@ -1726,7 +1729,7 @@ function bundleOfferHtml(id, d, P, rel) {
     '<div class="bundle-offer-copy"><p class="bundle-offer-kicker">Save ' + b.savings_percent + '% with the bundle</p>' +
     '<p class="bundle-offer-name">' + esc(b.name) + '</p>' +
     '<p class="bundle-offer-meta">' + b.course_count + ' courses &middot; ' + b.total_hours + ' hours &middot; <strong>' + usd(b.price_usd) + '</strong> per seat, instead of <s>' + usd(b.list_price_usd) + '</s> bought separately</p></div>' +
-    '<div class="bundle-offer-actions"><a class="btn btn-primary" href="' + P + 'checkout.html?item=' + b.id + '">Enroll in the Bundle</a><a class="btn btn-secondary" href="' + P + 'bundles.html">Compare Bundles</a></div></div>';
+    '<div class="bundle-offer-actions"><a class="btn btn-primary" href="' + P + 'checkout.html?item=' + b.id + '">Enroll in the bundle</a><a class="btn btn-secondary" href="' + P + 'bundles.html">Compare bundles</a></div></div>';
 }
 
 function applyBlocks(rel, html, d) {
@@ -1743,7 +1746,7 @@ function bundleUpsellHtml(course, d, P) {
   const b = d.bundles.find((x) => x.track === course.track);
   return '<div class="bundle-upsell">\n                This course is part of the <strong>' + esc(b.name) + '</strong> (' + b.course_count + ' courses). ' +
     'Buy the bundle for ' + usd(b.price_usd) + ' instead of ' + usd(b.list_price_usd) + ' separately &mdash; ' +
-    '<a href="' + P + 'checkout.html?item=' + b.id + '">save ' + usd(b.savings_usd) + ' &rarr;</a>\n              </div>';
+    '<a href="' + P + 'checkout.html?item=' + b.id + '">save ' + usd(b.savings_usd) + '</a>\n              </div>';
 }
 
 // Card icons: an emoji in .topic-card-icon or .feature-icon becomes the

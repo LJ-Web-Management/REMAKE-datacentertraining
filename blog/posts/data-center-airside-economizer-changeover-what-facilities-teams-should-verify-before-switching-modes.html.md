@@ -170,7 +170,7 @@ November 13, 2026
 
 ### Colocation Power Turn-Up Readiness: What Facilities Teams Should Verify Before Energizing a Customer Suite
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

@@ -51,7 +51,7 @@ Design resilient infrastructure and DR plans that survive real failures — not 
 $307.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=disaster-recovery-business-continuity)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
+- [Add to cart](https://datacentertraining.us/cart.html?add=disaster-recovery-business-continuity)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

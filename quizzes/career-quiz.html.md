@@ -99,37 +99,37 @@ Every path below has room to grow from entry-level technician to leadership. Exp
 
 Electricians and power technicians who keep switchgear, UPS systems, and generators ready.
 
-See the role →
+See the role
 
 ### [Cooling and Mechanical](https://datacentertraining.us/careers/data-center-jobs.html#hvac-technician)
 
 HVAC and mechanical technicians who move the heat out of the building.
 
-See the role →
+See the role
 
 ### [Facilities Operations](https://datacentertraining.us/careers/data-center-jobs.html#critical-facilities-technician)
 
 The 24/7 team that runs procedures, maintenance, and incident response.
 
-See the role →
+See the role
 
 ### [Security and Compliance](https://datacentertraining.us/careers/data-center-jobs.html#security-officer)
 
 Access control, surveillance, and audit readiness.
 
-See the role →
+See the role
 
 ### [Design and Commissioning](https://datacentertraining.us/careers/data-center-jobs.html#design-engineer)
 
 Engineers who plan redundancy and prove systems work before go-live.
 
-See the role →
+See the role
 
 ### [Monitoring and IT](https://datacentertraining.us/careers/data-center-jobs.html#noc-technician)
 
 NOC, DCIM, controls, and data center technicians.
 
-See the role →
+See the role
 
 ## Ready for More?
 
@@ -141,7 +141,7 @@ Learn how to break in, then test your technical knowledge.
 
 A step-by-step plan from first course to first job.
 
-Read the guide →
+Read the guide
 
 [Quiz](https://datacentertraining.us/quizzes/data-center-basics-quiz.html)
 
@@ -149,7 +149,7 @@ Read the guide →
 
 Ten beginner questions on how facilities work.
 
-Take the quiz →
+Take the quiz
 
 [Careers](https://datacentertraining.us/careers/interview-questions.html)
 
@@ -157,14 +157,14 @@ Take the quiz →
 
 Practice answers for data center technician interviews.
 
-Start practicing →
+Start practicing
 
 ## Start Training for Your Path
 
 Every course is self-paced and online, with a certificate of completion when you finish. Start with one course or save with a bundle for your track.
 
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Courses by Role](https://datacentertraining.us/who.html)
 
 ---

@@ -140,7 +140,7 @@ You can get into cabling without a degree. What gets you hired is evidence that 
 
 **Know your data center safety basics?** Ten questions on electrical, raised floor, and lifting hazards.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## Career path: from cabling to network or data center technician
 
@@ -168,7 +168,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 ### [Server Room Ergonomics and Manual Handling Training](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html)
 
@@ -181,7 +181,7 @@ Safe lifting and ergonomic practices for server room and data hall work.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=server-room-ergonomics-manual-handling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=server-room-ergonomics-manual-handling)
 
 ### [Data Center Raised Floor and Confined Space Awareness Training](https://datacentertraining.us/courses/data-center-raised-floor-confined-space.html)
 
@@ -194,7 +194,7 @@ Confined space awareness and safe practices for working under a raised floor.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-raised-floor-confined-space)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-raised-floor-confined-space)
 
 ### [Data Center Electrical Safety Training](https://datacentertraining.us/courses/data-center-electrical-safety.html)
 
@@ -207,7 +207,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html)
 
@@ -220,7 +220,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 Save 42% with the bundle
 
@@ -228,8 +228,8 @@ Monitoring & Smart Facility Bundle
 
 4 courses · 22 hours · **$437.99** per seat, instead of ~~$756.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-monitoring-smart-facility)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -269,7 +269,7 @@ Project-based cabling jobs often end when the build finishes, though contractors
 
 The operator-side role many cabling techs move into.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/entry-level-data-center-jobs.html)
 
@@ -277,7 +277,7 @@ Read the guide →
 
 Every common first job and what it takes to land one.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/ai-data-center-jobs.html)
 
@@ -285,7 +285,7 @@ Read the guide →
 
 How high-density AI builds are changing the work.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-safety.html)
 
@@ -293,7 +293,7 @@ Read the guide →
 
 Electrical, raised floor, battery, and fire suppression hazards explained.
 
-Read the guide →
+Read the guide
 
 This guide is general career information, not legal, safety, or employment advice. Duties, schedules, and pay vary by employer and location. Follow your employer's safety program and site procedures.
 
@@ -302,7 +302,7 @@ This guide is general career information, not legal, safety, or employment advic
 Learn fiber and copper cabling, safe lifting, raised floor hazards, and electrical safety in self-paced courses.
 
 - [See the Monitoring & Smart Facility Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

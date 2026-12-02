@@ -116,7 +116,7 @@ November 28, 2026
 
 ### Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

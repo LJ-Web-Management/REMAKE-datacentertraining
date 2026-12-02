@@ -51,7 +51,7 @@ Understand the building automation systems that tie HVAC, power, and monitoring 
 $179.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=building-automation-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=building-automation-systems-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

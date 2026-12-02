@@ -169,7 +169,7 @@ September 30, 2026
 
 ### Disaster Recovery Runbook Testing for Data Center Facilities Teams
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

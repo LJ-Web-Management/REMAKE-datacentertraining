@@ -140,7 +140,7 @@ September 24, 2026
 
 ### What Cooling Technicians Should Verify Before Opening a Refrigerant Circuit
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

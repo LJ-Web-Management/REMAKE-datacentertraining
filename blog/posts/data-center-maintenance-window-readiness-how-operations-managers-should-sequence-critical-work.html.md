@@ -128,7 +128,7 @@ November 18, 2026
 
 ### VRLA Battery Room Pre-Task Readiness: What Data Center Technicians Should Verify Before Service
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

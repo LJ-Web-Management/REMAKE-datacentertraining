@@ -99,7 +99,7 @@ Many data centers contract officers from a security services firm and keep a sma
 
 **Ready for an access control audit?** Ten questions on data center security and compliance.
 
-[Take the Security Quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
+[Take the security quiz](https://datacentertraining.us/quizzes/security-compliance-quiz.html)
 
 ## Courses for data center security officers and managers
 
@@ -114,7 +114,7 @@ Foundational physical security and access control practices for data hall enviro
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-physical-security-access-control)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-physical-security-access-control)
 
 ### [Access Control & Physical Security](https://datacentertraining.us/courses/access-control-physical-security.html)
 
@@ -127,7 +127,7 @@ Practical security training for facility staff — access control, surveillance,
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=access-control-physical-security)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
+- [Add to cart](https://datacentertraining.us/cart.html?add=access-control-physical-security)
 
 ### [Security & Compliance for Data Centers](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 
@@ -140,7 +140,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 ### [Data Center Fire Suppression System Safety Training (Clean Agent Systems)](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -153,7 +153,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 ## Frequently asked questions
 
@@ -193,7 +193,7 @@ Common choices are the IFPO Certified Protection Officer (CPO) for line officers
 
 Officer, SOC, and security manager roles.
 
-See the roles →
+See the roles
 
 [Guide](https://datacentertraining.us/learn/anti-tailgating.html)
 
@@ -201,7 +201,7 @@ See the roles →
 
 Mantraps, portals, turnstiles, and anti-passback.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/data-center-security-training.html)
 
@@ -209,7 +209,7 @@ Read the guide →
 
 Certifications and courses for security teams.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/data-center-security-compliance.html)
 
@@ -217,7 +217,7 @@ See the training →
 
 Layers of security plus SOC 2 and ISO 27001.
 
-Read the guide →
+Read the guide
 
 This guide is general educational information, not legal advice. Security officer licensing, firearms, and use-of-force rules are set by each state and locality; check current requirements before hiring or deploying officers.
 
@@ -226,7 +226,7 @@ This guide is general educational information, not legal advice. Security office
 Online access control, physical security, compliance, and fire suppression safety courses for data center security teams.
 
 - [See Security Training](https://datacentertraining.us/training/data-center-security-training.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

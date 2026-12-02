@@ -122,7 +122,7 @@ Time-synchronize every data source, from power analyzers to BMS trends, so the t
 
 **How well do you know Tiers and design?** Test yourself on redundancy, Tier levels, and testing.
 
-[Take the Tiers & Design Quiz](https://datacentertraining.us/quizzes/tiers-design-quiz.html)
+[Take the Tiers and design quiz](https://datacentertraining.us/quizzes/tiers-design-quiz.html)
 
 ## Handover to operations
 
@@ -172,7 +172,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 ### [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html)
 
@@ -185,7 +185,7 @@ Design data center facilities that scale — from site selection to redundancy s
 $312.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-design-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-design-fundamentals)
 
 ### [Tier Infrastructure Fundamentals](https://datacentertraining.us/courses/tier-infrastructure-fundamentals.html)
 
@@ -198,7 +198,7 @@ Understand and assess TIER I–IV infrastructure without the formal certificatio
 $280.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=tier-infrastructure-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=tier-infrastructure-fundamentals)
 
 ### [UPS Operations & Load Testing](https://datacentertraining.us/courses/ups-operations-load-testing.html)
 
@@ -211,7 +211,7 @@ Master UPS operations, battery testing, and load-bank procedures.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-operations-load-testing)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
 
 ### [Generator Operations & Maintenance](https://datacentertraining.us/courses/generator-operations-maintenance.html)
 
@@ -224,7 +224,7 @@ Size, test, and maintain backup generators with confidence.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-operations-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
 
 ### [Monitoring, Automation & BMS Systems](https://datacentertraining.us/courses/monitoring-automation-bms-systems.html)
 
@@ -237,7 +237,7 @@ Design a monitoring and BMS strategy that catches problems before they cause dow
 $276.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=monitoring-automation-bms-systems)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
+- [Add to cart](https://datacentertraining.us/cart.html?add=monitoring-automation-bms-systems)
 
 Save 42% with the bundle
 
@@ -245,8 +245,8 @@ Design, Planning & Commissioning Bundle
 
 4 courses · 28 hours · **$586.99** per seat, instead of ~~$1,011.96~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-design-planning)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -276,7 +276,7 @@ Want to work in commissioning? See [commissioning and startup training](https://
 
 Concurrent maintainability, fault tolerance, and what certification means.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -284,7 +284,7 @@ Read the guide →
 
 The UPS, generator, and transfer systems that IST puts to the test.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-jobs.html#commissioning-agent)
 
@@ -292,7 +292,7 @@ Read the guide →
 
 What the role involves and how people move into it.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/data-center-cooling.html)
 
@@ -300,9 +300,9 @@ See the role →
 
 Chillers, CRAHs, and containment, the systems behind the temperature criteria.
 
-Read the guide →
+Read the guide
 
-**Field answers:** short, sourced answers to design and commissioning questions, such as [Which dependencies belong in an IST scenario?](https://datacentertraining.us/answers/integrated-systems-testing-scenarios.html), [How do you keep commissioning issues from disappearing?](https://datacentertraining.us/answers/commissioning-issue-log.html), [What belongs in a single point of failure register?](https://datacentertraining.us/answers/single-point-of-failure-register.html). [See them all →](https://datacentertraining.us/answers/#design)
+**Field answers:** short, sourced answers to design and commissioning questions, such as [Which dependencies belong in an IST scenario?](https://datacentertraining.us/answers/integrated-systems-testing-scenarios.html), [How do you keep commissioning issues from disappearing?](https://datacentertraining.us/answers/commissioning-issue-log.html), [What belongs in a single point of failure register?](https://datacentertraining.us/answers/single-point-of-failure-register.html). [See them all](https://datacentertraining.us/answers/#design)
 
 This guide is general educational information, not engineering, legal, or compliance advice. Commissioning scope, terms, and acceptance criteria vary by owner and project; follow your project's commissioning plan, the manufacturer's instructions, and the codes adopted in your jurisdiction.
 
@@ -310,8 +310,8 @@ This guide is general educational information, not engineering, legal, or compli
 
 Our Design, Planning & Commissioning courses cover design fundamentals, Tier infrastructure, capacity planning, and commissioning and start-up.
 
-- [See the Design Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the design bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

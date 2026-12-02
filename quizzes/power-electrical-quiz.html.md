@@ -126,7 +126,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [UPS Systems Fundamentals](https://datacentertraining.us/courses/ups-systems-fundamentals.html)
 
@@ -139,7 +139,7 @@ Foundational UPS theory to complement hands-on operations and load testing.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-systems-fundamentals)
 
 ### [UPS Operations & Load Testing](https://datacentertraining.us/courses/ups-operations-load-testing.html)
 
@@ -152,7 +152,7 @@ Master UPS operations, battery testing, and load-bank procedures.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=ups-operations-load-testing)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
+- [Add to cart](https://datacentertraining.us/cart.html?add=ups-operations-load-testing)
 
 ### [Generator Operations & Maintenance](https://datacentertraining.us/courses/generator-operations-maintenance.html)
 
@@ -165,7 +165,7 @@ Size, test, and maintain backup generators with confidence.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-operations-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
 
 ### [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html)
 
@@ -178,7 +178,7 @@ NFPA 70E arc flash safety specific to data center switchgear and power distribut
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-arc-flash-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-arc-flash-safety)
 
 Save 38% with the bundle
 
@@ -186,8 +186,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Keep Going
 
@@ -197,19 +197,19 @@ Brush up with a guide, or try another quiz.
 
 The guide behind this quiz, from the grid to the rack.
 
-Read the guide →
+Read the guide
 
 ### [Data Center Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 Arc flash, LOTO, batteries, and confined spaces.
 
-Take the quiz →
+Take the quiz
 
 ### [Which Career Fits You?](https://datacentertraining.us/quizzes/career-quiz.html)
 
 Find your data center role in ten questions.
 
-Find my match →
+Find my match
 
 ---
 

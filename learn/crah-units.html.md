@@ -93,7 +93,7 @@ CRAH technician is usually not a formal job title. The work is done by data cent
 
 **CRAH or CRAC? Supply or return?** Ten questions on data center cooling.
 
-[Take the Cooling Quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
+[Take the cooling quiz](https://datacentertraining.us/quizzes/cooling-quiz.html)
 
 ## Data center cooling and HVAC courses
 
@@ -108,7 +108,7 @@ Hands-on troubleshooting skills for CRAC/CRAH systems and common cooling failure
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=hvac-troubleshooting-essentials)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
+- [Add to cart](https://datacentertraining.us/cart.html?add=hvac-troubleshooting-essentials)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -121,7 +121,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -134,7 +134,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Data Center Cooling System and Refrigerant Safety Training](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html)
 
@@ -147,7 +147,7 @@ Refrigerant handling and cooling system safety practices specific to data center
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-cooling-refrigerant-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-cooling-refrigerant-safety)
 
 Save 42% with the bundle
 
@@ -155,8 +155,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -194,7 +194,7 @@ Not for work on chilled water CRAHs, which contain no refrigerant. Anyone who op
 
 Air, chilled water, economizers, and liquid cooling.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-hvac-technician.html)
 
@@ -202,7 +202,7 @@ Read the guide →
 
 Chillers, CRAH units, and refrigerant safety.
 
-See the role →
+See the role
 
 [Training](https://datacentertraining.us/training/liquid-cooling-training.html)
 
@@ -210,7 +210,7 @@ See the role →
 
 CDUs, cold plates, and safe work on liquid-cooled racks.
 
-See the training →
+See the training
 
 [Guide](https://datacentertraining.us/learn/data-center-bms.html)
 
@@ -218,7 +218,7 @@ See the training →
 
 How the BMS controls and watches cooling units.
 
-Read the guide →
+Read the guide
 
 This guide is general educational information. Follow the equipment manufacturer's instructions and your site's procedures for any maintenance work.
 
@@ -226,8 +226,8 @@ This guide is general educational information. Follow the equipment manufacturer
 
 Online HVAC troubleshooting, cooling design, mechanical maintenance, and refrigerant safety courses for data center technicians.
 
-- [See the Cooling Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the cooling bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

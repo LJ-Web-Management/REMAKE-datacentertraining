@@ -157,7 +157,7 @@ November 27, 2026
 
 ### Data Center Temporary Badge Closeout: What Security Leads Should Verify After Contractor Work
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

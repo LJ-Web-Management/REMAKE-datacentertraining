@@ -199,7 +199,7 @@ October 20, 2026
 
 ### BAS Manual Override Review: What Data Center Operators Should Verify Before Returning a Control Point to Auto
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

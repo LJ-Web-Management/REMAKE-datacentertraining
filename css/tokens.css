@@ -1,97 +1,87 @@
 /* ════════════════════════════════════════════════════════════════
-   Apple Liquid Glass — design tokens
-   Drop into any project. Reference everything via var(--…);
-   never hard-code a raw value that a token already names.
+   datacentertraining.us — design tokens (remake)
+
+   Direction: a plain, technical reference look. Paper-grey page, ink text,
+   one accent (a deep switchgear green) used sparingly, IBM Plex for type.
+   Rules this file enforces, from the unslop / senior-eye guides:
+   - Neutrals are lightly tinted, never pure grey, never #000/#fff grounds.
+   - One accent, roughly a tenth of the screen or less. Near-black is the
+     second emphasis fill, not a second hue. No indigo/violet.
+   - No gradients, glows, or blurred orbs: the old gradient tokens resolve
+     to solid fills so every rule that used them goes flat.
+   - One corner language (soft-square), no pills next to rectangles.
+   - Shadows only on things that float (menus, dialogs, popovers).
+   Reference everything via var(--…); never hard-code a value a token names.
    ════════════════════════════════════════════════════════════════ */
 
 :root {
-  /* ── Neutrals (the interface skeleton) ── */
-  --bg:        #f5f5f7;   /* page ground — COOL grey-white, never warm/cream */
-  --surface:   #ffffff;   /* panels / cards */
-  --hover:     #fbfbfd;   /* row hover tint */
-  --text:      #1d1d1f;   /* primary text / titles */
-  --text-body: #424245;   /* long-form body */
-  --text-2:    #6e6e73;   /* secondary / summary / meta */
-  --text-3:    #6e6e73;   /* tertiary / captions — darkened from #86868b to clear WCAG AA (4.5:1) at small sizes */
-  --text-4:    #aeaeb2;   /* placeholder / quaternary */
-  --faint:     #d2d2d7;   /* index numbers, arrows, dividers (very light) */
-  --hairline:  rgba(0,0,0,0.07);   /* the divider line — used everywhere */
+  /* ── Neutrals (green-grey tint, chroma ≈ 0.01) ── */
+  --bg:        #f3f4f1;   /* page ground */
+  --surface:   #fafbf8;   /* raised fill step (2-3% lighter than the page) */
+  --hover:     #eaece7;   /* row hover: one fill step darker */
+  --text:      #1a2420;   /* primary ink */
+  --text-body: #2c3631;   /* long-form body */
+  --text-2:    #545e58;   /* secondary (~68% toward the page), 6:1 on --bg */
+  --text-3:    #5c6660;   /* captions; kept at WCAG AA for small sizes */
+  --text-4:    #848c87;   /* placeholder / disabled */
+  --faint:     #c6cbc5;   /* index numbers, dividers */
+  --hairline:  rgba(26,36,32,0.11);   /* 1px separator, ~11% of ink */
+  --field:     rgba(26,36,32,0.22);   /* input edge, 3:1 against the page */
 
-  /* ── Accents (emphasis ONLY — body stays grayscale) ── */
-  --accent:      #4f46e5;  /* brand indigo — primary action / link / focus */
-  --accent-link: #4338ca;  /* link/tag text on tinted ground */
-  --accent-tint: rgba(79,70,229,0.1);
-  --indigo:      #7c3aed;  /* gradient 2nd stop / supporting */
-  --x-blue:      #1d9bf0;  /* platform / brand mark (e.g. X) */
-  --heat:        #ff6b00;  /* heat / "hottest" accent */
-  --heat-bg:     rgba(255,107,0,0.1);
-  --live:        #30d158;  /* live / online (pulsing dot) */
+  /* ── Accent: one hue ── */
+  --accent:      #1e6a46;  /* switchgear green: primary action, focus, links */
+  --accent-link: #175638;  /* link text and hover fill */
+  --accent-tint: rgba(30,106,70,0.08);
+  --indigo:      #1a2420;  /* legacy name: now near-black */
+  --x-blue:      #1a2420;
+  --heat:        #a8431a;  /* warnings / hazard only */
+  --heat-bg:     rgba(168,67,26,0.08);
+  --live:        #2a7d4f;
 
-  /* ── Signature gradients (hero / CTA / placeholder art ONLY) ── */
-  --grad-blue: linear-gradient(135deg, #6366f1 0%, #7c3aed 100%);
-  --grad-warm: linear-gradient(135deg, #ff9f0a 0%, #ff375f 100%);
-  --grad-green:linear-gradient(135deg, #30d158 0%, #0a84ff 100%);
-  --grad-cta:  linear-gradient(135deg, #6366f1 0%, #7c3aed 100%);
+  /* ── Legacy gradient tokens: solid fills now ── */
+  --grad-blue:  #1a2420;
+  --grad-warm:  #a8431a;
+  --grad-green: #1e6a46;
+  --grad-cta:   #1a2420;   /* CTA bands and the featured bundle: ink, not a gradient */
 
   /* ── Type ── */
-  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display',
-          'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-  --mono: ui-monospace, 'SF Mono', Menlo, monospace;
+  --font: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
-  /* ── Radius (semantic tiers — don't invent in-between values) ── */
-  --r-pill:  999px;  /* pills / segmented controls / tags / buttons */
-  --r-chip:  6px;    /* tiny marks (platform badge, brand monogram) */
-  --r-thumb: 12px;   /* thumbnails / small squares */
-  --r-card:  18px;   /* standard card */
-  --r-panel: 22px;   /* large panel / section container */
-  --r-hero:  26px;   /* hero / CTA / focal card */
-  --r-sheet: 16px;   /* overlay sheet/modal buttons — between thumb and card, for stacked full-width actions */
+  /* ── Radius: one soft-square language ── */
+  --r-pill:  6px;   /* buttons, tags, segmented controls (no capsules) */
+  --r-chip:  4px;
+  --r-thumb: 6px;
+  --r-card:  8px;
+  --r-panel: 10px;
+  --r-hero:  10px;
+  --r-sheet: 8px;
 
-  /* ── Shadow (two-layer: tight contact + soft spread; never one hard shadow) ── */
-  --sh-card:    0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.05);
-  --sh-panel:   0 1px 3px rgba(0,0,0,0.05), 0 14px 40px rgba(0,0,0,0.05);
-  --sh-lift:    0 12px 32px rgba(0,0,0,0.1);          /* hover lift, with translateY(-3px) */
-  --sh-cta:     0 20px 54px rgba(79,70,229,0.28);     /* colored CTA — tinted shadow */
-  --sh-overlay: 0 2px 8px rgba(0,0,0,0.10), 0 30px 80px rgba(0,0,0,0.24); /* modal/sheet/popover — deeper than panel, still two-layer */
+  /* ── Shadow: floating elements only ── */
+  --sh-card:    none;
+  --sh-panel:   none;
+  --sh-lift:    none;
+  --sh-cta:     none;
+  --sh-overlay: 0 1px 2px rgba(26,36,32,0.06), 0 8px 24px rgba(26,36,32,0.10);
 
-  /* ── Component greys (semantic — don't hand-pick a one-off grey) ── */
-  --track:  #e8e8ed;  /* progress/meter track, toggle-off track — visible-but-quiet fill grey */
+  --track:  #dfe2dc;
 
-  /* ── Layout ── */
-  --max-read: 720px;   /* reading column */
-  --max-grid: 1080px;  /* grid / dense column */
-  --pad-x:    22px;    /* container side padding */
+  /* ── Layout (4px grid) ── */
+  --max-read: 720px;
+  --max-grid: 1160px;
+  --pad-x:    24px;
 }
 
-/* Base reset + page ground (optional — include if not already set) */
-/*
-*  { margin: 0; padding: 0; box-sizing: border-box; }
-body {
-  background: var(--bg); color: var(--text); font-family: var(--font);
-  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
-  line-height: 1.6;
-}
-*/
-
-/* The sticky nav is solid (see .glass-nav in style.css); glass frost is only
-   for chips on a colored ground. */
-.glass-chip {            /* glass element ON a colored ground (needs blur orbs behind) */
-  background: rgba(255,255,255,0.16);
-  border: 1px solid rgba(255,255,255,0.22);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+.glass-chip {
+  background: rgba(250,251,248,0.10);
+  border: 1px solid rgba(250,251,248,0.22);
 }
 
-/* Live/online pulsing dot — transform/opacity only, so it composites off the main thread.
-   Markup: <span class="dot"></span> with position:relative + a ::after ring (see style.css .eyebrow .dot). */
 @keyframes pulse-dot {
-  0%   { transform: scale(1); opacity: 0.5; }
-  70%  { transform: scale(3); opacity: 0; }
-  100% { transform: scale(3); opacity: 0; }
+  0%, 100% { opacity: 1; }
 }
 
-/* Motion easing (see motion.md) — spring-like curves, CSS-first */
 :root {
-  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);   /* enter: sheets/dialogs/popovers (~400ms) */
-  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1); /* small moves: hover, segmented slide (~200ms) */
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
 }

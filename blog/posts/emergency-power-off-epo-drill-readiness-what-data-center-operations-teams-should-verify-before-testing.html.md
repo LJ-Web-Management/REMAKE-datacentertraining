@@ -183,7 +183,7 @@ September 27, 2026
 
 ### Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

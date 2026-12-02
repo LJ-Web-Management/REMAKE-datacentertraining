@@ -167,7 +167,7 @@ November 10, 2026
 
 ### Data Center Chiller Approach Temperature: A Troubleshooting Checklist for Facilities Teams
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

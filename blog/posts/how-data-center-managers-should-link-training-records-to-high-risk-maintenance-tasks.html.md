@@ -151,7 +151,7 @@ November 11, 2026
 
 ### DCIM Alarm Escalation Drills: What Data Center Operators Should Test Before Relying on Automation
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

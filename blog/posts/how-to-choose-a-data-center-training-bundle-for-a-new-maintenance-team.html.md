@@ -159,7 +159,7 @@ October 6, 2026
 
 ### Static Transfer Switch Alarm Response: What Data Center Operators Should Verify Before a Load Transfer
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

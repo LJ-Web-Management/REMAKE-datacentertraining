@@ -147,7 +147,7 @@ October 23, 2026
 
 ### Data Center Hot Work Permit Readiness: What Facilities Managers Should Verify Before Welding Near Critical Equipment
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

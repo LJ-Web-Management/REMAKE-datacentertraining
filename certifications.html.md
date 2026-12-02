@@ -106,8 +106,8 @@ It does not show that the person is qualified or authorized to do specific work 
 
 Browse the full course catalog or save with a role-based bundle.
 
-- [Browse All Courses →](https://datacentertraining.us/courses.html)
-- [See Bundles →](https://datacentertraining.us/bundles.html)
+- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See Bundles](https://datacentertraining.us/bundles.html)
 
 ---
 

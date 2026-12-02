@@ -51,7 +51,7 @@ Foundational generator theory to complement hands-on operations and load-bank tr
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
 
 A certificate of completion is not a license or regulatory certification. It does not replace site-specific authorization, approved procedures, or task qualification, which your employer decides.
 

@@ -173,7 +173,7 @@
           '<button type="button" class="search-close" aria-label="Close search">Esc</button>' +
         '</form>' +
         '<div class="search-body"><div id="siteSearchResults" role="listbox" aria-label="Search results"></div></div>' +
-        '<div class="search-foot"><span class="search-keys"><kbd class="search-kbd">&uarr;</kbd> <kbd class="search-kbd">&darr;</kbd> to move, <kbd class="search-kbd">Enter</kbd> to open</span><a href="/search.html" id="siteSearchAll">See all results &rarr;</a></div>' +
+        '<div class="search-foot"><span class="search-keys"><kbd class="search-kbd">&uarr;</kbd> <kbd class="search-kbd">&darr;</kbd> to move, <kbd class="search-kbd">Enter</kbd> to open</span><a href="/search.html" id="siteSearchAll">See all results</a></div>' +
       '</div>';
     document.body.appendChild(overlay);
     input = overlay.querySelector('input');
@@ -250,7 +250,7 @@
       }
       list.innerHTML = (r.partial ? '<div class="search-section-label">Closest matches</div>' : '') +
         current.slice(0, 12).map(function (x, i) { return hitHtml(x.doc, r.tokens, 'sr-' + i); }).join('');
-      seeAll.textContent = 'See all ' + current.length + ' results →';
+      seeAll.textContent = 'See all ' + current.length + ' results';
     }).catch(function () {
       list.innerHTML = '<div class="search-empty">Search is unavailable right now. <a href="/search.html?q=' + encodeURIComponent(q) + '">Try the search page</a>.</div>';
     });

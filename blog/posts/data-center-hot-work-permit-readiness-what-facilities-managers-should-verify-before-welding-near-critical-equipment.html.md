@@ -138,7 +138,7 @@ October 19, 2026
 
 ### Data Center Fire Alarm Cause and Effect Testing: What Commissioning Teams Should Verify Before Handover
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

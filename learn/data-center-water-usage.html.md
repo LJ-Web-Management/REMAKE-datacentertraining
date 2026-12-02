@@ -155,7 +155,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Energy Efficiency & PUE Optimization](https://datacentertraining.us/courses/energy-efficiency-pue-optimization.html)
 
@@ -168,7 +168,7 @@ Cut operating costs with a measurable PUE optimization roadmap.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=energy-efficiency-pue-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=energy-efficiency-pue-optimization)
 
 ### [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html)
 
@@ -181,7 +181,7 @@ Hands-on mechanical maintenance — piping, chillers, and vibration diagnostics.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=mechanical-systems-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=mechanical-systems-maintenance)
 
 ### [Facility Environmental Compliance](https://datacentertraining.us/courses/facility-environmental-compliance.html)
 
@@ -194,7 +194,7 @@ Understand the environmental regulations that apply to your facility.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-environmental-compliance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
 
 Save 42% with the bundle
 
@@ -202,8 +202,8 @@ Cooling & Facilities Efficiency Bundle
 
 6 courses · 24 hours · **$549.99** per seat, instead of ~~$948.94~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-cooling-efficiency)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 Facility managers responsible for permits and reporting should also see [Facility Environmental Compliance](https://datacentertraining.us/courses/facility-environmental-compliance.html), and teams tracking efficiency targets should see [Energy Efficiency & PUE Optimization](https://datacentertraining.us/courses/energy-efficiency-pue-optimization.html).
 
@@ -244,7 +244,7 @@ Yes. Lawrence Berkeley National Laboratory estimates U.S. data center direct wat
 
 PUE, WUE, and CUE, and how to cut facility overhead.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-cooling.html)
 
@@ -252,7 +252,7 @@ Read the guide →
 
 Chillers, towers, economizers, and liquid cooling explained.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/ai-data-centers.html)
 
@@ -260,7 +260,7 @@ Read the guide →
 
 Why AI racks push cooling, power, and water decisions.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/data-center-hvac-technician.html)
 
@@ -268,7 +268,7 @@ Read the guide →
 
 The people who run chillers, towers, and water treatment.
 
-See the role →
+See the role
 
 [Research](https://datacentertraining.us/careers/how-many-jobs-does-a-data-center-create.html)
 
@@ -276,7 +276,7 @@ See the role →
 
 Construction and permanent jobs, with sources.
 
-Read the research →
+Read the research
 
 [Careers](https://datacentertraining.us/careers/ai-data-center-jobs.html)
 
@@ -284,7 +284,7 @@ Read the research →
 
 Roles opening up as AI campuses are built and operated.
 
-Explore jobs →
+Explore jobs
 
 This guide is general educational information, not engineering, environmental, or legal advice. Figures are national estimates with the years and scopes stated; check local utility, permit, and watershed data for any specific site.
 
@@ -292,8 +292,8 @@ This guide is general educational information, not engineering, environmental, o
 
 Our Cooling & Facilities Efficiency courses cover cooling design, PUE optimization, chillers, water treatment, and the maintenance that keeps them efficient.
 
-- [See the Cooling Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the cooling bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

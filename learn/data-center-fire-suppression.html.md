@@ -98,7 +98,7 @@ Clean agents are designed for occupied spaces at their normal concentrations, bu
 
 **Do you know what the pre-discharge alarm means?** Ten questions on data center safety.
 
-[Take the Safety Quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
+[Take the safety quiz](https://datacentertraining.us/quizzes/safety-quiz.html)
 
 ## Fire suppression and compliance training
 
@@ -113,7 +113,7 @@ Clean agent fire suppression safety for occupied data hall environments.
 $99.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-fire-suppression-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-fire-suppression-safety)
 
 ### [Lithium-Ion Battery Thermal Runaway and Emergency Response Training](https://datacentertraining.us/courses/lithium-ion-thermal-runaway-emergency-response.html)
 
@@ -126,7 +126,7 @@ Recognize and respond to lithium-ion battery thermal runaway before it escalates
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=lithium-ion-thermal-runaway-emergency-response)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
+- [Add to cart](https://datacentertraining.us/cart.html?add=lithium-ion-thermal-runaway-emergency-response)
 
 ### [Facility Environmental Compliance](https://datacentertraining.us/courses/facility-environmental-compliance.html)
 
@@ -139,7 +139,7 @@ Understand the environmental regulations that apply to your facility.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=facility-environmental-compliance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=facility-environmental-compliance)
 
 ## Frequently asked questions
 
@@ -179,7 +179,7 @@ Ventilate and make the area safe, notify the monitoring company, fire officials,
 
 Arc flash, LOTO, batteries, EPO, and clean agents.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-epo.html)
 
@@ -187,7 +187,7 @@ Read the guide →
 
 Emergency power off and how it ties to fire systems.
 
-Read the guide →
+Read the guide
 
 [Guide](https://datacentertraining.us/learn/data-center-standards.html)
 
@@ -195,7 +195,7 @@ Read the guide →
 
 NFPA, OSHA, TIA-942, ASHRAE, and ISO in one place.
 
-Read the guide →
+Read the guide
 
 [Course](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
 
@@ -203,7 +203,7 @@ Read the guide →
 
 Clean agents, detection, and safe work in protected rooms.
 
-View the course →
+View the course
 
 This guide is general educational information, not fire protection engineering or code compliance advice. Your authority having jurisdiction, your insurer, and a qualified fire protection engineer decide what your facility needs.
 
@@ -212,7 +212,7 @@ This guide is general educational information, not fire protection engineering o
 Online fire suppression, lithium-ion battery emergency response, and compliance courses for data center operators and compliance teams.
 
 - [See the Fire Suppression Course](https://datacentertraining.us/courses/data-center-fire-suppression-safety.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

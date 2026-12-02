@@ -148,7 +148,7 @@ October 8, 2026
 
 ### How to Choose a Data Center Training Bundle for a New Maintenance Team
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

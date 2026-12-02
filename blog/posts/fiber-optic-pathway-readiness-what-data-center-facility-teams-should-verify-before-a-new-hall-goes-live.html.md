@@ -121,7 +121,7 @@ October 11, 2026
 
 ### What a New Data Center Technician Should Learn in the First 90 Days
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

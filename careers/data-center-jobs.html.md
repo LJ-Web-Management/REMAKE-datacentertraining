@@ -65,7 +65,7 @@ Data center technicians (also called DCO technicians, data center operations tec
 - **How to prepare:** learn cabling with [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html), learn how sites track assets in [DCIM Platform Fundamentals](https://datacentertraining.us/courses/dcim-platform-fundamentals.html), and build safe habits with [Server Room Ergonomics and Manual Handling](https://datacentertraining.us/courses/server-room-ergonomics-manual-handling.html).
 - **Where it can lead:** senior technician, deployment lead, network engineer, data center operations manager, or a move into critical facilities.
 
-**Full guide:** [Data center technician: job description, requirements, and how to become one →](https://datacentertraining.us/careers/data-center-technician.html)
+**Full guide:** [Data center technician: job description, requirements, and how to become one](https://datacentertraining.us/careers/data-center-technician.html)
 
 ### NOC technician
 
@@ -91,7 +91,7 @@ Critical facilities technicians (also called critical environment technicians or
 - **How to prepare:** start with [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html), add [Mechanical Systems & Equipment Maintenance](https://datacentertraining.us/courses/mechanical-systems-maintenance.html), and learn how maintenance programs work in [Preventive Maintenance Planning](https://datacentertraining.us/courses/preventive-maintenance-planning.html).
 - **Where it can lead:** senior or lead technician, shift supervisor, chief engineer, facility manager, or commissioning.
 
-**Full guide:** [Critical facilities technician: the full role guide →](https://datacentertraining.us/careers/critical-facilities-technician.html)
+**Full guide:** [Critical facilities technician: the full role guide](https://datacentertraining.us/careers/critical-facilities-technician.html)
 
 ### Electrician
 
@@ -103,7 +103,7 @@ Data center electricians install, maintain, and troubleshoot the electrical dist
 - **How to prepare:** build on your trade with [Data Center Arc Flash Safety Training](https://datacentertraining.us/courses/data-center-arc-flash-safety.html), [Power Distribution Systems Fundamentals](https://datacentertraining.us/courses/power-distribution-systems-fundamentals.html), and [UPS Operations & Load Testing](https://datacentertraining.us/courses/ups-operations-load-testing.html).
 - **Where it can lead:** lead electrician, electrical supervisor, critical facilities engineer, commissioning technician, or chief engineer.
 
-**Full guide:** [Data center electrician: jobs, training, and how to get in →](https://datacentertraining.us/careers/data-center-electrician.html)
+**Full guide:** [Data center electrician: jobs, training, and how to get in](https://datacentertraining.us/careers/data-center-electrician.html)
 
 ### HVAC technician
 
@@ -115,7 +115,7 @@ Every watt of IT power becomes heat, and HVAC technicians remove it. They mainta
 - **How to prepare:** sharpen your diagnostics with [HVAC Systems Troubleshooting Essentials](https://datacentertraining.us/courses/hvac-troubleshooting-essentials.html), learn the bigger picture in [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html), and review [Cooling System and Refrigerant Safety](https://datacentertraining.us/courses/data-center-cooling-refrigerant-safety.html).
 - **Where it can lead:** mechanical lead, critical facilities engineer, energy and efficiency engineer, or chief engineer.
 
-**Full guide:** [Data center HVAC technician: the full role guide →](https://datacentertraining.us/careers/data-center-hvac-technician.html)
+**Full guide:** [Data center HVAC technician: the full role guide](https://datacentertraining.us/careers/data-center-hvac-technician.html)
 
 ### Controls technician
 
@@ -141,7 +141,7 @@ The facility manager owns the building's critical infrastructure: how well it pe
 - **How to prepare:** [Facility Management Fundamentals](https://datacentertraining.us/courses/facility-management-fundamentals.html), [Preventive Maintenance Planning](https://datacentertraining.us/courses/preventive-maintenance-planning.html), and [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html).
 - **Where it can lead:** director of critical facilities, regional facilities director, or vice president of operations.
 
-**Full guide:** [Data center facility and operations manager: the full role guide →](https://datacentertraining.us/careers/data-center-facility-manager.html)
+**Full guide:** [Data center facility and operations manager: the full role guide](https://datacentertraining.us/careers/data-center-facility-manager.html)
 
 ### Operations manager
 
@@ -177,7 +177,7 @@ Electrical, mechanical, and controls design engineers lay out new data centers a
 - **How to prepare:** [Data Center Design Fundamentals](https://datacentertraining.us/courses/data-center-design-fundamentals.html), [Tier Infrastructure Fundamentals](https://datacentertraining.us/courses/tier-infrastructure-fundamentals.html), and [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html).
 - **Where it can lead:** lead or senior engineer, engineering manager, design director, or owner's representative.
 
-**Full guide:** [Data center engineer: types of engineering roles and how to qualify →](https://datacentertraining.us/careers/data-center-engineer.html)
+**Full guide:** [Data center engineer: types of engineering roles and how to qualify](https://datacentertraining.us/careers/data-center-engineer.html)
 
 ### Commissioning agent
 
@@ -199,7 +199,7 @@ Electricians, pipefitters, sheet metal workers, ironworkers, low-voltage install
 - **How to prepare:** learn what happens after you finish with [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html), and learn the operating-site safety rules in [Data Center Electrical Safety Training](https://datacentertraining.us/courses/data-center-electrical-safety.html).
 - **Where it can lead:** foreman, superintendent, commissioning technician, or a critical facilities technician role on the finished site.
 
-**Full guide:** [Data center apprenticeships and training programs →](https://datacentertraining.us/careers/data-center-apprenticeships.html)
+**Full guide:** [Data center apprenticeships and training programs](https://datacentertraining.us/careers/data-center-apprenticeships.html)
 
 ## Security, compliance, and safety
 
@@ -215,7 +215,7 @@ Data center security officers control who gets in and what they do once inside. 
 - **How to prepare:** [Data Center Physical Security and Access Control Training](https://datacentertraining.us/courses/data-center-physical-security-access-control.html) and [Access Control & Physical Security](https://datacentertraining.us/courses/access-control-physical-security.html).
 - **Where it can lead:** security supervisor, security operations manager, or compliance roles.
 
-**Full guide:** [Data center security jobs: roles, requirements, and training →](https://datacentertraining.us/careers/data-center-security-jobs.html)
+**Full guide:** [Data center security jobs: roles, requirements, and training](https://datacentertraining.us/careers/data-center-security-jobs.html)
 
 ### Compliance specialist
 
@@ -247,7 +247,7 @@ Demand is real. In the [Uptime Institute Global Data Center Survey 2025](https:/
 
 **Not sure which role fits you?** Answer a few questions and get matched to a career path and training track.
 
-[Take the Career Quiz](https://datacentertraining.us/quizzes/career-quiz.html)
+[Take the career quiz](https://datacentertraining.us/quizzes/career-quiz.html)
 
 ## Courses that prepare you for these roles
 
@@ -264,7 +264,7 @@ Foundational electrical safety practices for anyone working around data center p
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-electrical-safety)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-electrical-safety)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -277,7 +277,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 ### [Cooling Systems Design & Optimization](https://datacentertraining.us/courses/cooling-systems-design-optimization.html)
 
@@ -290,7 +290,7 @@ Cut cooling costs and improve reliability with modern thermal management strateg
 $298.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=cooling-systems-design-optimization)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
+- [Add to cart](https://datacentertraining.us/cart.html?add=cooling-systems-design-optimization)
 
 ### [Data Center Operations Management](https://datacentertraining.us/courses/data-center-operations-management.html)
 
@@ -303,7 +303,7 @@ Run daily operations like the teams behind Tier 3/4 facilities — maintenance, 
 $325.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=data-center-operations-management)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
+- [Add to cart](https://datacentertraining.us/cart.html?add=data-center-operations-management)
 
 ### [Fiber Optics & Network Cabling](https://datacentertraining.us/courses/fiber-optics-network-cabling.html)
 
@@ -316,7 +316,7 @@ Terminate, test, and troubleshoot data center fiber to ANSI/TIA-942 standards.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=fiber-optics-network-cabling)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
+- [Add to cart](https://datacentertraining.us/cart.html?add=fiber-optics-network-cabling)
 
 ### [Security & Compliance for Data Centers](https://datacentertraining.us/courses/security-compliance-data-centers.html)
 
@@ -329,7 +329,7 @@ Build a facility security program that satisfies SOC 2, ISO 27001, and physical 
 $291.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=security-compliance-data-centers)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
+- [Add to cart](https://datacentertraining.us/cart.html?add=security-compliance-data-centers)
 
 ### [Infrastructure Commissioning & Startup](https://datacentertraining.us/courses/infrastructure-commissioning-startup.html)
 
@@ -342,7 +342,7 @@ Lead new facility launches and major upgrades with a proven commissioning framew
 $267.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=infrastructure-commissioning-startup)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
+- [Add to cart](https://datacentertraining.us/cart.html?add=infrastructure-commissioning-startup)
 
 Save 52% with the bundle
 
@@ -350,8 +350,8 @@ Complete Data Center Professional Bundle
 
 42 courses · 182 hours · **$3,377.99** per seat, instead of ~~$6,997.58~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-complete-catalog)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Frequently asked questions
 
@@ -379,7 +379,7 @@ Yes, and many people do. NOC and data center technicians who learn power and coo
 
 A step-by-step plan from learning the basics to your first 90 days.
 
-Read the plan →
+Read the plan
 
 [Careers](https://datacentertraining.us/careers/career-changers.html)
 
@@ -387,7 +387,7 @@ Read the plan →
 
 What transfers from the trades, the military, and IT, and what is new.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/interview-questions.html)
 
@@ -395,7 +395,7 @@ Read the guide →
 
 Practice answers on safety, power, cooling, and scenarios.
 
-Start practicing →
+Start practicing
 
 [Guide](https://datacentertraining.us/learn/what-is-a-data-center.html)
 
@@ -403,7 +403,7 @@ Start practicing →
 
 The systems inside the building, explained from the ground up.
 
-Read the guide →
+Read the guide
 
 This guide is general career information, not legal, licensing, or employment advice. Job titles, duties, and requirements vary by employer and location. Check licensing rules with your state or local authority.
 
@@ -411,8 +411,8 @@ This guide is general career information, not legal, licensing, or employment ad
 
 Our self-paced courses cover power, cooling, operations, security, design, and monitoring, so you can learn the systems behind any data center role.
 
-- [See the Complete Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the complete bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---

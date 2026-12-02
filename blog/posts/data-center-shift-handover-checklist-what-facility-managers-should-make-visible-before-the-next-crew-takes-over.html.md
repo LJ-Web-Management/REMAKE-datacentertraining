@@ -189,7 +189,7 @@ November 3, 2026
 
 ### SOC 2 Physical Controls Walkthrough: What Data Center Facility Teams Should Evidence for a Customer Audit
 
-[View all posts →](https://datacentertraining.us/blog/)
+[View all posts](https://datacentertraining.us/blog/)
 
 ---
 

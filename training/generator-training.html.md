@@ -44,7 +44,7 @@ Foundational generator theory to complement hands-on operations and load-bank tr
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-fundamentals)
 
 ### [Generator Operations & Maintenance](https://datacentertraining.us/courses/generator-operations-maintenance.html)
 
@@ -57,7 +57,7 @@ Size, test, and maintain backup generators with confidence.
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=generator-operations-maintenance)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
+- [Add to cart](https://datacentertraining.us/cart.html?add=generator-operations-maintenance)
 
 ### [Emergency/Standby Power Systems Fundamentals](https://datacentertraining.us/courses/emergency-standby-power-systems-fundamentals.html)
 
@@ -70,7 +70,7 @@ Understand the standby power systems that carry a facility through a utility out
 $149.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=emergency-standby-power-systems-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=emergency-standby-power-systems-fundamentals)
 
 ### [Power Systems & Electrical Fundamentals](https://datacentertraining.us/courses/power-systems-electrical-fundamentals.html)
 
@@ -83,7 +83,7 @@ Master data center electrical infrastructure — from utility interconnection to
 $303.99
 
 - [Enroll](https://datacentertraining.us/checkout.html?item=power-systems-electrical-fundamentals)
-- [Add to Cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
+- [Add to cart](https://datacentertraining.us/cart.html?add=power-systems-electrical-fundamentals)
 
 Save 38% with the bundle
 
@@ -91,8 +91,8 @@ Power & Electrical Systems Bundle
 
 13 courses · 45 hours · **$1,140.99** per seat, instead of ~~$1,853.87~~ bought separately
 
-- [Enroll in the Bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
-- [Compare Bundles](https://datacentertraining.us/bundles.html)
+- [Enroll in the bundle](https://datacentertraining.us/checkout.html?item=bundle-power-electrical)
+- [Compare bundles](https://datacentertraining.us/bundles.html)
 
 ## Generator technician training vs. facility operator training
 
@@ -170,7 +170,7 @@ There is no single federal interval for generator training, so follow your emplo
 
 **Planning training for a power team?** Pick roles and a time budget to get a course list and team pricing.
 
-[Build a Training Plan](https://datacentertraining.us/tools/training-plan-builder.html)
+[Build a training plan](https://datacentertraining.us/tools/training-plan-builder.html)
 
 ## The generator training path, course by course
 
@@ -230,7 +230,7 @@ Whenever a change could affect how the emergency or standby system performs, wha
 
 The equipment that carries the load until the generators take over.
 
-Read the guide →
+Read the guide
 
 [Training](https://datacentertraining.us/training/lockout-tagout-training.html)
 
@@ -238,7 +238,7 @@ Read the guide →
 
 Controlling hazardous energy before anyone services equipment.
 
-Read the guide →
+Read the guide
 
 [Careers](https://datacentertraining.us/careers/critical-facilities-technician.html)
 
@@ -246,7 +246,7 @@ Read the guide →
 
 The role that runs generator rounds, tests, and outage response.
 
-See the role →
+See the role
 
 [Guide](https://datacentertraining.us/learn/data-center-power.html)
 
@@ -254,7 +254,7 @@ See the role →
 
 From utility switchgear and generators to UPS systems and racks.
 
-Read the guide →
+Read the guide
 
 This guide is general educational information, not engineering, legal, safety, or compliance advice. Follow your site's procedures, the manufacturer's instructions, your air permit, and the codes adopted in your jurisdiction.
 
@@ -262,8 +262,8 @@ This guide is general educational information, not engineering, legal, safety, o
 
 Our Power & Electrical courses cover generators, transfer switches, UPS systems, batteries, and electrical safety for data center teams.
 
-- [See the Power Bundle](https://datacentertraining.us/bundles.html)
-- [Browse All Courses](https://datacentertraining.us/courses.html)
+- [See the power bundle](https://datacentertraining.us/bundles.html)
+- [All courses](https://datacentertraining.us/courses.html)
 - [Call 1-866-429-6742](tel:18664296742)
 
 ---
