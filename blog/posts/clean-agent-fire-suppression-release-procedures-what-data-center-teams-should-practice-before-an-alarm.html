@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- dct:head -->
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" type="text/markdown" href="/blog/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.html.md" title="Markdown">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="/.well-known/mcp.json" title="WebMCP manifest">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
+<script>
+/* Analytics and chat load for every visitor unless they opt out or send a GPC signal
+   (see /js/consent.js), on the first interaction (scroll, tap, key, mouse move) so they never delay rendering. */
+(function(w,d){
+  w.Tawk_API=w.Tawk_API||{};w.Tawk_API.onLoad=function(){w.Tawk_API.minimize();};
+  var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];
+  function add(src,attrs){var s=d.createElement('script');s.async=true;s.src=src;for(var k in attrs)s.setAttribute(k,attrs[k]);d.head.appendChild(s);}
+  function once(fn){var done=0;return function(now){if(done)return;function go(){if(done)return;done=1;ev.forEach(function(e){w.removeEventListener(e,go,{passive:true});});fn();}
+    if(now)go();else ev.forEach(function(e){w.addEventListener(e,go,{passive:true});});};}
+  w.dctLoad={
+    analytics:once(function(){
+      add('https://analytics.ahrefs.com/analytics.js',{'data-key':'tVAd7KxwKax+pAfHx46Zgg'});
+    }),
+    chat:once(function(){
+      w.Tawk_LoadStart=new Date();add('https://embed.tawk.to/6a5a95a2096ab21d402a762c/1jtoth11r',{charset:'UTF-8',crossorigin:'*'});
+    })
+  };
+})(window,document);
+if(navigator.modelContext){var m=document.createElement('script');m.src='/js/webmcp.js';m.defer=true;document.head.appendChild(m);}
+</script>
+<script src="/js/consent.js" defer></script>
+<!-- /dct:head -->
+<title>Clean-Agent Fire Suppression Release Procedures</title>
+<meta name="description" content="Clean-agent fire suppression release procedures data center teams should practice before an alarm: pre-alarm actions, abort use, evacuation, and re-entry.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../../images/icon-192.png">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="canonical" href="https://datacentertraining.us/blog/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.html">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://datacentertraining.us/blog/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.html">
+<meta property="og:title" content="Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm">
+<meta property="og:description" content="Clean-agent fire suppression release procedures data center teams should practice before an alarm: pre-alarm actions, abort use, evacuation, and re-entry.">
+<meta property="og:image" content="https://datacentertraining.us/blog/assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.jpg">
+<meta property="og:site_name" content="Data Center Training">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HazwoperOsha">
+<meta name="twitter:title" content="Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm">
+<meta name="twitter:description" content="Clean-agent fire suppression release procedures data center teams should practice before an alarm: pre-alarm actions, abort use, evacuation, and re-entry.">
+<meta name="twitter:image" content="https://datacentertraining.us/blog/assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.jpg">
+
+<link rel="stylesheet" href="../assets/css/blog.min.css">
+<script src="../../js/nav.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datacentertraining.us/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://datacentertraining.us/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm", "item": "https://datacentertraining.us/blog/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.html"}
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm",
+      "image": "https://datacentertraining.us/blog/assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.jpg",
+      "datePublished": "2026-09-27",
+      "dateModified": "2026-09-27",
+      "author": {
+        "@type": "Organization",
+        "name": "Data Center Training",
+        "url": "https://datacentertraining.us/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HAZWOPER OSHA Training, LLC",
+        "logo": "https://datacentertraining.us/images/icon-512.png"
+      },
+      "description": "Clean-agent fire suppression release procedures data center teams should practice before an alarm: pre-alarm actions, abort use, evacuation, and re-entry."
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="glass-nav">
+  <div class="container nav-inner">
+    <a href="../../" class="logo">
+      <img class="logo-img" src="../../images/logo.png" alt="datacentertraining.us" width="537" height="96">
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-training">Courses<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-training">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Online Training</p>
+            <a href="../../courses.html"><span class="nav-link-title">Course Catalog</span><span class="nav-link-desc">All 42 self-paced courses</span></a>
+            <a href="../../bundles.html"><span class="nav-link-title">Course Bundles</span><span class="nav-link-desc">Role-based bundles, save up to 52%</span></a>
+            <a href="../../who.html"><span class="nav-link-title">Courses by Role</span><span class="nav-link-desc">Find the track for your job</span></a>
+            <a href="../../tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span><span class="nav-link-desc">Build and price a plan in minutes</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Training by Topic</p>
+            <a href="../../training/"><span class="nav-link-title">All Training Programs</span></a>
+            <a href="../../training/data-center-technician-training.html"><span class="nav-link-title">Data Center Technician Training</span></a>
+            <a href="../../training/data-center-electrical-safety-training.html"><span class="nav-link-title">Data Center Electrical Safety</span></a>
+            <a href="../../training/nfpa-70e-training.html"><span class="nav-link-title">NFPA 70E Training</span></a>
+            <a href="../../training/osha-electrical-safety-training.html"><span class="nav-link-title">OSHA Electrical Safety Training</span></a>
+            <a href="../../training/arc-flash-training.html"><span class="nav-link-title">Arc Flash Training</span></a>
+            <a href="../../training/lockout-tagout-training.html"><span class="nav-link-title">Lockout/Tagout Training</span></a>
+            <a href="../../training/ups-battery-training.html"><span class="nav-link-title">UPS &amp; Battery Training</span></a>
+            <a href="../../training/generator-training.html"><span class="nav-link-title">Generator Training</span></a>
+            <a href="../../training/bms-dcim-training.html"><span class="nav-link-title">BMS &amp; DCIM Training</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Enrolling</p>
+            <a href="../../#teams"><span class="nav-link-title">Team Training</span><span class="nav-link-desc">Seats, progress tracking, PO billing</span></a>
+            <a href="../../certifications.html"><span class="nav-link-title">Certificates &amp; Accreditation</span><span class="nav-link-desc">What your certificate means</span></a>
+            <a href="../../faq.html"><span class="nav-link-title">FAQ</span><span class="nav-link-desc">Pricing, access, and policies</span></a>
+          </div>
+          <a class="nav-feature" href="../../bundles.html"><span class="nav-feature-kicker">Best value</span><span class="nav-feature-title">Complete Data Center Professional Bundle</span><span class="nav-feature-text">42 courses and 182 hours of training in one enrollment. Save 52%.</span><span class="nav-feature-cta">Compare bundles &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-learn">Learn<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-3" id="navMenu-learn">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Start Here</p>
+            <a href="../../learn/"><span class="nav-link-title">Knowledge Center</span><span class="nav-link-desc">Every guide in one place</span></a>
+            <a href="../../learn/what-is-a-data-center.html"><span class="nav-link-title">Data Center 101</span><span class="nav-link-desc">How data centers work</span></a>
+            <a href="../../learn/glossary.html"><span class="nav-link-title">Glossary</span><span class="nav-link-desc">Data center terms, A to Z</span></a>
+            <a href="../../answers/"><span class="nav-link-title">Field Answers</span><span class="nav-link-desc">Short answers to operator questions</span></a>
+            <a href="../../learn/data-center-standards.html"><span class="nav-link-title">Standards &amp; Regulations</span><span class="nav-link-desc">TIA-942, NFPA, OSHA, ASHRAE, ISO</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Systems</p>
+            <a href="../../learn/data-center-power.html"><span class="nav-link-title">Power Systems</span></a>
+            <a href="../../learn/data-center-cooling.html"><span class="nav-link-title">Cooling Systems</span></a>
+            <a href="../../learn/data-center-tiers.html"><span class="nav-link-title">Tier Levels &amp; Redundancy</span></a>
+            <a href="../../learn/energy-efficiency-pue.html"><span class="nav-link-title">Energy Efficiency &amp; PUE</span></a>
+            <a href="../../learn/ai-data-centers.html"><span class="nav-link-title">AI &amp; High-Density Facilities</span></a>
+            <a href="../../learn/800-vdc-data-center-safety.html"><span class="nav-link-title">800 VDC Power Safety</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Operations</p>
+            <a href="../../learn/data-center-safety.html"><span class="nav-link-title">Safety Guide</span></a>
+            <a href="../../learn/data-center-security-compliance.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="../../learn/data-center-operations.html"><span class="nav-link-title">Operations &amp; Maintenance</span></a>
+            <a href="../../learn/data-center-commissioning.html"><span class="nav-link-title">Commissioning (Levels 1-5)</span></a>
+            <a href="../../blog/"><span class="nav-link-title">Blog: Field Guidance</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-careers">Careers<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-careers">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Started</p>
+            <a href="../../careers/"><span class="nav-link-title">Careers Hub</span><span class="nav-link-desc">Why the industry is hiring</span></a>
+            <a href="../../careers/data-center-technician.html"><span class="nav-link-title">Data Center Technician</span><span class="nav-link-desc">The most common way in</span></a>
+            <a href="../../careers/entry-level-data-center-jobs.html"><span class="nav-link-title">Entry-Level Jobs</span><span class="nav-link-desc">Roles you can get without experience</span></a>
+            <a href="../../careers/how-to-get-into-data-centers.html"><span class="nav-link-title">How to Get Into Data Centers</span><span class="nav-link-desc">A step-by-step starting plan</span></a>
+            <a href="../../careers/data-center-technician-salary.html"><span class="nav-link-title">Salary Guide</span><span class="nav-link-desc">What the pay data shows</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Jobs & Roles</p>
+            <a href="../../careers/data-center-jobs.html"><span class="nav-link-title">All Job Roles Explained</span></a>
+            <a href="../../careers/data-center-electrician.html"><span class="nav-link-title">Data Center Electrician</span></a>
+            <a href="../../careers/critical-facilities-technician.html"><span class="nav-link-title">Critical Facilities Technician</span></a>
+            <a href="../../careers/data-center-engineer.html"><span class="nav-link-title">Data Center Engineer</span></a>
+            <a href="../../careers/data-center-jobs-by-location.html"><span class="nav-link-title">Jobs by Location</span></a>
+            <a href="../../careers/hyperscale-data-center-jobs.html"><span class="nav-link-title">Big Tech Data Center Jobs</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Hired</p>
+            <a href="../../careers/data-center-certifications.html"><span class="nav-link-title">Certifications Guide</span></a>
+            <a href="../../careers/data-center-apprenticeships.html"><span class="nav-link-title">Apprenticeships &amp; Programs</span></a>
+            <a href="../../careers/data-center-technician-resume.html"><span class="nav-link-title">Resume Guide</span></a>
+            <a href="../../careers/interview-questions.html"><span class="nav-link-title">Interview Questions</span></a>
+            <a href="../../careers/career-changers.html"><span class="nav-link-title">Career Changers</span></a>
+          </div>
+          <a class="nav-feature" href="../../quizzes/career-quiz.html"><span class="nav-feature-kicker">2-minute quiz</span><span class="nav-feature-title">Which Data Center Career Fits You?</span><span class="nav-feature-text">Answer 10 quick questions and get a matching role and training track.</span><span class="nav-feature-cta">Take the career quiz &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-quizzes">Quizzes &amp; Tools<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-2" id="navMenu-quizzes">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Quizzes</p>
+            <a href="../../quizzes/"><span class="nav-link-title">All Quizzes</span></a>
+            <a href="../../quizzes/career-quiz.html"><span class="nav-link-title">Career Match Quiz</span></a>
+            <a href="../../quizzes/data-center-basics-quiz.html"><span class="nav-link-title">Data Center Basics</span></a>
+            <a href="../../quizzes/power-electrical-quiz.html"><span class="nav-link-title">Power &amp; Electrical</span></a>
+            <a href="../../quizzes/cooling-quiz.html"><span class="nav-link-title">Cooling &amp; HVAC</span></a>
+            <a href="../../quizzes/safety-quiz.html"><span class="nav-link-title">Safety</span></a>
+            <a href="../../quizzes/security-compliance-quiz.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="../../quizzes/tiers-design-quiz.html"><span class="nav-link-title">Tiers &amp; Design</span></a>
+            <a href="../../quizzes/operations-quiz.html"><span class="nav-link-title">Operations &amp; Monitoring</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Tools</p>
+            <a href="../../tools/"><span class="nav-link-title">All Tools</span></a>
+            <a href="../../tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span></a>
+            <a href="../../tools/pue-calculator.html"><span class="nav-link-title">PUE Calculator</span></a>
+            <a href="../../tools/uptime-calculator.html"><span class="nav-link-title">Uptime &amp; Downtime Calculator</span></a>
+            <a href="../../tools/cooling-load-calculator.html"><span class="nav-link-title">Cooling Load Calculator</span></a>
+          </div>
+        </div>
+      </div>
+      <a href="../../blog/" class="nav-link active">Blog</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="../../search.html" class="nav-search" data-search-open aria-keyshortcuts="Control+K" title="Search (Ctrl+K)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="nav-search-label">Search</span><kbd class="nav-search-kbd">Ctrl K</kbd></a>
+      <a href="../../cart.html" class="nav-cart" aria-label="Cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span class="nav-cart-count" data-cart-count hidden>0</span></a>
+      <a href="../../courses.html" class="btn btn-primary btn-sm nav-cta">View Courses</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="provider-trust-bar" role="region" aria-label="Training provider accreditation">
+  Training delivered by <strong>HAZWOPER OSHA Training, LLC</strong>, an <a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" target="_blank" rel="noopener">IACET-accredited provider &rarr;</a>
+</div>
+
+<main id="main" class="blog-container blog-container-read">
+  <a class="back-link" href="../">&larr; Back to Blog</a>
+  <div class="post-header">
+    <div class="post-date">September 27, 2026</div>
+    <h1>Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm</h1>
+  </div>
+  <div class="post-featured-image">
+    <img src="../assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.jpg" srcset="../assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm-480w.webp 480w, ../assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm-800w.webp 800w, ../assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm-1200w.webp 1200w" sizes="(max-width: 900px) calc(100vw - 32px), 860px" alt="Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm" width="1200" height="675" fetchpriority="high">
+  </div>
+  <article class="post-content">
+<h2>The Operational Question</h2>
+<p>When a clean-agent fire suppression system enters pre-alarm or release sequence, can the data center team recognize what is happening, protect people, coordinate with the fire protection system, and keep an unsafe response from creating a larger outage? In a critical facility, the answer cannot depend on one person remembering a panel display from a previous drill. The team needs a shared, practiced sequence that connects detection, investigation, evacuation, shutdown decisions, access control, communications, and post-event recovery.</p>
+<p>This article explains how facility managers, control-room operators, security staff, electrical and mechanical technicians, and contractors can prepare for a clean-agent alarm without treating a training exercise as a substitute for the site’s approved fire protection design or emergency procedures. You will see what to verify before a drill, what information operators need during an alarm, how to divide responsibilities, and how to choose training that supports the plan. The goal is practical readiness: every person should know the next safe action, the limits of their authority, and where the official procedure takes over.</p>
+<hr class="post-divider">
+<h2>Who This Affects</h2>
+<p>This issue applies to more than the fire protection specialist. It affects anyone who may receive the first alarm, enter the protected area, direct a contractor, or make a decision about equipment status.</p>
+<ul><li>Facility managers who own the emergency plan, impairment process, vendor coordination, and evidence that drills were completed.</li><li>Control-room, NOC, and site operations staff who see the first alarm, acknowledge a panel, notify the response team, or monitor downstream equipment.</li><li>Electrical technicians who may be working near UPS rooms, electrical rooms, battery areas, switchgear, or automatic shutdown interfaces.</li><li>Mechanical technicians who work around air-handling equipment, dampers, pressure relief paths, and room conditions that can affect agent retention.</li><li>Security and compliance leads who control doors, visitor accountability, access logs, cameras, and communication with responders.</li><li>Commissioning agents and contractors who test detection, releasing circuits, abort stations, manual release stations, or cause-and-effect sequences.</li></ul>
+<p>The site type changes the scenario but not the need for clarity. An enterprise facility may have a small number of protected electrical rooms and a familiar local team. A colocation site may need to coordinate with multiple customer representatives, a security desk, and a remote operations center. A hyperscale campus may have several protected zones with different release logic. An edge site may have limited staffing and a technician responding alone after hours.</p>
+<p>The risk is especially high during maintenance windows, construction, commissioning, hot work, battery replacement, generator testing, or a change in room use. A contractor who knows the equipment but not the site’s alarm sequence can be just as unprepared as a new operator who has never entered the protected zone.</p>
+<hr class="post-divider">
+<h2>What Can Go Wrong</h2>
+<p>A clean-agent system is designed to control a fire while limiting damage to sensitive equipment, but it still creates a serious life-safety and operational event. The consequences depend on the agent, the room, the detection sequence, the release logic, ventilation controls, and the actions people take. A manager should avoid assuming that a clean-agent alarm is merely a nuisance alarm or that stopping the release is always the safest choice.</p>
+<p>The first failure is often an unclear distinction between stages. A detector may create a supervisory or pre-alarm condition. A second detection input may start a countdown or release sequence. A manual release station may bypass some delay. An abort station may have a limited function defined by the system design. If operators treat every audible signal as the same event, they can delay evacuation, reset equipment too early, or communicate the wrong status to responders.</p>
+<p>The second failure is people entering the protected room after release. A clean-agent concentration may reduce oxygen or create other hazards depending on the agent and concentration. A room can also contain smoke, energized equipment, hot surfaces, battery hazards, or a separate fire that has not been controlled. No operator should rely on a visual check through a window or on the absence of visible smoke as permission to enter. Re-entry criteria must come from the site emergency procedure and qualified responders.</p>
+<p>The third failure is a loss of coordination with building systems. Dampers, door closers, air handlers, exhaust fans, power shutdowns, and alarm interfaces may be part of the engineered cause-and-effect sequence. If a technician manually changes one of these systems without understanding the sequence, the room may not hold the intended concentration, a neighboring space may be affected, or equipment may shut down in an unexpected order.</p>
+<p>The operational consequences can include:</p>
+<ul><li>Injury or exposure because personnel did not evacuate, could not hear the alarm, or re-entered without authorization.</li><li>An avoidable equipment outage when a manual response interrupts UPS, cooling, monitoring, or distribution equipment.</li><li>Loss of evidence when a panel is reset before the event history, detector status, and communications are recorded.</li><li>A prolonged impairment when a discharge, failed test, damaged detector, or disabled releasing circuit is not documented and escalated.</li><li>Confusion for customers, emergency responders, or a remote operations center because the site cannot state whether the system is in alarm, released, isolated, or restored.</li></ul>
+<p>The standards context matters, but it must be used carefully. OSHA requirements for emergency action planning address procedures for reporting emergencies, evacuation, accountability, and rescue or medical duties where applicable. The fire suppression system itself must be installed, inspected, tested, and maintained according to the applicable design, manufacturer instructions, and adopted codes and standards. A course or drill can help a team understand its role, but it does not certify a person to design, service, or approve a suppression system.</p>
+<hr class="post-divider">
+<h2>What Managers Should Check</h2>
+<p>Use the following framework to evaluate readiness before scheduling a drill or accepting a new protected room. The exact steps must match the approved site procedure and the installed system.</p>
+<ol><li><strong>Map the alarm path.</strong> Identify each protected zone, detection stage, releasing panel, remote annunciator, manual release station, abort station, audible and visual notification device, and monitoring destination. Verify that the map uses the same zone names people see on the panel and in the control room.</li><li><strong>Define the first five minutes.</strong> Write down who receives the first notification, who calls the site lead, who initiates evacuation or accountability, who meets responders, and who protects the control room from conflicting instructions. Do not leave the first call to an informal group chat.</li><li><strong>Separate acknowledgment from investigation.</strong> A person may acknowledge an alarm at a panel to silence a local sounder if the procedure allows it. That action does not mean the event is understood, the hazard is gone, or the system can be reset. Train operators to record the panel state before taking a permitted action.</li><li><strong>Verify room-specific conditions.</strong> Check occupancy limits, door signage, egress routes, access control behavior, emergency lighting, communication coverage, and any battery, electrical, or mechanical hazards. A room that is normally unoccupied may still contain a contractor or a technician during a maintenance window.</li><li><strong>Review interfaces.</strong> Confirm what the release sequence is expected to do to air handlers, dampers, fans, doors, equipment shutdowns, and remote alarms. Use the approved cause-and-effect matrix, not memory. Any discrepancy should be treated as a commissioning or maintenance issue.</li><li><strong>Control impairments.</strong> If a releasing circuit, detector, notification appliance, or suppression cylinder is isolated, document the reason, affected zone, start time, compensating measures, owner, and restoration deadline. Make sure security, operations, EHS, and the fire protection vendor know about the impairment.</li><li><strong>Plan contractor participation.</strong> Before work begins, tell contractors which signals they may see, where they must report, who can authorize a test, how to stop work, and how to exit. Include a pre-task brief for testing that could create a release signal. Confirm that everyone understands whether the drill is live, test-mode, or discussion-only.</li><li><strong>Test accountability.</strong> A roster is not enough if it cannot be used quickly. Decide how the site accounts for employees, visitors, cleaners, delivery personnel, and contractors. Test the handoff between the security desk, the incident lead, and the person responsible for customer or employee information.</li><li><strong>Preserve event information.</strong> Define who captures panel displays, timestamps, alarm history, detector identifiers, work permits, access records, radio traffic, and operator actions. The record should explain what the team knew at each point, not only the final outcome.</li><li><strong>Set restoration criteria.</strong> Identify who may reset the panel, who confirms the room is safe, who verifies the system is returned to normal, and who closes the impairment. A clean screen is not proof that the system has been inspected or that every interface has been restored.</li></ol>
+<p>For a useful exercise, run three versions of the scenario: a staffed daytime event, an after-hours event with one technician on site, and an event during a planned maintenance window. Change one detail in each scenario, such as a contractor in the room, a remote annunciator that does not report, or a door that does not close. The objective is to expose handoff gaps without creating an unsafe live release.</p>
+<hr class="post-divider">
+<h2>Which Training Fits This Situation</h2>
+<p>The most direct course match is <strong>Data Center Fire Suppression System Safety Training (Clean Agent Systems)</strong>. It is useful for the people who need to understand protected zones, alarm stages, safe response boundaries, system interfaces, and the difference between awareness and service authority. The course should be assigned according to role. An operator may need alarm recognition and escalation. A facility manager may need impairment control and drill governance. A technician may need a stronger understanding of room conditions and equipment interfaces.</p>
+<p>For a broader program, the <strong>Security &amp; Compliance Bundle</strong> includes <strong>Security &amp; Compliance for Data Centers</strong>, <strong>Access Control &amp; Physical Security</strong>, <strong>Facility Environmental Compliance</strong>, <strong>Data Center Fire Suppression System Safety Training (Clean Agent Systems)</strong>, and <strong>Data Center Physical Security and Access Control Training</strong>. That combination fits a team that must connect fire response with access control, documentation, audits, and physical facility responsibilities.</p>
+<p>Operations personnel may also benefit from <strong>Incident Response &amp; Troubleshooting</strong> or <strong>Data Center Operations Management</strong>. These courses can support the handoffs around event logging, escalation, recovery, and coordination with a remote operations center. They do not replace the site’s fire protection vendor, licensed or qualified service personnel, emergency responders, or the approved emergency action plan.</p>
+<p>A practical role-based plan can look like this:</p>
+<ul><li>Assign the fire suppression safety course to all personnel who may work in or respond to protected rooms.</li><li>Add security and physical access training for the security desk, escorts, and compliance leads.</li><li>Add incident response training for shift leads and control-room operators who coordinate the first response.</li><li>Brief contractors on the local sequence before each test or maintenance task, even if they have completed general training elsewhere.</li><li>Use a short site drill or tabletop exercise to verify that training transfers into the actual panel names, radio channels, access controls, and accountability process.</li></ul>
+<p>The provider describes these as self-paced knowledge and best-practice courses. A learner receives a certificate of completion after finishing, but the course is not a regulatory license, certification exam, CEU, or approval by OSHA, NFPA, or another standards body. Managers should use the training to support a documented site program and then verify competence through supervised procedures, drills, and qualified system work.</p>
+<hr class="post-divider">
+<h2>Common Mistakes to Avoid</h2>
+<ul><li>Treating a pre-alarm as harmless because the agent has not discharged yet.</li><li>Giving every operator permission to bypass, isolate, reset, or release equipment without role-specific authorization.</li><li>Testing detectors or releasing circuits without notifying the control room, security desk, affected contractors, and monitoring contacts.</li><li>Assuming the fire alarm panel, BMS, DCIM, and access-control system show identical information. Confirm which system is authoritative for each decision.</li><li>Failing to include after-hours staffing, customer representatives, visitors, or lone workers in the scenario.</li><li>Using a generic evacuation map that does not show the actual protected zone, alternate exit, muster location, or access restrictions.</li><li>Restoring a system based only on a vendor phone call or a panel that appears normal. Require the site’s defined inspection and closeout evidence.</li><li>Confusing completion of an online course with authorization to service suppression equipment or make engineering changes.</li><li>Letting a drill become a performance exercise where everyone knows the script. Vary the location, staffing, and communication path so the team practices judgment.</li></ul>
+<hr class="post-divider">
+<h2>Key Takeaway</h2>
+<p>Clean-agent readiness is a coordination skill as much as a fire protection topic. The best-prepared data center teams know what each alarm stage means, evacuate without debate, preserve the event record, protect access, communicate one status, and restore the system only through the approved process. This week, choose one protected room and walk the first five minutes with the shift lead, security desk, and the person responsible for the fire protection system. Record one ambiguity, assign an owner, and update the procedure before the next alarm or maintenance window.</p>
+<hr class="post-divider">
+<h2>Sources</h2>
+<ul class="sources-list"><li><a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38" target="_blank" rel="noopener noreferrer">OSHA, Emergency Action Plans</a></li><li><a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.160" target="_blank" rel="noopener noreferrer">OSHA, Fixed Extinguishing Systems, General</a></li><li><a href="https://www.nfpa.org/codes-and-standards/nfpa-2001-standard-development/2001" target="_blank" rel="noopener noreferrer">NFPA, NFPA 2001: Standard on Clean Agent Fire Extinguishing Systems</a></li><li><a href="https://www.epa.gov/snap" target="_blank" rel="noopener noreferrer">EPA, Significant New Alternatives Policy (SNAP) Program</a></li></ul>
+  </article>
+  <section class="related-posts" aria-labelledby="related-heading">
+    <h2 id="related-heading">More from the blog</h2>
+    <div class="related-grid"><a class="post-card" href="how-facilities-managers-can-use-pue-trends-to-separate-cooling-waste-from-it-load-growth.html"><img class="post-card-thumb" src="../assets/img/posts/how-facilities-managers-can-use-pue-trends-to-separate-cooling-waste-from-it-load-growth.jpg" srcset="../assets/img/posts/how-facilities-managers-can-use-pue-trends-to-separate-cooling-waste-from-it-load-growth-480w.webp 480w, ../assets/img/posts/how-facilities-managers-can-use-pue-trends-to-separate-cooling-waste-from-it-load-growth-800w.webp 800w, ../assets/img/posts/how-facilities-managers-can-use-pue-trends-to-separate-cooling-waste-from-it-load-growth-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="How Facilities Managers Can Use PUE Trends to Separate Cooling Waste from IT Load Growth" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">September 28, 2026</div><h3>How Facilities Managers Can Use PUE Trends to Separate Cooling Waste from IT Load Growth</h3></div></a><a class="post-card" href="raised-floor-and-confined-space-readiness-a-pre-task-checklist-for-data-center-maintenance-teams.html"><img class="post-card-thumb" src="../assets/img/posts/raised-floor-and-confined-space-readiness-a-pre-task-checklist-for-data-center-maintenance-teams.jpg" srcset="../assets/img/posts/raised-floor-and-confined-space-readiness-a-pre-task-checklist-for-data-center-maintenance-teams-480w.webp 480w, ../assets/img/posts/raised-floor-and-confined-space-readiness-a-pre-task-checklist-for-data-center-maintenance-teams-800w.webp 800w, ../assets/img/posts/raised-floor-and-confined-space-readiness-a-pre-task-checklist-for-data-center-maintenance-teams-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="Raised Floor and Confined Space Readiness: A Pre-Task Checklist for Data Center Maintenance Teams" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">September 26, 2026</div><h3>Raised Floor and Confined Space Readiness: A Pre-Task Checklist for Data Center Maintenance Teams</h3></div></a><a class="post-card" href="tier-infrastructure-review-what-facility-managers-should-verify-beyond-the-label.html"><img class="post-card-thumb" src="../assets/img/posts/tier-infrastructure-review-what-facility-managers-should-verify-beyond-the-label.jpg" srcset="../assets/img/posts/tier-infrastructure-review-what-facility-managers-should-verify-beyond-the-label-480w.webp 480w, ../assets/img/posts/tier-infrastructure-review-what-facility-managers-should-verify-beyond-the-label-800w.webp 800w, ../assets/img/posts/tier-infrastructure-review-what-facility-managers-should-verify-beyond-the-label-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="Tier Infrastructure Review: What Facility Managers Should Verify Beyond the Label" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">September 25, 2026</div><h3>Tier Infrastructure Review: What Facility Managers Should Verify Beyond the Label</h3></div></a></div>
+    <a class="related-all" href="../">View all posts &rarr;</a>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../../" class="logo">
+          <img class="logo-img" src="../../images/logo.png" alt="datacentertraining.us" width="537" height="96" loading="lazy">
+        </a>
+        <p class="footer-legal">Data Center Training is a specialty training division of <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER-OSHA Training, LLC</a>, an IACET-accredited provider of professional data center and safety compliance training.</p>
+        <p class="footer-legal" style="margin-top:8px;">HAZWOPER OSHA Training, LLC &middot; 11901 Santa Monica Blvd., Suite #414, Los Angeles, CA 90025</p>
+        <div class="footer-badges">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2023/11/1698821020/IACET-small.webp" alt="IACET Accredited Provider" width="40" height="24" loading="lazy">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2026/07/1784291935/bbb.webp" alt="BBB A+ Rating" width="40" height="24" loading="lazy">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2026/07/1784292027/trust.webp" alt="Google Trust Services" width="141" height="20" loading="lazy" style="height:20px;">
+        </div>
+      </div>
+      <div class="footer-cta">
+        <p class="footer-cta-title">Not sure where to start?</p>
+        <p class="footer-cta-text">Find the data center role that fits you, then get a training plan built around it.</p>
+        <div class="footer-cta-actions">
+          <a href="../../quizzes/career-quiz.html" class="btn btn-primary btn-sm">Take the Career Quiz</a>
+          <a href="../../tools/training-plan-builder.html" class="text-link">Build a training plan &rarr;</a>
+        </div>
+        <div class="footer-contact-links">
+          <a href="tel:18664296742">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            1-866-429-6742
+          </a>
+          <a href="mailto:info@hazwoper-osha.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@hazwoper-osha.com
+          </a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/HazwoperOsha/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/hazwoper_osha_training/?hl=en" target="_blank" rel="noopener" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.youtube.com/@hazwoper-osha" target="_blank" rel="noopener" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02V8.48l5.75 3.27z"/></svg></a>
+          <a href="https://x.com/HazwoperOsha" target="_blank" rel="noopener" aria-label="X"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.4 8.4L23 22h-6.6l-5.2-6.8L5.1 22H2l7.9-9L1.6 2h6.8l4.7 6.2z"/></svg></a>
+          <a href="https://www.linkedin.com/company/hazwoper-osha" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.34 18.34V10.1H5.67v8.24zM7.01 8.97a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zM18.34 18.34v-4.6c0-2.46-1.31-3.6-3.06-3.6a2.64 2.64 0 0 0-2.39 1.32V10.1H10.2s.04.86 0 8.24h2.68v-4.6c0-.25.02-.5.09-.68a1.5 1.5 0 0 1 1.37-1c.96 0 1.35.73 1.35 1.8v4.48z"/></svg></a>
+          <a href="https://www.pinterest.com/hazwoperosha/" target="_blank" rel="noopener" aria-label="Pinterest"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.36 9.32-.09-.79-.17-2.01.03-2.88.19-.79 1.22-5.03 1.22-5.03s-.31-.63-.31-1.55c0-1.45.84-2.54 1.89-2.54.89 0 1.32.67 1.32 1.47 0 .89-.57 2.23-.86 3.47-.25 1.03.52 1.88 1.53 1.88 1.84 0 3.07-2.36 3.07-5.15 0-2.12-1.43-3.71-4.02-3.71-2.93 0-4.76 2.19-4.76 4.63 0 .84.25 1.44.63 1.9.18.21.2.3.14.54-.05.18-.16.63-.21.81-.07.26-.28.35-.51.26-1.44-.59-2.11-2.16-2.11-3.93 0-2.92 2.46-6.43 7.34-6.43 3.92 0 6.5 2.84 6.5 5.89 0 4.03-2.24 7.04-5.55 7.04-1.11 0-2.16-.6-2.51-1.28 0 0-.6 2.36-.73 2.82-.22.8-.66 1.6-1.06 2.22.95.29 1.95.45 3 .45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Training</h3>
+      <a href="../../courses.html">Course Catalog</a>
+      <a href="../../bundles.html">Course Bundles</a>
+      <a href="../../training/">Training by Topic</a>
+      <a href="../../training/nfpa-70e-training.html">NFPA 70E Training</a>
+      <a href="../../training/arc-flash-training.html">Arc Flash Training</a>
+      <a href="../../who.html">Courses by Role</a>
+      <a href="../../tools/training-plan-builder.html">Training Plan Builder</a>
+      <a href="../../#teams">Team Training</a>
+      <a href="../../certifications.html">Certificates &amp; Accreditation</a>
+      <a href="../../faq.html">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h3>Learn</h3>
+      <a href="../../learn/">Knowledge Center</a>
+      <a href="../../learn/what-is-a-data-center.html">Data Center 101</a>
+      <a href="../../learn/data-center-power.html">Power Systems</a>
+      <a href="../../learn/data-center-cooling.html">Cooling Systems</a>
+      <a href="../../learn/data-center-tiers.html">Tier Levels</a>
+      <a href="../../learn/data-center-safety.html">Safety Guide</a>
+      <a href="../../learn/data-center-standards.html">Standards Guide</a>
+      <a href="../../learn/glossary.html">Glossary</a>
+      <a href="../../answers/">Field Answers</a>
+      <a href="../../blog/">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h3>Careers</h3>
+      <a href="../../careers/">Careers Hub</a>
+      <a href="../../careers/data-center-technician.html">Data Center Technician</a>
+      <a href="../../careers/data-center-jobs.html">Job Roles Explained</a>
+      <a href="../../careers/entry-level-data-center-jobs.html">Entry-Level Jobs</a>
+      <a href="../../careers/data-center-technician-salary.html">Salary Guide</a>
+      <a href="../../careers/data-center-jobs-by-location.html">Jobs by Location</a>
+      <a href="../../careers/data-center-certifications.html">Certifications Guide</a>
+      <a href="../../careers/interview-questions.html">Interview Questions</a>
+      <a href="../../quizzes/career-quiz.html">Career Match Quiz</a>
+    </div>
+    <div class="footer-col">
+      <h3>Quizzes &amp; Tools</h3>
+      <a href="../../quizzes/">All Quizzes</a>
+      <a href="../../quizzes/data-center-basics-quiz.html">Data Center Basics Quiz</a>
+      <a href="../../tools/">All Tools</a>
+      <a href="../../tools/pue-calculator.html">PUE Calculator</a>
+      <a href="../../tools/uptime-calculator.html">Uptime Calculator</a>
+      <a href="../../tools/cooling-load-calculator.html">Cooling Load Calculator</a>
+      <a href="../../search.html">Search the Site</a>
+    </div>
+    <div class="footer-col">
+      <h3>Company</h3>
+      <a href="../../about.html">About Us</a>
+      <a href="../../contact.html">Contact Us</a>
+      <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER-OSHA Training</a>
+      <a href="https://hazwoper-osha.com/certificate-verification" target="_blank" rel="noopener">Verify Certificate</a>
+      <a href="../../privacy.html">Privacy Policy</a>
+      <a href="../../terms.html">Terms of Service</a>
+      <a href="../../accessibility.html">Accessibility</a>
+      <a href="../../privacy.html#choices" data-privacy-choices>Your Privacy Choices</a>
+      <a href="https://hazwoper-osha.com/refund-policy" target="_blank" rel="noopener">Refund Policy</a>
+    </div>
+    </div>
+
+    <p class="footer-agents"><span>For AI agents:</span> <a href="../../developers/">Developer Portal (API)</a> <a href="../../developers/mcp.html">MCP Server</a> <a href="../../developers/cli.html">CLI</a> <a href="/llms.txt">llms.txt</a> <a href="/llms-full.txt">llms-full.txt</a> <a href="/.well-known/mcp.json">WebMCP Manifest</a> <a href="/api/v1/index.json">JSON Catalog API</a> <a href="/openapi.json">API Docs (OpenAPI)</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/LJ-Web-Management/datacentertraining.us" rel="noopener">GitHub</a></p>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 HAZWOPER-OSHA Training, LLC. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="../../js/main.js" defer></script>
+
+</body>
+</html>

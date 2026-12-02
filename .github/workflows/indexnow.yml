@@ -1,0 +1,70 @@
+name: IndexNow (notify search engines of changed pages)
+
+# Sends IndexNow the sitemap URLs whose HTML changed (see scripts/indexnow.js),
+# once any new pages are live. Cloudflare deploys every push to main, so this
+# runs on those pushes. Commits that the blog converter and the site checks
+# push with the workflow token don't start push workflows, so this also runs
+# when either of them finishes on main and covers what they committed. Run it
+# by hand with "all" checked to announce every URL in sitemap.xml, or give a
+# commit to announce everything that changed since it.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "blog/uploads/**"
+  workflow_run:
+    # These are filter patterns, not plain names: a "+" must be escaped as "\+"
+    # (in single quotes so YAML keeps the backslash) or the name never matches.
+    workflows:
+      - "Convert blog uploads (datacentertraining.us)"
+      - 'Site checks (SEO \+ AI readiness)'
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in sitemap.xml"
+        type: boolean
+        default: false
+      from:
+        description: "Announce pages changed since this commit (default: the previous commit)"
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Submit changed pages
+        env:
+          EVENT: ${{ github.event_name }}
+          ALL: ${{ inputs.all }}
+          INPUT_FROM: ${{ inputs.from }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          RUN_HEAD: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ "$ALL" = "true" ]; then node scripts/indexnow.js --all; exit 0; fi
+          case "$EVENT" in
+            push) FROM="$PUSH_BEFORE" ;;
+            # The workflow's own commit (if any) sits on top of the commit it ran on.
+            workflow_run) FROM="$RUN_HEAD" ;;
+            *) FROM="$INPUT_FROM" ;;
+          esac
+          if [ -z "$FROM" ] || ! git cat-file -e "$FROM^{commit}" 2>/dev/null; then
+            FROM=HEAD~1
+          fi
+          echo "Changes from $FROM to $(git rev-parse HEAD)"
+          node scripts/indexnow.js --wait "$FROM" HEAD

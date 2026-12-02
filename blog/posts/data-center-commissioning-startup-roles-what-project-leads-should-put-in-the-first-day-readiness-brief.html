@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- dct:head -->
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" type="text/markdown" href="/blog/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.html.md" title="Markdown">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="/.well-known/mcp.json" title="WebMCP manifest">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
+<script>
+/* Analytics and chat load for every visitor unless they opt out or send a GPC signal
+   (see /js/consent.js), on the first interaction (scroll, tap, key, mouse move) so they never delay rendering. */
+(function(w,d){
+  w.Tawk_API=w.Tawk_API||{};w.Tawk_API.onLoad=function(){w.Tawk_API.minimize();};
+  var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];
+  function add(src,attrs){var s=d.createElement('script');s.async=true;s.src=src;for(var k in attrs)s.setAttribute(k,attrs[k]);d.head.appendChild(s);}
+  function once(fn){var done=0;return function(now){if(done)return;function go(){if(done)return;done=1;ev.forEach(function(e){w.removeEventListener(e,go,{passive:true});});fn();}
+    if(now)go();else ev.forEach(function(e){w.addEventListener(e,go,{passive:true});});};}
+  w.dctLoad={
+    analytics:once(function(){
+      add('https://analytics.ahrefs.com/analytics.js',{'data-key':'tVAd7KxwKax+pAfHx46Zgg'});
+    }),
+    chat:once(function(){
+      w.Tawk_LoadStart=new Date();add('https://embed.tawk.to/6a5a95a2096ab21d402a762c/1jtoth11r',{charset:'UTF-8',crossorigin:'*'});
+    })
+  };
+})(window,document);
+if(navigator.modelContext){var m=document.createElement('script');m.src='/js/webmcp.js';m.defer=true;document.head.appendChild(m);}
+</script>
+<script src="/js/consent.js" defer></script>
+<!-- /dct:head -->
+<title>Data Center Commissioning Startup Roles</title>
+<meta name="description" content="When a new data center hall, expansion, or major equipment replacement reaches startup, who is allowed to decide that the facility is ready for the next test?">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../../images/icon-192.png">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="canonical" href="https://datacentertraining.us/blog/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.html">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://datacentertraining.us/blog/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.html">
+<meta property="og:title" content="Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief">
+<meta property="og:description" content="When a new data center hall, expansion, or major equipment replacement reaches startup, who is allowed to decide that the facility is ready for the next test?">
+<meta property="og:image" content="https://datacentertraining.us/blog/assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.jpg">
+<meta property="og:site_name" content="Data Center Training">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HazwoperOsha">
+<meta name="twitter:title" content="Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief">
+<meta name="twitter:description" content="When a new data center hall, expansion, or major equipment replacement reaches startup, who is allowed to decide that the facility is ready for the next test?">
+<meta name="twitter:image" content="https://datacentertraining.us/blog/assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.jpg">
+
+<link rel="stylesheet" href="../assets/css/blog.min.css">
+<script src="../../js/nav.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datacentertraining.us/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://datacentertraining.us/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief", "item": "https://datacentertraining.us/blog/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.html"}
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief",
+      "image": "https://datacentertraining.us/blog/assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.jpg",
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-11-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Data Center Training",
+        "url": "https://datacentertraining.us/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HAZWOPER OSHA Training, LLC",
+        "logo": "https://datacentertraining.us/images/icon-512.png"
+      },
+      "description": "When a new data center hall, expansion, or major equipment replacement reaches startup, who is allowed to decide that the facility is ready for the next test?"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="glass-nav">
+  <div class="container nav-inner">
+    <a href="../../" class="logo">
+      <img class="logo-img" src="../../images/logo.png" alt="datacentertraining.us" width="537" height="96">
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-training">Courses<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-training">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Online Training</p>
+            <a href="../../courses.html"><span class="nav-link-title">Course Catalog</span><span class="nav-link-desc">All 42 self-paced courses</span></a>
+            <a href="../../bundles.html"><span class="nav-link-title">Course Bundles</span><span class="nav-link-desc">Role-based bundles, save up to 52%</span></a>
+            <a href="../../who.html"><span class="nav-link-title">Courses by Role</span><span class="nav-link-desc">Find the track for your job</span></a>
+            <a href="../../tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span><span class="nav-link-desc">Build and price a plan in minutes</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Training by Topic</p>
+            <a href="../../training/"><span class="nav-link-title">All Training Programs</span></a>
+            <a href="../../training/data-center-technician-training.html"><span class="nav-link-title">Data Center Technician Training</span></a>
+            <a href="../../training/data-center-electrical-safety-training.html"><span class="nav-link-title">Data Center Electrical Safety</span></a>
+            <a href="../../training/nfpa-70e-training.html"><span class="nav-link-title">NFPA 70E Training</span></a>
+            <a href="../../training/osha-electrical-safety-training.html"><span class="nav-link-title">OSHA Electrical Safety Training</span></a>
+            <a href="../../training/arc-flash-training.html"><span class="nav-link-title">Arc Flash Training</span></a>
+            <a href="../../training/lockout-tagout-training.html"><span class="nav-link-title">Lockout/Tagout Training</span></a>
+            <a href="../../training/ups-battery-training.html"><span class="nav-link-title">UPS &amp; Battery Training</span></a>
+            <a href="../../training/generator-training.html"><span class="nav-link-title">Generator Training</span></a>
+            <a href="../../training/bms-dcim-training.html"><span class="nav-link-title">BMS &amp; DCIM Training</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Enrolling</p>
+            <a href="../../#teams"><span class="nav-link-title">Team Training</span><span class="nav-link-desc">Seats, progress tracking, PO billing</span></a>
+            <a href="../../certifications.html"><span class="nav-link-title">Certificates &amp; Accreditation</span><span class="nav-link-desc">What your certificate means</span></a>
+            <a href="../../faq.html"><span class="nav-link-title">FAQ</span><span class="nav-link-desc">Pricing, access, and policies</span></a>
+          </div>
+          <a class="nav-feature" href="../../bundles.html"><span class="nav-feature-kicker">Best value</span><span class="nav-feature-title">Complete Data Center Professional Bundle</span><span class="nav-feature-text">42 courses and 182 hours of training in one enrollment. Save 52%.</span><span class="nav-feature-cta">Compare bundles &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-learn">Learn<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-3" id="navMenu-learn">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Start Here</p>
+            <a href="../../learn/"><span class="nav-link-title">Knowledge Center</span><span class="nav-link-desc">Every guide in one place</span></a>
+            <a href="../../learn/what-is-a-data-center.html"><span class="nav-link-title">Data Center 101</span><span class="nav-link-desc">How data centers work</span></a>
+            <a href="../../learn/glossary.html"><span class="nav-link-title">Glossary</span><span class="nav-link-desc">Data center terms, A to Z</span></a>
+            <a href="../../answers/"><span class="nav-link-title">Field Answers</span><span class="nav-link-desc">Short answers to operator questions</span></a>
+            <a href="../../learn/data-center-standards.html"><span class="nav-link-title">Standards &amp; Regulations</span><span class="nav-link-desc">TIA-942, NFPA, OSHA, ASHRAE, ISO</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Systems</p>
+            <a href="../../learn/data-center-power.html"><span class="nav-link-title">Power Systems</span></a>
+            <a href="../../learn/data-center-cooling.html"><span class="nav-link-title">Cooling Systems</span></a>
+            <a href="../../learn/data-center-tiers.html"><span class="nav-link-title">Tier Levels &amp; Redundancy</span></a>
+            <a href="../../learn/energy-efficiency-pue.html"><span class="nav-link-title">Energy Efficiency &amp; PUE</span></a>
+            <a href="../../learn/ai-data-centers.html"><span class="nav-link-title">AI &amp; High-Density Facilities</span></a>
+            <a href="../../learn/800-vdc-data-center-safety.html"><span class="nav-link-title">800 VDC Power Safety</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Operations</p>
+            <a href="../../learn/data-center-safety.html"><span class="nav-link-title">Safety Guide</span></a>
+            <a href="../../learn/data-center-security-compliance.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="../../learn/data-center-operations.html"><span class="nav-link-title">Operations &amp; Maintenance</span></a>
+            <a href="../../learn/data-center-commissioning.html"><span class="nav-link-title">Commissioning (Levels 1-5)</span></a>
+            <a href="../../blog/"><span class="nav-link-title">Blog: Field Guidance</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-careers">Careers<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-careers">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Started</p>
+            <a href="../../careers/"><span class="nav-link-title">Careers Hub</span><span class="nav-link-desc">Why the industry is hiring</span></a>
+            <a href="../../careers/data-center-technician.html"><span class="nav-link-title">Data Center Technician</span><span class="nav-link-desc">The most common way in</span></a>
+            <a href="../../careers/entry-level-data-center-jobs.html"><span class="nav-link-title">Entry-Level Jobs</span><span class="nav-link-desc">Roles you can get without experience</span></a>
+            <a href="../../careers/how-to-get-into-data-centers.html"><span class="nav-link-title">How to Get Into Data Centers</span><span class="nav-link-desc">A step-by-step starting plan</span></a>
+            <a href="../../careers/data-center-technician-salary.html"><span class="nav-link-title">Salary Guide</span><span class="nav-link-desc">What the pay data shows</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Jobs & Roles</p>
+            <a href="../../careers/data-center-jobs.html"><span class="nav-link-title">All Job Roles Explained</span></a>
+            <a href="../../careers/data-center-electrician.html"><span class="nav-link-title">Data Center Electrician</span></a>
+            <a href="../../careers/critical-facilities-technician.html"><span class="nav-link-title">Critical Facilities Technician</span></a>
+            <a href="../../careers/data-center-engineer.html"><span class="nav-link-title">Data Center Engineer</span></a>
+            <a href="../../careers/data-center-jobs-by-location.html"><span class="nav-link-title">Jobs by Location</span></a>
+            <a href="../../careers/hyperscale-data-center-jobs.html"><span class="nav-link-title">Big Tech Data Center Jobs</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Hired</p>
+            <a href="../../careers/data-center-certifications.html"><span class="nav-link-title">Certifications Guide</span></a>
+            <a href="../../careers/data-center-apprenticeships.html"><span class="nav-link-title">Apprenticeships &amp; Programs</span></a>
+            <a href="../../careers/data-center-technician-resume.html"><span class="nav-link-title">Resume Guide</span></a>
+            <a href="../../careers/interview-questions.html"><span class="nav-link-title">Interview Questions</span></a>
+            <a href="../../careers/career-changers.html"><span class="nav-link-title">Career Changers</span></a>
+          </div>
+          <a class="nav-feature" href="../../quizzes/career-quiz.html"><span class="nav-feature-kicker">2-minute quiz</span><span class="nav-feature-title">Which Data Center Career Fits You?</span><span class="nav-feature-text">Answer 10 quick questions and get a matching role and training track.</span><span class="nav-feature-cta">Take the career quiz &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-quizzes">Quizzes &amp; Tools<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-2" id="navMenu-quizzes">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Quizzes</p>
+            <a href="../../quizzes/"><span class="nav-link-title">All Quizzes</span></a>
+            <a href="../../quizzes/career-quiz.html"><span class="nav-link-title">Career Match Quiz</span></a>
+            <a href="../../quizzes/data-center-basics-quiz.html"><span class="nav-link-title">Data Center Basics</span></a>
+            <a href="../../quizzes/power-electrical-quiz.html"><span class="nav-link-title">Power &amp; Electrical</span></a>
+            <a href="../../quizzes/cooling-quiz.html"><span class="nav-link-title">Cooling &amp; HVAC</span></a>
+            <a href="../../quizzes/safety-quiz.html"><span class="nav-link-title">Safety</span></a>
+            <a href="../../quizzes/security-compliance-quiz.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="../../quizzes/tiers-design-quiz.html"><span class="nav-link-title">Tiers &amp; Design</span></a>
+            <a href="../../quizzes/operations-quiz.html"><span class="nav-link-title">Operations &amp; Monitoring</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Tools</p>
+            <a href="../../tools/"><span class="nav-link-title">All Tools</span></a>
+            <a href="../../tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span></a>
+            <a href="../../tools/pue-calculator.html"><span class="nav-link-title">PUE Calculator</span></a>
+            <a href="../../tools/uptime-calculator.html"><span class="nav-link-title">Uptime &amp; Downtime Calculator</span></a>
+            <a href="../../tools/cooling-load-calculator.html"><span class="nav-link-title">Cooling Load Calculator</span></a>
+          </div>
+        </div>
+      </div>
+      <a href="../../blog/" class="nav-link active">Blog</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="../../search.html" class="nav-search" data-search-open aria-keyshortcuts="Control+K" title="Search (Ctrl+K)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="nav-search-label">Search</span><kbd class="nav-search-kbd">Ctrl K</kbd></a>
+      <a href="../../cart.html" class="nav-cart" aria-label="Cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span class="nav-cart-count" data-cart-count hidden>0</span></a>
+      <a href="../../courses.html" class="btn btn-primary btn-sm nav-cta">View Courses</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="provider-trust-bar" role="region" aria-label="Training provider accreditation">
+  Training delivered by <strong>HAZWOPER OSHA Training, LLC</strong>, an <a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" target="_blank" rel="noopener">IACET-accredited provider &rarr;</a>
+</div>
+
+<main id="main" class="blog-container blog-container-read">
+  <a class="back-link" href="../">&larr; Back to Blog</a>
+  <div class="post-header">
+    <div class="post-date">November 22, 2026</div>
+    <h1>Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief</h1>
+  </div>
+  <div class="post-featured-image">
+    <img src="../assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.jpg" srcset="../assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief-480w.webp 480w, ../assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief-800w.webp 800w, ../assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief-1200w.webp 1200w" sizes="(max-width: 900px) calc(100vw - 32px), 860px" alt="Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief" width="1200" height="675" fetchpriority="high">
+  </div>
+  <article class="post-content">
+<h2>The Operational Question</h2>
+<p>When a new data center hall, expansion, or major equipment replacement reaches startup, who is allowed to decide that the facility is ready for the next test? A project lead can have a complete test script and still create confusion if the electrical lead, mechanical lead, controls specialist, commissioning agent, operations manager, and vendor representatives do not know their decision rights. A missed handoff can leave a breaker setting unverified, a CRAH sequence misunderstood, or a temporary override active when the next test begins.</p>
+<p>This post explains how to build a first-day commissioning readiness brief around roles, evidence, stop-work authority, and handoffs. It is intended to help project leads turn a startup meeting into a working control document for a data center, not a calendar event. The reader will see what to assign before energization, what each lead should bring, how to make exceptions visible, and how to connect commissioning knowledge to a practical training plan.</p>
+<hr class="post-divider">
+<h2>Who This Affects</h2>
+<p>This problem affects the people responsible for bringing physical infrastructure from construction complete to operationally ready:</p>
+<ul><li>Project leads managing a new enterprise facility, colocation suite, hyperscale phase, or edge site.</li><li>Commissioning agents coordinating factory testing, installation checks, startup, functional performance testing, and integrated systems testing.</li><li>Facility engineers and critical facilities managers accepting power, cooling, controls, fire, and monitoring systems into operations.</li><li>Electrical supervisors responsible for switchgear, transformers, static transfer switches, UPS systems, generators, batteries, and power distribution units.</li><li>Mechanical and HVAC leads responsible for chillers, pumps, cooling towers, CRAH units, valves, dampers, heat rejection, and water treatment interfaces.</li><li>Controls and DCIM or BMS specialists who must prove that points, sequences, alarms, trends, and overrides behave as intended.</li><li>General contractors, equipment manufacturers, testing firms, and specialty subcontractors whose work overlaps at the system boundary.</li><li>Operations teams that will own the equipment after the project team leaves.</li></ul>
+<p>The brief matters in several site situations. A greenfield build may need a formal assignment of responsibilities across many companies. A colocation expansion may have an established operating team but a new customer suite with different access and energization constraints. An enterprise site may be recommissioning a chilled-water plant, replacing a UPS, or changing a control sequence while live load remains in service. An edge site may have fewer people, which makes explicit backup coverage even more important.</p>
+<p>The common thread is that startup is a controlled transition. It is not simply the first time equipment runs.</p>
+<hr class="post-divider">
+<h2>What Can Go Wrong</h2>
+<p>Commissioning tests are designed to reveal whether systems meet the project’s design intent and whether interconnected systems behave safely under expected and abnormal conditions. The danger is not limited to a test failing. The larger risk is that a test appears to pass because the team did not agree on what to observe, who could stop it, or what evidence counted.</p>
+<p>Electrical risk can appear when a lineup is energized from an outdated one-line, a temporary jumper is not recorded, a protection setting has not been checked, or a switching step is assumed rather than read back. A generator may start while a mechanical interlock, breaker position, or transfer sequence is not in the expected state. A UPS may carry load, but the bypass path, battery status, or alarm behavior may not match the operating procedure.</p>
+<p>Mechanical risk can be just as consequential. A pump may rotate but not deliver the intended flow. A valve may be commanded open while its physical position is wrong. A CRAH unit may show a normal status even though a fan, filter, sensor, or control loop is not ready for a full-load test. Cooling water chemistry, leak detection, drain routing, and relief paths also need defined ownership when a startup event crosses trade boundaries.</p>
+<p>Controls problems are often harder to see. A point can be mapped to the wrong asset, a sensor can be in the wrong unit, a manual override can remain active, or an alarm can route to a person who is not on the test. A sequence may work in local mode but fail when a BMS command, power event, or network interruption occurs. If the controls lead and operations lead use different names for the same asset, the test record becomes difficult to trust later.</p>
+<p>The project also carries compliance and cost consequences. OSHA rules and the employer’s electrical safety program still govern how workers are protected during electrical work. A commissioning meeting does not make unqualified personnel qualified, and a test plan does not replace lockout and verification requirements. Standards-aligned commissioning language also does not mean that a course or training provider certifies the facility, equipment, learner, or employer.</p>
+<p>When roles are unclear, teams repeat tests, delay the energization window, pay vendors for avoidable return visits, or accept open items without a reliable owner. The most expensive defect is often the one that is deferred because everyone thought another discipline was checking it.</p>
+<hr class="post-divider">
+<h2>What Managers Should Check</h2>
+<p>The first-day readiness brief should fit on a few pages, but it should be specific enough that a person arriving late can understand the test boundary and the current decision state. Build it before the meeting and update it during the meeting.</p>
+<h3>1. Name the test boundary</h3>
+<p>Write down exactly what is included and excluded. Identify the building area, equipment lineup, temporary systems, live-load interfaces, and upstream or downstream dependencies. For example, a generator startup brief might include the generator, fuel system, cooling loop, controls panel, transfer switch, exhaust monitoring, and the operations response. It might exclude a later integrated utility-failure test. Stating the boundary prevents a person from assuming that a later test already proved something.</p>
+<h3>2. Assign a responsible lead for each system</h3>
+<p>Use names, companies, and contact methods rather than job titles alone. At minimum, identify:</p>
+<ul><li>Project lead who owns the test decision and the open-item log.</li><li>Commissioning agent who controls the approved method statement, script, and evidence package.</li><li>Electrical lead who owns electrical isolation, switching coordination, protection settings, and electrical observations.</li><li>Mechanical lead who owns equipment readiness, flow and temperature observations, and mechanical alarms.</li><li>Controls lead who owns point lists, sequences, trends, overrides, alarm routing, and time synchronization.</li><li>Operations lead who confirms that the permanent team can observe, respond, and accept the procedure.</li><li>Safety or EHS representative who confirms the work method, access, PPE, emergency arrangements, and stop-work path.</li><li>Vendor or specialty lead who provides the manufacturer’s startup requirements and technical response.</li></ul>
+<p>One person can hold more than one role at a small site, but the brief should say so. It should also identify a backup for any role that is required during an overnight or weekend test.</p>
+<h3>3. Define the go, hold, and stop decisions</h3>
+<p>Do not leave decision language to the room. Write a simple decision key:</p>
+<ol><li>Go means the prerequisite evidence is present, the test boundary is stable, and the responsible leads agree to begin.</li><li>Hold means a prerequisite is incomplete, an exception needs review, or a required person is unavailable. No step proceeds past the hold point.</li><li>Stop means an unsafe condition, unexpected equipment response, loss of control, or unacceptable operating condition requires the test to pause or terminate.</li></ol>
+<p>The commissioning agent can manage the script while the project lead owns the overall decision. The safety representative and system leads should have clear authority to call a stop without waiting for a group vote. The brief should state who communicates the stop, who stabilizes the equipment, who preserves the evidence, and who authorizes restart.</p>
+<h3>4. Bring evidence, not assurances</h3>
+<p>For each prerequisite, name the record that proves it is complete. Useful evidence may include:</p>
+<ul><li>Current single-line diagrams, control drawings, equipment schedules, and approved redlines.</li><li>Factory test reports, installation checklists, startup records, and manufacturer signoffs.</li><li>Calibration or verification records for critical sensors, meters, and protective devices.</li><li>Approved switching, isolation, functional test, and emergency procedures.</li><li>Point-to-point checks, alarm routing checks, trend captures, and a list of active overrides.</li><li>Equipment labels and asset identifiers that match the test script and the BMS or DCIM.</li><li>Training or orientation records showing that the operations team has reviewed the systems and procedures.</li><li>An open-item register with owner, risk, due date, temporary control, and decision status.</li></ul>
+<p>The brief should distinguish between evidence that is complete, evidence that is under review, and evidence that is missing. A vendor statement that an item is fine is not the same as a record that can be attached to the test package.</p>
+<h3>5. Map the handoffs between disciplines</h3>
+<p>Most commissioning failures occur at boundaries. Ask the leads to describe the handoff in plain language. Who tells the electrical lead that a control panel is ready? Who verifies that a mechanical permissive is available before a transfer test? Who watches the alarm when the normal power source is removed? Who confirms that an override is cleared after the test?</p>
+<p>Create a short handoff table with four columns: sending role, receiving role, information or condition transferred, and required evidence. Include the expected time of the handoff. A verbal handoff at the equipment is valuable, but the final status should be recorded where the whole team can find it.</p>
+<h3>6. Protect the live operating environment</h3>
+<p>If the site already carries customers or production load, the first-day brief must identify the live-load boundary and the fallback state. Record which paths remain available, which alarms are expected, what the operations desk will watch, and what condition triggers a rollback. Include communications with the NOC, security desk, customer operations contact, and anyone controlling access to the area.</p>
+<p>The brief should also cover test timing, weather or utility constraints, noise or exhaust considerations, vendor arrival windows, and the recovery plan if the test is stopped. This turns an equipment test into an operations event with a controlled start and finish.</p>
+<h3>7. Close the day with an acceptance decision</h3>
+<p>At the end of the shift, do not summarize only what passed. Record what was tested, what was not tested, what changed, what remains open, and who owns the next action. Capture the final equipment state, including any temporary configuration, bypass, alarm suppression, or control override. The operations lead should be able to explain whether the system is accepted, conditionally accepted with controls, or not accepted.</p>
+<hr class="post-divider">
+<h2>Which Training Fits This Situation</h2>
+<p>The best training choice depends on what the project lead needs the team to understand before the next test. A project lead who is coordinating a multi-system launch may benefit most from <strong>Infrastructure Commissioning &amp; Startup</strong>. The course is a real 8-hour Comprehensive Program in the Design, Planning &amp; Commissioning Track. Its catalog description covers pre-commissioning planning, electrical and mechanical testing, controls and automation commissioning, performance baselines, operational readiness, and vendor coordination. That makes it a reasonable knowledge foundation for the person maintaining the brief and open-item process.</p>
+<p>The course is self-paced and provides a certificate of completion from HAZWOPER OSHA Training, LLC on finishing. That certificate documents course completion. It is not a license, regulatory certification, hands-on qualification, CEU, or PDH, and it does not replace the employer’s site-specific authorization, manufacturer startup requirements, or safety program.</p>
+<p>For an engineering or project team that needs coverage across design assumptions, Tier concepts, commissioning, and capacity decisions, the <strong>Design, Planning &amp; Commissioning Bundle</strong> is the more complete role-based option. The bundle includes four courses and 28 total hours: Data Center Design Fundamentals, Tier Infrastructure Fundamentals, Infrastructure Commissioning &amp; Startup, and Capacity Planning &amp; Forecasting. It can help a team build shared vocabulary before a project enters witness testing, but managers should still assign learning by role rather than asking every worker to complete every topic.</p>
+<p>A practical role-based plan could look like this:</p>
+<ul><li>Project lead: Infrastructure Commissioning &amp; Startup, followed by a review of the project’s acceptance matrix.</li><li>Facility engineer: Infrastructure Commissioning &amp; Startup plus Data Center Design Fundamentals, with emphasis on design intent and system boundaries.</li><li>Electrical or mechanical lead: the relevant equipment and safety courses, paired with the actual startup and isolation procedures used at the site.</li><li>Controls specialist: Infrastructure Commissioning &amp; Startup plus the site’s BMS or DCIM training, with point and sequence verification in the test plan.</li><li>Operations lead: Infrastructure Commissioning &amp; Startup plus Data Center Operations Management, followed by a supervised walkthrough of the final operating procedures.</li></ul>
+<p>Use training to establish common knowledge, then verify readiness through site-specific demonstrations, approved procedures, and observed performance. Training records should be connected to the person’s role and the work they are expected to support, not treated as a substitute for evidence that the equipment and procedure were tested.</p>
+<hr class="post-divider">
+<h2>Common Mistakes to Avoid</h2>
+<ul><li>Inviting every vendor but failing to name one person who owns the final decision.</li><li>Using titles such as “electrical lead” without identifying the person, company, backup, and contact method.</li><li>Treating a complete test script as proof that the prerequisites are complete.</li><li>Leaving stop-work authority implied instead of stating it in the brief.</li><li>Allowing a test to proceed while redlines, labels, point lists, or protection settings are still under review.</li><li>Recording only pass or fail without preserving the equipment state, exceptions, and recovery actions.</li><li>Forgetting to list active manual overrides, temporary jumpers, disabled alarms, or bypassed permissives.</li><li>Assuming that operations acceptance can happen later without giving the permanent team a chance to observe the test.</li><li>Calling a course certificate a qualification, license, or third-party certification.</li><li>Reusing a generic commissioning brief that does not reflect the actual site, equipment, load boundary, or emergency procedure.</li></ul>
+<hr class="post-divider">
+<h2>Key Takeaway</h2>
+<p>A first-day commissioning readiness brief is a small document with a large job: it makes ownership, evidence, decision rights, and handoffs visible before a startup test can create confusion. Build it around the actual equipment boundary, assign every prerequisite to a named lead, and preserve the final state and open items at the end of the day. This week, take one upcoming startup test and add a four-column handoff table to its brief before the next coordination meeting.</p>
+<hr class="post-divider">
+<h2>Sources</h2>
+<ul class="sources-list"><li><a href="https://www.ashrae.org/technical-resources/bookstore/guideline-0-the-commissioning-process" target="_blank" rel="noopener noreferrer">ASHRAE Guideline 0: The Commissioning Process</a></li><li><a href="https://uptimeinstitute.com/tiers" target="_blank" rel="noopener noreferrer">Uptime Institute Tier Standard: Topology</a></li><li><a href="https://tiaonline.org/standard/tia-942/" target="_blank" rel="noopener noreferrer">Telecommunications Industry Association TIA-942 Data Center Standards</a></li><li><a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333" target="_blank" rel="noopener noreferrer">OSHA Electrical Safety-Related Work Practices, 29 CFR 1910.333</a></li></ul>
+  </article>
+  <section class="related-posts" aria-labelledby="related-heading">
+    <h2 id="related-heading">More from the blog</h2>
+    <div class="related-grid"><a class="post-card" href="data-center-electrical-room-housekeeping-what-facility-managers-should-check-before-a-safety-walk.html"><img class="post-card-thumb" src="../assets/img/posts/data-center-electrical-room-housekeeping-what-facility-managers-should-check-before-a-safety-walk.jpg" srcset="../assets/img/posts/data-center-electrical-room-housekeeping-what-facility-managers-should-check-before-a-safety-walk-480w.webp 480w, ../assets/img/posts/data-center-electrical-room-housekeeping-what-facility-managers-should-check-before-a-safety-walk-800w.webp 800w, ../assets/img/posts/data-center-electrical-room-housekeeping-what-facility-managers-should-check-before-a-safety-walk-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="Data Center Electrical Room Housekeeping: What Facility Managers Should Check Before a Safety Walk" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">November 23, 2026</div><h3>Data Center Electrical Room Housekeeping: What Facility Managers Should Check Before a Safety Walk</h3></div></a><a class="post-card" href="dcim-asset-mapping-readiness-what-data-center-teams-should-verify-before-a-dashboard-rollout.html"><img class="post-card-thumb" src="../assets/img/posts/dcim-asset-mapping-readiness-what-data-center-teams-should-verify-before-a-dashboard-rollout.jpg" srcset="../assets/img/posts/dcim-asset-mapping-readiness-what-data-center-teams-should-verify-before-a-dashboard-rollout-480w.webp 480w, ../assets/img/posts/dcim-asset-mapping-readiness-what-data-center-teams-should-verify-before-a-dashboard-rollout-800w.webp 800w, ../assets/img/posts/dcim-asset-mapping-readiness-what-data-center-teams-should-verify-before-a-dashboard-rollout-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="DCIM Asset Mapping Readiness: What Data Center Teams Should Verify Before a Dashboard Rollout" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">November 21, 2026</div><h3>DCIM Asset Mapping Readiness: What Data Center Teams Should Verify Before a Dashboard Rollout</h3></div></a><a class="post-card" href="data-center-maintenance-window-readiness-how-operations-managers-should-sequence-critical-work.html"><img class="post-card-thumb" src="../assets/img/posts/data-center-maintenance-window-readiness-how-operations-managers-should-sequence-critical-work.jpg" srcset="../assets/img/posts/data-center-maintenance-window-readiness-how-operations-managers-should-sequence-critical-work-480w.webp 480w, ../assets/img/posts/data-center-maintenance-window-readiness-how-operations-managers-should-sequence-critical-work-800w.webp 800w, ../assets/img/posts/data-center-maintenance-window-readiness-how-operations-managers-should-sequence-critical-work-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="Data Center Maintenance Window Readiness: How Operations Managers Should Sequence Critical Work" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">November 20, 2026</div><h3>Data Center Maintenance Window Readiness: How Operations Managers Should Sequence Critical Work</h3></div></a></div>
+    <a class="related-all" href="../">View all posts &rarr;</a>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../../" class="logo">
+          <img class="logo-img" src="../../images/logo.png" alt="datacentertraining.us" width="537" height="96" loading="lazy">
+        </a>
+        <p class="footer-legal">Data Center Training is a specialty training division of <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER-OSHA Training, LLC</a>, an IACET-accredited provider of professional data center and safety compliance training.</p>
+        <p class="footer-legal" style="margin-top:8px;">HAZWOPER OSHA Training, LLC &middot; 11901 Santa Monica Blvd., Suite #414, Los Angeles, CA 90025</p>
+        <div class="footer-badges">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2023/11/1698821020/IACET-small.webp" alt="IACET Accredited Provider" width="40" height="24" loading="lazy">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2026/07/1784291935/bbb.webp" alt="BBB A+ Rating" width="40" height="24" loading="lazy">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2026/07/1784292027/trust.webp" alt="Google Trust Services" width="141" height="20" loading="lazy" style="height:20px;">
+        </div>
+      </div>
+      <div class="footer-cta">
+        <p class="footer-cta-title">Not sure where to start?</p>
+        <p class="footer-cta-text">Find the data center role that fits you, then get a training plan built around it.</p>
+        <div class="footer-cta-actions">
+          <a href="../../quizzes/career-quiz.html" class="btn btn-primary btn-sm">Take the Career Quiz</a>
+          <a href="../../tools/training-plan-builder.html" class="text-link">Build a training plan &rarr;</a>
+        </div>
+        <div class="footer-contact-links">
+          <a href="tel:18664296742">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            1-866-429-6742
+          </a>
+          <a href="mailto:info@hazwoper-osha.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@hazwoper-osha.com
+          </a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/HazwoperOsha/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/hazwoper_osha_training/?hl=en" target="_blank" rel="noopener" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.youtube.com/@hazwoper-osha" target="_blank" rel="noopener" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02V8.48l5.75 3.27z"/></svg></a>
+          <a href="https://x.com/HazwoperOsha" target="_blank" rel="noopener" aria-label="X"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.4 8.4L23 22h-6.6l-5.2-6.8L5.1 22H2l7.9-9L1.6 2h6.8l4.7 6.2z"/></svg></a>
+          <a href="https://www.linkedin.com/company/hazwoper-osha" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.34 18.34V10.1H5.67v8.24zM7.01 8.97a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zM18.34 18.34v-4.6c0-2.46-1.31-3.6-3.06-3.6a2.64 2.64 0 0 0-2.39 1.32V10.1H10.2s.04.86 0 8.24h2.68v-4.6c0-.25.02-.5.09-.68a1.5 1.5 0 0 1 1.37-1c.96 0 1.35.73 1.35 1.8v4.48z"/></svg></a>
+          <a href="https://www.pinterest.com/hazwoperosha/" target="_blank" rel="noopener" aria-label="Pinterest"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.36 9.32-.09-.79-.17-2.01.03-2.88.19-.79 1.22-5.03 1.22-5.03s-.31-.63-.31-1.55c0-1.45.84-2.54 1.89-2.54.89 0 1.32.67 1.32 1.47 0 .89-.57 2.23-.86 3.47-.25 1.03.52 1.88 1.53 1.88 1.84 0 3.07-2.36 3.07-5.15 0-2.12-1.43-3.71-4.02-3.71-2.93 0-4.76 2.19-4.76 4.63 0 .84.25 1.44.63 1.9.18.21.2.3.14.54-.05.18-.16.63-.21.81-.07.26-.28.35-.51.26-1.44-.59-2.11-2.16-2.11-3.93 0-2.92 2.46-6.43 7.34-6.43 3.92 0 6.5 2.84 6.5 5.89 0 4.03-2.24 7.04-5.55 7.04-1.11 0-2.16-.6-2.51-1.28 0 0-.6 2.36-.73 2.82-.22.8-.66 1.6-1.06 2.22.95.29 1.95.45 3 .45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Training</h3>
+      <a href="../../courses.html">Course Catalog</a>
+      <a href="../../bundles.html">Course Bundles</a>
+      <a href="../../training/">Training by Topic</a>
+      <a href="../../training/nfpa-70e-training.html">NFPA 70E Training</a>
+      <a href="../../training/arc-flash-training.html">Arc Flash Training</a>
+      <a href="../../who.html">Courses by Role</a>
+      <a href="../../tools/training-plan-builder.html">Training Plan Builder</a>
+      <a href="../../#teams">Team Training</a>
+      <a href="../../certifications.html">Certificates &amp; Accreditation</a>
+      <a href="../../faq.html">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h3>Learn</h3>
+      <a href="../../learn/">Knowledge Center</a>
+      <a href="../../learn/what-is-a-data-center.html">Data Center 101</a>
+      <a href="../../learn/data-center-power.html">Power Systems</a>
+      <a href="../../learn/data-center-cooling.html">Cooling Systems</a>
+      <a href="../../learn/data-center-tiers.html">Tier Levels</a>
+      <a href="../../learn/data-center-safety.html">Safety Guide</a>
+      <a href="../../learn/data-center-standards.html">Standards Guide</a>
+      <a href="../../learn/glossary.html">Glossary</a>
+      <a href="../../answers/">Field Answers</a>
+      <a href="../../blog/">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h3>Careers</h3>
+      <a href="../../careers/">Careers Hub</a>
+      <a href="../../careers/data-center-technician.html">Data Center Technician</a>
+      <a href="../../careers/data-center-jobs.html">Job Roles Explained</a>
+      <a href="../../careers/entry-level-data-center-jobs.html">Entry-Level Jobs</a>
+      <a href="../../careers/data-center-technician-salary.html">Salary Guide</a>
+      <a href="../../careers/data-center-jobs-by-location.html">Jobs by Location</a>
+      <a href="../../careers/data-center-certifications.html">Certifications Guide</a>
+      <a href="../../careers/interview-questions.html">Interview Questions</a>
+      <a href="../../quizzes/career-quiz.html">Career Match Quiz</a>
+    </div>
+    <div class="footer-col">
+      <h3>Quizzes &amp; Tools</h3>
+      <a href="../../quizzes/">All Quizzes</a>
+      <a href="../../quizzes/data-center-basics-quiz.html">Data Center Basics Quiz</a>
+      <a href="../../tools/">All Tools</a>
+      <a href="../../tools/pue-calculator.html">PUE Calculator</a>
+      <a href="../../tools/uptime-calculator.html">Uptime Calculator</a>
+      <a href="../../tools/cooling-load-calculator.html">Cooling Load Calculator</a>
+      <a href="../../search.html">Search the Site</a>
+    </div>
+    <div class="footer-col">
+      <h3>Company</h3>
+      <a href="../../about.html">About Us</a>
+      <a href="../../contact.html">Contact Us</a>
+      <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER-OSHA Training</a>
+      <a href="https://hazwoper-osha.com/certificate-verification" target="_blank" rel="noopener">Verify Certificate</a>
+      <a href="../../privacy.html">Privacy Policy</a>
+      <a href="../../terms.html">Terms of Service</a>
+      <a href="../../accessibility.html">Accessibility</a>
+      <a href="../../privacy.html#choices" data-privacy-choices>Your Privacy Choices</a>
+      <a href="https://hazwoper-osha.com/refund-policy" target="_blank" rel="noopener">Refund Policy</a>
+    </div>
+    </div>
+
+    <p class="footer-agents"><span>For AI agents:</span> <a href="../../developers/">Developer Portal (API)</a> <a href="../../developers/mcp.html">MCP Server</a> <a href="../../developers/cli.html">CLI</a> <a href="/llms.txt">llms.txt</a> <a href="/llms-full.txt">llms-full.txt</a> <a href="/.well-known/mcp.json">WebMCP Manifest</a> <a href="/api/v1/index.json">JSON Catalog API</a> <a href="/openapi.json">API Docs (OpenAPI)</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/LJ-Web-Management/datacentertraining.us" rel="noopener">GitHub</a></p>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 HAZWOPER-OSHA Training, LLC. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="../../js/main.js" defer></script>
+
+</body>
+</html>

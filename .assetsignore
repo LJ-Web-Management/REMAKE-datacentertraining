@@ -1,0 +1,15 @@
+# Files in the repo that must not be published by the static-site Worker.
+.git
+.github
+.claude
+.gitignore
+.assetsignore
+.DS_Store
+**/.DS_Store
+node_modules
+**/node_modules
+edge
+scripts
+worker
+wrangler.jsonc
+CNAME

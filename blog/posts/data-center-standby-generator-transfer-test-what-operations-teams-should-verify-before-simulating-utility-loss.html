@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- dct:head -->
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" type="text/markdown" href="/blog/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.html.md" title="Markdown">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="/.well-known/mcp.json" title="WebMCP manifest">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
+<script>
+/* Analytics and chat load for every visitor unless they opt out or send a GPC signal
+   (see /js/consent.js), on the first interaction (scroll, tap, key, mouse move) so they never delay rendering. */
+(function(w,d){
+  w.Tawk_API=w.Tawk_API||{};w.Tawk_API.onLoad=function(){w.Tawk_API.minimize();};
+  var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];
+  function add(src,attrs){var s=d.createElement('script');s.async=true;s.src=src;for(var k in attrs)s.setAttribute(k,attrs[k]);d.head.appendChild(s);}
+  function once(fn){var done=0;return function(now){if(done)return;function go(){if(done)return;done=1;ev.forEach(function(e){w.removeEventListener(e,go,{passive:true});});fn();}
+    if(now)go();else ev.forEach(function(e){w.addEventListener(e,go,{passive:true});});};}
+  w.dctLoad={
+    analytics:once(function(){
+      add('https://analytics.ahrefs.com/analytics.js',{'data-key':'tVAd7KxwKax+pAfHx46Zgg'});
+    }),
+    chat:once(function(){
+      w.Tawk_LoadStart=new Date();add('https://embed.tawk.to/6a5a95a2096ab21d402a762c/1jtoth11r',{charset:'UTF-8',crossorigin:'*'});
+    })
+  };
+})(window,document);
+if(navigator.modelContext){var m=document.createElement('script');m.src='/js/webmcp.js';m.defer=true;document.head.appendChild(m);}
+</script>
+<script src="/js/consent.js" defer></script>
+<!-- /dct:head -->
+<title>Data Center Standby Generator Transfer Test</title>
+<meta name="description" content="Can the site prove that a standby generator transfer test will exercise the intended electrical path without turning a planned drill into an avoidable outage?">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../../images/icon-192.png">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="canonical" href="https://datacentertraining.us/blog/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.html">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://datacentertraining.us/blog/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.html">
+<meta property="og:title" content="Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss">
+<meta property="og:description" content="Can the site prove that a standby generator transfer test will exercise the intended electrical path without turning a planned drill into an avoidable outage?">
+<meta property="og:image" content="https://datacentertraining.us/blog/assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.jpg">
+<meta property="og:site_name" content="Data Center Training">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@HazwoperOsha">
+<meta name="twitter:title" content="Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss">
+<meta name="twitter:description" content="Can the site prove that a standby generator transfer test will exercise the intended electrical path without turning a planned drill into an avoidable outage?">
+<meta name="twitter:image" content="https://datacentertraining.us/blog/assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.jpg">
+
+<link rel="stylesheet" href="../assets/css/blog.min.css">
+<script src="../../js/nav.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://datacentertraining.us/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://datacentertraining.us/blog/"},
+        {"@type": "ListItem", "position": 3, "name": "Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss", "item": "https://datacentertraining.us/blog/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.html"}
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss",
+      "image": "https://datacentertraining.us/blog/assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.jpg",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "author": {
+        "@type": "Organization",
+        "name": "Data Center Training",
+        "url": "https://datacentertraining.us/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HAZWOPER OSHA Training, LLC",
+        "logo": "https://datacentertraining.us/images/icon-512.png"
+      },
+      "description": "Can the site prove that a standby generator transfer test will exercise the intended electrical path without turning a planned drill into an avoidable outage?"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="glass-nav">
+  <div class="container nav-inner">
+    <a href="../../" class="logo">
+      <img class="logo-img" src="../../images/logo.png" alt="datacentertraining.us" width="537" height="96">
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-training">Courses<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-training">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Online Training</p>
+            <a href="../../courses.html"><span class="nav-link-title">Course Catalog</span><span class="nav-link-desc">All 42 self-paced courses</span></a>
+            <a href="../../bundles.html"><span class="nav-link-title">Course Bundles</span><span class="nav-link-desc">Role-based bundles, save up to 52%</span></a>
+            <a href="../../who.html"><span class="nav-link-title">Courses by Role</span><span class="nav-link-desc">Find the track for your job</span></a>
+            <a href="../../tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span><span class="nav-link-desc">Build and price a plan in minutes</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Training by Topic</p>
+            <a href="../../training/"><span class="nav-link-title">All Training Programs</span></a>
+            <a href="../../training/data-center-technician-training.html"><span class="nav-link-title">Data Center Technician Training</span></a>
+            <a href="../../training/data-center-electrical-safety-training.html"><span class="nav-link-title">Data Center Electrical Safety</span></a>
+            <a href="../../training/nfpa-70e-training.html"><span class="nav-link-title">NFPA 70E Training</span></a>
+            <a href="../../training/osha-electrical-safety-training.html"><span class="nav-link-title">OSHA Electrical Safety Training</span></a>
+            <a href="../../training/arc-flash-training.html"><span class="nav-link-title">Arc Flash Training</span></a>
+            <a href="../../training/lockout-tagout-training.html"><span class="nav-link-title">Lockout/Tagout Training</span></a>
+            <a href="../../training/ups-battery-training.html"><span class="nav-link-title">UPS &amp; Battery Training</span></a>
+            <a href="../../training/generator-training.html"><span class="nav-link-title">Generator Training</span></a>
+            <a href="../../training/bms-dcim-training.html"><span class="nav-link-title">BMS &amp; DCIM Training</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Enrolling</p>
+            <a href="../../#teams"><span class="nav-link-title">Team Training</span><span class="nav-link-desc">Seats, progress tracking, PO billing</span></a>
+            <a href="../../certifications.html"><span class="nav-link-title">Certificates &amp; Accreditation</span><span class="nav-link-desc">What your certificate means</span></a>
+            <a href="../../faq.html"><span class="nav-link-title">FAQ</span><span class="nav-link-desc">Pricing, access, and policies</span></a>
+          </div>
+          <a class="nav-feature" href="../../bundles.html"><span class="nav-feature-kicker">Best value</span><span class="nav-feature-title">Complete Data Center Professional Bundle</span><span class="nav-feature-text">42 courses and 182 hours of training in one enrollment. Save 52%.</span><span class="nav-feature-cta">Compare bundles &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-learn">Learn<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-3" id="navMenu-learn">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Start Here</p>
+            <a href="../../learn/"><span class="nav-link-title">Knowledge Center</span><span class="nav-link-desc">Every guide in one place</span></a>
+            <a href="../../learn/what-is-a-data-center.html"><span class="nav-link-title">Data Center 101</span><span class="nav-link-desc">How data centers work</span></a>
+            <a href="../../learn/glossary.html"><span class="nav-link-title">Glossary</span><span class="nav-link-desc">Data center terms, A to Z</span></a>
+            <a href="../../answers/"><span class="nav-link-title">Field Answers</span><span class="nav-link-desc">Short answers to operator questions</span></a>
+            <a href="../../learn/data-center-standards.html"><span class="nav-link-title">Standards &amp; Regulations</span><span class="nav-link-desc">TIA-942, NFPA, OSHA, ASHRAE, ISO</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Systems</p>
+            <a href="../../learn/data-center-power.html"><span class="nav-link-title">Power Systems</span></a>
+            <a href="../../learn/data-center-cooling.html"><span class="nav-link-title">Cooling Systems</span></a>
+            <a href="../../learn/data-center-tiers.html"><span class="nav-link-title">Tier Levels &amp; Redundancy</span></a>
+            <a href="../../learn/energy-efficiency-pue.html"><span class="nav-link-title">Energy Efficiency &amp; PUE</span></a>
+            <a href="../../learn/ai-data-centers.html"><span class="nav-link-title">AI &amp; High-Density Facilities</span></a>
+            <a href="../../learn/800-vdc-data-center-safety.html"><span class="nav-link-title">800 VDC Power Safety</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Operations</p>
+            <a href="../../learn/data-center-safety.html"><span class="nav-link-title">Safety Guide</span></a>
+            <a href="../../learn/data-center-security-compliance.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="../../learn/data-center-operations.html"><span class="nav-link-title">Operations &amp; Maintenance</span></a>
+            <a href="../../learn/data-center-commissioning.html"><span class="nav-link-title">Commissioning (Levels 1-5)</span></a>
+            <a href="../../blog/"><span class="nav-link-title">Blog: Field Guidance</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-careers">Careers<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-careers">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Started</p>
+            <a href="../../careers/"><span class="nav-link-title">Careers Hub</span><span class="nav-link-desc">Why the industry is hiring</span></a>
+            <a href="../../careers/data-center-technician.html"><span class="nav-link-title">Data Center Technician</span><span class="nav-link-desc">The most common way in</span></a>
+            <a href="../../careers/entry-level-data-center-jobs.html"><span class="nav-link-title">Entry-Level Jobs</span><span class="nav-link-desc">Roles you can get without experience</span></a>
+            <a href="../../careers/how-to-get-into-data-centers.html"><span class="nav-link-title">How to Get Into Data Centers</span><span class="nav-link-desc">A step-by-step starting plan</span></a>
+            <a href="../../careers/data-center-technician-salary.html"><span class="nav-link-title">Salary Guide</span><span class="nav-link-desc">What the pay data shows</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Jobs & Roles</p>
+            <a href="../../careers/data-center-jobs.html"><span class="nav-link-title">All Job Roles Explained</span></a>
+            <a href="../../careers/data-center-electrician.html"><span class="nav-link-title">Data Center Electrician</span></a>
+            <a href="../../careers/critical-facilities-technician.html"><span class="nav-link-title">Critical Facilities Technician</span></a>
+            <a href="../../careers/data-center-engineer.html"><span class="nav-link-title">Data Center Engineer</span></a>
+            <a href="../../careers/data-center-jobs-by-location.html"><span class="nav-link-title">Jobs by Location</span></a>
+            <a href="../../careers/hyperscale-data-center-jobs.html"><span class="nav-link-title">Big Tech Data Center Jobs</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Hired</p>
+            <a href="../../careers/data-center-certifications.html"><span class="nav-link-title">Certifications Guide</span></a>
+            <a href="../../careers/data-center-apprenticeships.html"><span class="nav-link-title">Apprenticeships &amp; Programs</span></a>
+            <a href="../../careers/data-center-technician-resume.html"><span class="nav-link-title">Resume Guide</span></a>
+            <a href="../../careers/interview-questions.html"><span class="nav-link-title">Interview Questions</span></a>
+            <a href="../../careers/career-changers.html"><span class="nav-link-title">Career Changers</span></a>
+          </div>
+          <a class="nav-feature" href="../../quizzes/career-quiz.html"><span class="nav-feature-kicker">2-minute quiz</span><span class="nav-feature-title">Which Data Center Career Fits You?</span><span class="nav-feature-text">Answer 10 quick questions and get a matching role and training track.</span><span class="nav-feature-cta">Take the career quiz &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-quizzes">Quizzes &amp; Tools<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-2" id="navMenu-quizzes">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Quizzes</p>
+            <a href="../../quizzes/"><span class="nav-link-title">All Quizzes</span></a>
+            <a href="../../quizzes/career-quiz.html"><span class="nav-link-title">Career Match Quiz</span></a>
+            <a href="../../quizzes/data-center-basics-quiz.html"><span class="nav-link-title">Data Center Basics</span></a>
+            <a href="../../quizzes/power-electrical-quiz.html"><span class="nav-link-title">Power &amp; Electrical</span></a>
+            <a href="../../quizzes/cooling-quiz.html"><span class="nav-link-title">Cooling &amp; HVAC</span></a>
+            <a href="../../quizzes/safety-quiz.html"><span class="nav-link-title">Safety</span></a>
+            <a href="../../quizzes/security-compliance-quiz.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="../../quizzes/tiers-design-quiz.html"><span class="nav-link-title">Tiers &amp; Design</span></a>
+            <a href="../../quizzes/operations-quiz.html"><span class="nav-link-title">Operations &amp; Monitoring</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Tools</p>
+            <a href="../../tools/"><span class="nav-link-title">All Tools</span></a>
+            <a href="../../tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span></a>
+            <a href="../../tools/pue-calculator.html"><span class="nav-link-title">PUE Calculator</span></a>
+            <a href="../../tools/uptime-calculator.html"><span class="nav-link-title">Uptime &amp; Downtime Calculator</span></a>
+            <a href="../../tools/cooling-load-calculator.html"><span class="nav-link-title">Cooling Load Calculator</span></a>
+          </div>
+        </div>
+      </div>
+      <a href="../../blog/" class="nav-link active">Blog</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="../../search.html" class="nav-search" data-search-open aria-keyshortcuts="Control+K" title="Search (Ctrl+K)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="nav-search-label">Search</span><kbd class="nav-search-kbd">Ctrl K</kbd></a>
+      <a href="../../cart.html" class="nav-cart" aria-label="Cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span class="nav-cart-count" data-cart-count hidden>0</span></a>
+      <a href="../../courses.html" class="btn btn-primary btn-sm nav-cta">View Courses</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="provider-trust-bar" role="region" aria-label="Training provider accreditation">
+  Training delivered by <strong>HAZWOPER OSHA Training, LLC</strong>, an <a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" target="_blank" rel="noopener">IACET-accredited provider &rarr;</a>
+</div>
+
+<main id="main" class="blog-container blog-container-read">
+  <a class="back-link" href="../">&larr; Back to Blog</a>
+  <div class="post-header">
+    <div class="post-date">November 28, 2026</div>
+    <h1>Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss</h1>
+  </div>
+  <div class="post-featured-image">
+    <img src="../assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.jpg" srcset="../assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss-480w.webp 480w, ../assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss-800w.webp 800w, ../assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss-1200w.webp 1200w" sizes="(max-width: 900px) calc(100vw - 32px), 860px" alt="Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss" width="1200" height="675" fetchpriority="high">
+  </div>
+  <article class="post-content">
+<h2>The Operational Question</h2>
+<p>Can the site prove that a standby generator transfer test will exercise the intended electrical path without turning a planned drill into an avoidable outage? Simulating utility loss involves more than starting an engine. Operations teams have to coordinate the automatic transfer switches, generator controls, paralleling gear, fuel systems, UPS response, critical loads, communications, and the people authorized to stop the test.</p>
+<p>This matters because a transfer test can reveal a hidden weakness while the facility is intentionally changing its power state. A failed start command, an incorrect switch position, an inhibited alarm, an unexpected UPS battery discharge, or a misunderstood return-to-normal sequence can create risk for both people and equipment. The goal is not to make a test look smooth. The goal is to produce reliable evidence that the emergency power system, operating procedures, and team handoffs work together.</p>
+<p>This post gives facility managers, operations supervisors, generator technicians, and control-room staff a practical readiness framework. It explains what to confirm before the test, what to watch during the transfer, how to capture useful evidence, and how to choose training that supports the work without presenting a course as a license or regulatory certification.</p>
+<hr class="post-divider">
+<h2>Who This Affects</h2>
+<p>The most direct audience is the operations team responsible for a planned generator exercise at an enterprise data center, colocation site, hyperscale campus, or edge facility. The exact equipment varies, but the coordination problem is similar. A smaller site may have one diesel generator and one automatic transfer switch. A larger campus may have multiple generator sets, paralleling switchgear, several distribution paths, and separate test plans for each electrical block.</p>
+<p>This readiness question commonly reaches several roles:</p>
+<ul><li>Facility managers who approve the test window, assign owners, and decide whether the evidence is sufficient for closure.</li><li>Critical facilities engineers and electricians who verify switchgear lineups, interlocks, controls, and safe operating boundaries.</li><li>Generator and mechanical technicians who inspect engine condition, cooling, exhaust, fuel, batteries, starting systems, and local control panels.</li><li>Operations managers and shift supervisors who control the sequence, radio traffic, stop-work authority, and return-to-normal decision.</li><li>NOC or site reliability staff who watch load impact, UPS telemetry, alarms, and customer-facing notifications.</li><li>EHS and compliance leads who confirm that the written procedure, energy-control steps, and records fit the site safety program.</li><li>Colocation customer teams and commissioning agents who need clear expectations about what the test will and will not prove.</li></ul>
+<p>The situation can also be different by site type. A colocation facility may need customer communication and contractual notification before a transfer. An enterprise site may coordinate the test with a business continuity exercise. A hyperscale campus may isolate one electrical block while another remains in normal service. An edge site may have less redundancy and fewer people on site, making a clear abort plan especially important.</p>
+<hr class="post-divider">
+<h2>What Can Go Wrong</h2>
+<p>A generator transfer test can fail in several layers at once. The engine can start correctly while the electrical transfer does not occur. The switchgear can transfer while the monitoring team misses a critical alarm. The load can remain supported while the return-to-normal sequence leaves an ATS in an unexpected position. Each of these outcomes creates a different follow-up, and none should be hidden by describing the test as simply passed or failed.</p>
+<h3>A start is not the same as a transfer</h3>
+<p>The generator may crank, reach speed, and show acceptable local readings without supplying the intended emergency bus. A permissive can be missing, an output breaker can remain open, a remote start signal can be blocked, or the ATS can be in a test or manual mode that changes the expected sequence. Before the test, the team should identify which indication proves each state: engine running, generator voltage available, source accepted, load connected, and stable operation.</p>
+<h3>The UPS may mask a problem</h3>
+<p>In a data center, the UPS can make the load appear normal while the emergency source is not carrying the expected portion of the facility. That is useful for ride-through, but it can also hide an incorrect lineup. The team needs a plan for checking source status, kW and kVA, battery current or state of charge where available, bypass position, and alarms. A quiet IT room does not prove that the generator path worked as designed.</p>
+<h3>People can be exposed to unexpected energy</h3>
+<p>Switchgear, transfer equipment, and generator output conductors remain hazardous even during a planned exercise. The procedure should define who may operate each device, what normal and abnormal indications look like, and when an electrical safety boundary or energy-control procedure applies. OSHA requirements for control of hazardous energy and electrical safe work practices are relevant context, but the site procedure still has to match the actual equipment and task.</p>
+<h3>Return-to-normal can be the harder half</h3>
+<p>Teams often spend most of their preparation on the simulated outage and rush the restoration. A retransfer can be delayed by cooldown timers, unstable utility conditions, or a control mode that was changed during troubleshooting. A generator can continue running longer than expected, or an ATS can remain in a nonautomatic state. The post-test lineup must be verified locally and in the monitoring system before the work is closed.</p>
+<h3>Poor evidence turns a test into a story</h3>
+<p>A test record that says “generator ran and load transferred” is not enough for trend analysis. Managers need timestamps, responsible operators, observed readings, alarms, exceptions, communications, and corrective actions. Without those details, the next team cannot tell whether a repeat test is confirming improvement or repeating an unexamined weakness.</p>
+<hr class="post-divider">
+<h2>What Managers Should Check</h2>
+<p>Use the following framework as a readiness review. It is not a substitute for the manufacturer instructions, the site operating procedure, the electrical one-line, or a qualified person’s judgment. It is a way to make the important questions visible before the test begins.</p>
+<h3>1. Define the test boundary</h3>
+<p>Write down exactly what the exercise will simulate and what it will not simulate. A momentary control test is different from an open-transition transfer, a closed-transition transfer, a block-level test, and a facility-wide utility-loss simulation. Identify the affected electrical rooms, generators, ATSs, UPS modules, cooling equipment, fire and security systems, and customer spaces.</p>
+<p>The test brief should state:</p>
+<ul><li>The planned start and end time, including a weather or site-condition hold point.</li><li>The electrical source and destination for each transfer device.</li><li>The loads expected to move, remain on UPS, or remain on normal utility.</li><li>The equipment that must not be operated during the test.</li><li>The trigger for a pause, abort, or immediate escalation.</li><li>The person with final authority to start and to stop the exercise.</li></ul>
+<h3>2. Reconcile the one-line with the field</h3>
+<p>The current one-line diagram, breaker labels, ATS names, and control-panel tags should agree. A recent modification, temporary jumper, construction tie, or failed indicator can change the result. Ask a qualified electrical lead to walk the intended path and confirm the normal and emergency source positions before the window.</p>
+<p>Do not rely on a screen label alone. Check the physical lineup, local selector switches, breaker status, interlocks, and any required remote or local control mode. If a device is in manual, test, bypass, or maintenance mode, record who placed it there and the exact restoration step.</p>
+<h3>3. Verify generator readiness</h3>
+<p>Generator readiness includes more than fuel quantity. Review the engine start batteries and charger, coolant and oil indications, jacket-water heaters where fitted, exhaust path, ventilation, fuel day tank, bulk fuel availability, leak alarms, and the last maintenance exceptions. Confirm that the generator has a clear start path and that technicians know which local alarms require a stop.</p>
+<p>The pre-test check should also cover:</p>
+<ul><li>Emergency stop condition and local control-panel mode.</li><li>Generator breaker and synchronizing or paralleling controls.</li><li>Battery charger status and recent battery testing.</li><li>Fuel level, transfer-pump status, and leak detection.</li><li>Cooling, ventilation, louvers, and exhaust observations.</li><li>Load-bank or other recent test records and open corrective actions.</li></ul>
+<p>The manager does not need to interpret every engine parameter personally. The manager does need a named owner for each check and a clear rule for unresolved exceptions.</p>
+<h3>4. Confirm ATS and UPS behavior</h3>
+<p>The team should know the expected time sequence from utility-loss signal to generator source available, transfer, load stabilization, and return to normal. Confirm the timer values that matter to the test, the source-available indication, the transfer position, and the alarms that should appear in the BMS, EPMS, or DCIM system.</p>
+<p>For UPS equipment, agree on which observations will be recorded. Depending on the design, that may include input source, output source, bypass status, battery discharge current, battery state of charge, module loading, static bypass alarms, and the duration of any battery support. A generator test is not a reason to place a UPS in a risky mode merely to create a dramatic result.</p>
+<h3>5. Test the communications chain</h3>
+<p>Every participant should know the same short vocabulary for normal, hold, abort, and emergency. Radio channels, phone numbers, control-room contacts, vendor contacts, and customer notification paths should be confirmed before the window. If the test is outside normal staffing hours, the procedure should say who is physically present and who is remote.</p>
+<p>Use a brief read-back before the start:</p>
+<ol><li>The control lead states the test boundary and start condition.</li><li>The electrical lead confirms the lineup and operating authority.</li><li>The generator lead confirms equipment readiness and local stop criteria.</li><li>The monitoring lead confirms the alarms and trend points being watched.</li><li>The manager confirms the abort authority and the restoration plan.</li></ol>
+<h3>6. Capture evidence in real time</h3>
+<p>Assign a recorder before the first control action. The record should include the time of each important transition, the observed source and load status, significant readings, alarms, operator actions, and any deviation from the written sequence. Screenshots or photographs can help, but they should supplement a time-based record rather than replace it.</p>
+<p>If the test exposes an unexpected condition, document the condition before it is reset if doing so is safe. Record the equipment identifier, alarm text, position, who observed it, and whether the issue affected the test. A precise exception is more useful than a general note that the generator “had a problem.”</p>
+<h3>7. Close the loop after restoration</h3>
+<p>Do not end the test when utility returns. Verify the final source positions, generator cooldown and stop, ATS automatic mode, UPS normal status, monitoring alarms, fuel-system alarms, and any temporary controls or tags. Walk the affected electrical rooms and compare the field state with the one-line and procedure.</p>
+<p>The closeout should identify:</p>
+<ul><li>What the test proved.</li><li>What it did not prove.</li><li>Which exceptions need a work order or engineering review.</li><li>Who owns each corrective action and its due date.</li><li>What evidence should be reviewed before the next test.</li></ul>
+<hr class="post-divider">
+<h2>Which Training Fits This Situation</h2>
+<p>For a team preparing to own generator transfer tests, the most direct course connection is <strong>Generator Operations &amp; Maintenance</strong>. It fits generator starting, operating states, maintenance coordination, and the practical relationship between engine-side readiness and facility power continuity. The course is knowledge training with a certificate of completion. It is not a license, certification exam, or authorization to operate equipment without site qualification.</p>
+<p>The operations side also connects to <strong>Data Center Operations Management</strong> and <strong>Incident Response &amp; Troubleshooting</strong>. These courses can help supervisors build consistent operating language, escalation paths, and post-test learning across shifts. A control-room operator may need a different depth than a generator technician, so the assignment should be role-based rather than identical for everyone.</p>
+<p>For a broader team plan, the <strong>Operations &amp; Reliability Bundle</strong> is the natural starting point because it groups operations, maintenance, troubleshooting, and continuity topics around keeping a facility dependable. If the transfer test includes significant electrical switching, a manager can pair that plan with the <strong>Power &amp; Electrical Systems Bundle</strong> or assign a relevant electrical course to qualified personnel. The selection should reflect the actual job scope, site procedure, and supervision model.</p>
+<p>A practical role-based plan might look like this:</p>
+<ul><li>Generator technicians start with Generator Operations &amp; Maintenance, then complete site-specific equipment qualification and supervised demonstrations.</li><li>Electrical operators pair Data Center Operations Management with the site’s switching procedure review and qualified-person requirements.</li><li>NOC and monitoring staff study Incident Response &amp; Troubleshooting and practice recognizing source, UPS, ATS, and generator alarms in the real monitoring interface.</li><li>Facility managers use the Operations &amp; Reliability Bundle as a shared foundation, then require a tabletop review of the local test brief and closeout record.</li><li>Contractors receive only the training and access scope needed for their assigned work, with the site team retaining operational authority.</li></ul>
+<p>Training supports the program when it is tied to a task, a procedure, and observable evidence. A certificate of completion can show that a learner finished the online material, but it does not replace hands-on qualification, manufacturer instruction, local emergency procedures, or management authorization.</p>
+<hr class="post-divider">
+<h2>Common Mistakes to Avoid</h2>
+<ul><li>Treating an engine run as proof that the critical load transferred to the intended emergency source.</li><li>Starting the exercise before reconciling the current one-line, field lineup, and control modes.</li><li>Letting a UPS mask an incorrect transfer without recording source, battery, and bypass information.</li><li>Assuming the return-to-normal sequence will be obvious because the test procedure was clear at the start.</li><li>Giving the start decision to one person while leaving abort authority undefined for everyone else.</li><li>Relying on a single control-room screen when a local indication or physical position is the decisive evidence.</li><li>Accepting unresolved alarms because the facility remained online.</li><li>Omitting customer, vendor, or security communications from the test brief.</li><li>Using online course completion as a substitute for site-specific switching qualification or supervised practice.</li><li>Closing the work order without assigning owners and due dates for exceptions found during the test.</li></ul>
+<hr class="post-divider">
+<h2>Key Takeaway</h2>
+<p>A standby generator transfer test is a coordinated operating exercise, not just an engine demonstration. The strongest test plan makes the electrical boundary, expected sequence, source and load evidence, communications, stop criteria, and restoration checks explicit before anyone changes a control state. This week, take one upcoming generator test procedure into the electrical room, compare its device names and final lineup with the field, and assign one owner to every unresolved difference.</p>
+<hr class="post-divider">
+<h2>Sources</h2>
+<ul class="sources-list"><li><a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147" target="_blank" rel="noopener noreferrer">Occupational Safety and Health Administration, The Control of Hazardous Energy (Lockout/Tagout), 29 CFR 1910.147</a></li><li><a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333" target="_blank" rel="noopener noreferrer">Occupational Safety and Health Administration, Electrical Safety-Related Work Practices, 29 CFR 1910.333</a></li><li><a href="https://csrc.nist.gov/pubs/sp/800/34/r1/final" target="_blank" rel="noopener noreferrer">National Institute of Standards and Technology, Contingency Planning Guide for Federal Information Systems, SP 800-34 Rev. 1</a></li></ul>
+  </article>
+  <section class="related-posts" aria-labelledby="related-heading">
+    <h2 id="related-heading">More from the blog</h2>
+    <div class="related-grid"><a class="post-card" href="data-center-pdu-phase-imbalance-what-electrical-teams-should-check-before-a-capacity-review.html"><img class="post-card-thumb" src="../assets/img/posts/data-center-pdu-phase-imbalance-what-electrical-teams-should-check-before-a-capacity-review.jpg" srcset="../assets/img/posts/data-center-pdu-phase-imbalance-what-electrical-teams-should-check-before-a-capacity-review-480w.webp 480w, ../assets/img/posts/data-center-pdu-phase-imbalance-what-electrical-teams-should-check-before-a-capacity-review-800w.webp 800w, ../assets/img/posts/data-center-pdu-phase-imbalance-what-electrical-teams-should-check-before-a-capacity-review-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="Data Center PDU Phase Imbalance: What Electrical Teams Should Check Before a Capacity Review" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">November 29, 2026</div><h3>Data Center PDU Phase Imbalance: What Electrical Teams Should Check Before a Capacity Review</h3></div></a><a class="post-card" href="data-center-temporary-badge-closeout-what-security-leads-should-verify-after-contractor-work.html"><img class="post-card-thumb" src="../assets/img/posts/data-center-temporary-badge-closeout-what-security-leads-should-verify-after-contractor-work.jpg" srcset="../assets/img/posts/data-center-temporary-badge-closeout-what-security-leads-should-verify-after-contractor-work-480w.webp 480w, ../assets/img/posts/data-center-temporary-badge-closeout-what-security-leads-should-verify-after-contractor-work-800w.webp 800w, ../assets/img/posts/data-center-temporary-badge-closeout-what-security-leads-should-verify-after-contractor-work-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="Data Center Temporary Badge Closeout: What Security Leads Should Verify After Contractor Work" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">November 27, 2026</div><h3>Data Center Temporary Badge Closeout: What Security Leads Should Verify After Contractor Work</h3></div></a><a class="post-card" href="data-center-capacity-planning-what-facility-managers-should-validate-before-adding-a-new-rack-row.html"><img class="post-card-thumb" src="../assets/img/posts/data-center-capacity-planning-what-facility-managers-should-validate-before-adding-a-new-rack-row.jpg" srcset="../assets/img/posts/data-center-capacity-planning-what-facility-managers-should-validate-before-adding-a-new-rack-row-480w.webp 480w, ../assets/img/posts/data-center-capacity-planning-what-facility-managers-should-validate-before-adding-a-new-rack-row-800w.webp 800w, ../assets/img/posts/data-center-capacity-planning-what-facility-managers-should-validate-before-adding-a-new-rack-row-1200w.webp 1200w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" alt="Data Center Capacity Planning: What Facility Managers Should Validate Before Adding a New Rack Row" width="1200" height="675" loading="lazy" decoding="async"><div class="post-card-body"><div class="post-date">November 26, 2026</div><h3>Data Center Capacity Planning: What Facility Managers Should Validate Before Adding a New Rack Row</h3></div></a></div>
+    <a class="related-all" href="../">View all posts &rarr;</a>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="../../" class="logo">
+          <img class="logo-img" src="../../images/logo.png" alt="datacentertraining.us" width="537" height="96" loading="lazy">
+        </a>
+        <p class="footer-legal">Data Center Training is a specialty training division of <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER-OSHA Training, LLC</a>, an IACET-accredited provider of professional data center and safety compliance training.</p>
+        <p class="footer-legal" style="margin-top:8px;">HAZWOPER OSHA Training, LLC &middot; 11901 Santa Monica Blvd., Suite #414, Los Angeles, CA 90025</p>
+        <div class="footer-badges">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2023/11/1698821020/IACET-small.webp" alt="IACET Accredited Provider" width="40" height="24" loading="lazy">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2026/07/1784291935/bbb.webp" alt="BBB A+ Rating" width="40" height="24" loading="lazy">
+          <img src="https://media.hazwoper-osha.com/wp-content/uploads/2026/07/1784292027/trust.webp" alt="Google Trust Services" width="141" height="20" loading="lazy" style="height:20px;">
+        </div>
+      </div>
+      <div class="footer-cta">
+        <p class="footer-cta-title">Not sure where to start?</p>
+        <p class="footer-cta-text">Find the data center role that fits you, then get a training plan built around it.</p>
+        <div class="footer-cta-actions">
+          <a href="../../quizzes/career-quiz.html" class="btn btn-primary btn-sm">Take the Career Quiz</a>
+          <a href="../../tools/training-plan-builder.html" class="text-link">Build a training plan &rarr;</a>
+        </div>
+        <div class="footer-contact-links">
+          <a href="tel:18664296742">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            1-866-429-6742
+          </a>
+          <a href="mailto:info@hazwoper-osha.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@hazwoper-osha.com
+          </a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/HazwoperOsha/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/hazwoper_osha_training/?hl=en" target="_blank" rel="noopener" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.youtube.com/@hazwoper-osha" target="_blank" rel="noopener" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02V8.48l5.75 3.27z"/></svg></a>
+          <a href="https://x.com/HazwoperOsha" target="_blank" rel="noopener" aria-label="X"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.4 8.4L23 22h-6.6l-5.2-6.8L5.1 22H2l7.9-9L1.6 2h6.8l4.7 6.2z"/></svg></a>
+          <a href="https://www.linkedin.com/company/hazwoper-osha" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.34 18.34V10.1H5.67v8.24zM7.01 8.97a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zM18.34 18.34v-4.6c0-2.46-1.31-3.6-3.06-3.6a2.64 2.64 0 0 0-2.39 1.32V10.1H10.2s.04.86 0 8.24h2.68v-4.6c0-.25.02-.5.09-.68a1.5 1.5 0 0 1 1.37-1c.96 0 1.35.73 1.35 1.8v4.48z"/></svg></a>
+          <a href="https://www.pinterest.com/hazwoperosha/" target="_blank" rel="noopener" aria-label="Pinterest"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.36 9.32-.09-.79-.17-2.01.03-2.88.19-.79 1.22-5.03 1.22-5.03s-.31-.63-.31-1.55c0-1.45.84-2.54 1.89-2.54.89 0 1.32.67 1.32 1.47 0 .89-.57 2.23-.86 3.47-.25 1.03.52 1.88 1.53 1.88 1.84 0 3.07-2.36 3.07-5.15 0-2.12-1.43-3.71-4.02-3.71-2.93 0-4.76 2.19-4.76 4.63 0 .84.25 1.44.63 1.9.18.21.2.3.14.54-.05.18-.16.63-.21.81-.07.26-.28.35-.51.26-1.44-.59-2.11-2.16-2.11-3.93 0-2.92 2.46-6.43 7.34-6.43 3.92 0 6.5 2.84 6.5 5.89 0 4.03-2.24 7.04-5.55 7.04-1.11 0-2.16-.6-2.51-1.28 0 0-.6 2.36-.73 2.82-.22.8-.66 1.6-1.06 2.22.95.29 1.95.45 3 .45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-grid">
+    <div class="footer-col">
+      <h3>Training</h3>
+      <a href="../../courses.html">Course Catalog</a>
+      <a href="../../bundles.html">Course Bundles</a>
+      <a href="../../training/">Training by Topic</a>
+      <a href="../../training/nfpa-70e-training.html">NFPA 70E Training</a>
+      <a href="../../training/arc-flash-training.html">Arc Flash Training</a>
+      <a href="../../who.html">Courses by Role</a>
+      <a href="../../tools/training-plan-builder.html">Training Plan Builder</a>
+      <a href="../../#teams">Team Training</a>
+      <a href="../../certifications.html">Certificates &amp; Accreditation</a>
+      <a href="../../faq.html">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h3>Learn</h3>
+      <a href="../../learn/">Knowledge Center</a>
+      <a href="../../learn/what-is-a-data-center.html">Data Center 101</a>
+      <a href="../../learn/data-center-power.html">Power Systems</a>
+      <a href="../../learn/data-center-cooling.html">Cooling Systems</a>
+      <a href="../../learn/data-center-tiers.html">Tier Levels</a>
+      <a href="../../learn/data-center-safety.html">Safety Guide</a>
+      <a href="../../learn/data-center-standards.html">Standards Guide</a>
+      <a href="../../learn/glossary.html">Glossary</a>
+      <a href="../../answers/">Field Answers</a>
+      <a href="../../blog/">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h3>Careers</h3>
+      <a href="../../careers/">Careers Hub</a>
+      <a href="../../careers/data-center-technician.html">Data Center Technician</a>
+      <a href="../../careers/data-center-jobs.html">Job Roles Explained</a>
+      <a href="../../careers/entry-level-data-center-jobs.html">Entry-Level Jobs</a>
+      <a href="../../careers/data-center-technician-salary.html">Salary Guide</a>
+      <a href="../../careers/data-center-jobs-by-location.html">Jobs by Location</a>
+      <a href="../../careers/data-center-certifications.html">Certifications Guide</a>
+      <a href="../../careers/interview-questions.html">Interview Questions</a>
+      <a href="../../quizzes/career-quiz.html">Career Match Quiz</a>
+    </div>
+    <div class="footer-col">
+      <h3>Quizzes &amp; Tools</h3>
+      <a href="../../quizzes/">All Quizzes</a>
+      <a href="../../quizzes/data-center-basics-quiz.html">Data Center Basics Quiz</a>
+      <a href="../../tools/">All Tools</a>
+      <a href="../../tools/pue-calculator.html">PUE Calculator</a>
+      <a href="../../tools/uptime-calculator.html">Uptime Calculator</a>
+      <a href="../../tools/cooling-load-calculator.html">Cooling Load Calculator</a>
+      <a href="../../search.html">Search the Site</a>
+    </div>
+    <div class="footer-col">
+      <h3>Company</h3>
+      <a href="../../about.html">About Us</a>
+      <a href="../../contact.html">Contact Us</a>
+      <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER-OSHA Training</a>
+      <a href="https://hazwoper-osha.com/certificate-verification" target="_blank" rel="noopener">Verify Certificate</a>
+      <a href="../../privacy.html">Privacy Policy</a>
+      <a href="../../terms.html">Terms of Service</a>
+      <a href="../../accessibility.html">Accessibility</a>
+      <a href="../../privacy.html#choices" data-privacy-choices>Your Privacy Choices</a>
+      <a href="https://hazwoper-osha.com/refund-policy" target="_blank" rel="noopener">Refund Policy</a>
+    </div>
+    </div>
+
+    <p class="footer-agents"><span>For AI agents:</span> <a href="../../developers/">Developer Portal (API)</a> <a href="../../developers/mcp.html">MCP Server</a> <a href="../../developers/cli.html">CLI</a> <a href="/llms.txt">llms.txt</a> <a href="/llms-full.txt">llms-full.txt</a> <a href="/.well-known/mcp.json">WebMCP Manifest</a> <a href="/api/v1/index.json">JSON Catalog API</a> <a href="/openapi.json">API Docs (OpenAPI)</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/LJ-Web-Management/datacentertraining.us" rel="noopener">GitHub</a></p>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 HAZWOPER-OSHA Training, LLC. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="../../js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Retired URLs: a 301 to the page that replaced each one. Cloudflare's static
+# assets apply these before serving files, so search engines get a real
+# permanent redirect instead of the meta-refresh stub that is kept at the old
+# path as a fallback. scripts/audit_site.py checks that every stub has a rule.
+/courses/electrical-safety-best-practices.html /courses/data-center-electrical-safety.html 301
+/courses/osha-electrical-safety-data-center-technicians.html /training/osha-electrical-safety-training.html 301
+/docs/ /developers/ 301
+/docs/index.html /developers/ 301

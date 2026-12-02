@@ -1,0 +1,20 @@
+// Cloudflare Worker that serves this repository as a static site (replaces
+// GitHub Pages). Cloudflare Workers Builds runs `npx wrangler deploy` from the
+// repo root on every push to main. The edge/ Worker has its own config.
+{
+  "name": "datacentertraining-us",
+  "compatibility_date": "2026-11-01",
+  // Runs only for requests that match no file (directory index, extensionless
+  // URLs, 404s). See the comment at the top of worker/site.js.
+  "main": "worker/site.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    // Serve /about.html and /blog/index.html at those exact paths with 200, like
+    // GitHub Pages. "auto-trailing-slash" 307-redirected every .html URL, which
+    // broke canonicals, the sitemap, and internal links in Ahrefs Site Audit.
+    "html_handling": "none",
+    // Unmatched paths go to worker/site.js, which serves 404.html with a 404.
+    "not_found_handling": "none"
+  }
+}

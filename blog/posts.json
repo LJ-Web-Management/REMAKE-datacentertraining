@@ -1,0 +1,652 @@
+[
+  {
+    "title": "What Cooling Technicians Should Verify Before Opening a Refrigerant Circuit",
+    "slug": "what-cooling-technicians-should-verify-before-opening-a-refrigerant-circuit",
+    "image": "assets/img/posts/what-cooling-technicians-should-verify-before-opening-a-refrigerant-circuit.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "What data center cooling technicians should verify before opening a refrigerant circuit: isolation, refrigerant recovery, pressure checks, and PPE.",
+    "seoTitle": "Before Opening a Refrigerant Circuit: Technician Checks",
+    "description": "What data center cooling technicians should verify before opening a refrigerant circuit: isolation, refrigerant recovery, pressure checks, and PPE."
+  },
+  {
+    "title": "Generator Maintenance Readiness: A Data Center Manager's Pre-Task Checklist",
+    "slug": "generator-maintenance-readiness-a-data-center-manager-s-pre-task-checklist",
+    "image": "assets/img/posts/generator-maintenance-readiness-a-data-center-manager-s-pre-task-checklist.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "A pre-task checklist for data center managers before generator inspection, service, or load testing: transfer plans, fuel, isolation, roles, and records.",
+    "seoTitle": "Generator Maintenance Readiness: Pre-Task Checklist",
+    "description": "A pre-task checklist for data center managers before generator inspection, service, or load testing: transfer plans, fuel, isolation, roles, and records."
+  },
+  {
+    "title": "How Data Center Managers Should Test Physical Access During a Maintenance Window",
+    "slug": "how-data-center-managers-should-test-physical-access-during-a-maintenance-window",
+    "image": "assets/img/posts/how-data-center-managers-should-test-physical-access-during-a-maintenance-window.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "How data center managers can test physical access controls during a maintenance window, from badge scope and escorts to door alarms and audit logs.",
+    "seoTitle": "Testing Physical Access During Maintenance Windows",
+    "description": "How data center managers can test physical access controls during a maintenance window, from badge scope and escorts to door alarms and audit logs."
+  },
+  {
+    "title": "Data Center Visitor Access: A Practical Checklist for Escorting Maintenance Contractors",
+    "slug": "data-center-visitor-access-a-practical-checklist-for-escorting-maintenance-contractors",
+    "image": "assets/img/posts/data-center-visitor-access-a-practical-checklist-for-escorting-maintenance-contractors.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "A practical checklist for escorting maintenance contractors in a data center: identity checks, work scope, escort duties, restricted zones, and sign-out.",
+    "seoTitle": "Data Center Visitor Access: Contractor Escort Checklist",
+    "description": "A practical checklist for escorting maintenance contractors in a data center: identity checks, work scope, escort duties, restricted zones, and sign-out."
+  },
+  {
+    "title": "How Data Center Security Leads Should Audit Contractor Access Controls",
+    "slug": "how-data-center-security-leads-should-audit-contractor-access-controls",
+    "image": "assets/img/posts/how-data-center-security-leads-should-audit-contractor-access-controls.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "How data center security leads can audit contractor access: badge scope, approvals, escort records, access logs, and closing gaps before the next audit.",
+    "seoTitle": "How to Audit Contractor Access Controls in a Data Center",
+    "description": "How data center security leads can audit contractor access: badge scope, approvals, escort records, access logs, and closing gaps before the next audit."
+  },
+  {
+    "title": "What Data Center Facility Managers Should Verify Before Commissioning Handover",
+    "slug": "what-data-center-facility-managers-should-verify-before-commissioning-handover",
+    "image": "assets/img/posts/what-data-center-facility-managers-should-verify-before-commissioning-handover.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "What data center facility managers should verify before accepting a commissioning handover: test results, documentation gaps, procedures, and training.",
+    "seoTitle": "What to Verify Before Commissioning Handover",
+    "description": "What data center facility managers should verify before accepting a commissioning handover: test results, documentation gaps, procedures, and training."
+  },
+  {
+    "title": "Data Center Commissioning Handover Checklist: What Facilities Managers Should Verify Before Operations Takeover",
+    "slug": "data-center-commissioning-handover-checklist-what-facilities-managers-should-verify-before-operations-takeover",
+    "image": "assets/img/posts/data-center-commissioning-handover-checklist-what-facilities-managers-should-verify-before-operations-takeover.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "A commissioning handover checklist for data center facilities teams: integrated test evidence, documentation, trained staff, and open items before takeover.",
+    "seoTitle": "Data Center Commissioning Handover Checklist",
+    "description": "A commissioning handover checklist for data center facilities teams: integrated test evidence, documentation, trained staff, and open items before takeover."
+  },
+  {
+    "title": "UPS Maintenance Bypass Mistakes That Can Cause a Data Center Outage",
+    "slug": "ups-maintenance-bypass-mistakes-that-can-cause-a-data-center-outage",
+    "image": "assets/img/posts/ups-maintenance-bypass-mistakes-that-can-cause-a-data-center-outage.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "Common UPS maintenance bypass mistakes that can drop critical load, and the procedure checks, switching sequence, and training that help teams avoid them.",
+    "seoTitle": "UPS Maintenance Bypass Mistakes That Cause Outages",
+    "description": "Common UPS maintenance bypass mistakes that can drop critical load, and the procedure checks, switching sequence, and training that help teams avoid them."
+  },
+  {
+    "title": "DCIM vs BMS Alarm Dashboards: What Data Center Operations Teams Should Verify",
+    "slug": "dcim-vs-bms-alarm-dashboards-what-data-center-operations-teams-should-verify",
+    "image": "assets/img/posts/dcim-vs-bms-alarm-dashboards-what-data-center-operations-teams-should-verify.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "DCIM vs BMS alarm dashboards: what data center operations teams should verify about naming, priorities, and escalation so each alarm gets the right response.",
+    "seoTitle": "DCIM vs BMS Alarm Dashboards: What to Verify",
+    "description": "DCIM vs BMS alarm dashboards: what data center operations teams should verify about naming, priorities, and escalation so each alarm gets the right response."
+  },
+  {
+    "title": "How to Build a Role-Based Training Matrix for a Colocation Facility",
+    "slug": "how-to-build-a-role-based-training-matrix-for-a-colocation-facility",
+    "image": "assets/img/posts/how-to-build-a-role-based-training-matrix-for-a-colocation-facility.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "How to build a role-based training matrix for a colocation facility: map roles to tasks and risks, assign courses, track completion, and plan refreshers.",
+    "seoTitle": "Role-Based Training Matrix for a Colocation Facility",
+    "description": "How to build a role-based training matrix for a colocation facility: map roles to tasks and risks, assign courses, track completion, and plan refreshers."
+  },
+  {
+    "title": "Lithium-Ion Battery Thermal Runaway: What Data Center Teams Should Rehearse Before an Incident",
+    "slug": "lithium-ion-battery-thermal-runaway-what-data-center-teams-should-rehearse-before-an-incident",
+    "image": "assets/img/posts/lithium-ion-battery-thermal-runaway-what-data-center-teams-should-rehearse-before-an-incident.jpg",
+    "date": "2026-09-24",
+    "dateDisplay": "September 24, 2026",
+    "excerpt": "What data center teams should rehearse before a lithium-ion battery thermal runaway incident: detection, isolation, evacuation, and responder coordination.",
+    "seoTitle": "Lithium-Ion Thermal Runaway: What Teams Should Rehearse",
+    "description": "What data center teams should rehearse before a lithium-ion battery thermal runaway incident: detection, isolation, evacuation, and responder coordination."
+  },
+  {
+    "title": "Tier Infrastructure Review: What Facility Managers Should Verify Beyond the Label",
+    "slug": "tier-infrastructure-review-what-facility-managers-should-verify-beyond-the-label",
+    "image": "assets/img/posts/tier-infrastructure-review-what-facility-managers-should-verify-beyond-the-label.jpg",
+    "date": "2026-09-25",
+    "dateDisplay": "September 25, 2026",
+    "excerpt": "What facility managers should verify when a data center claims Tier alignment: redundancy paths, concurrent maintainability, procedures, and test records.",
+    "seoTitle": "Tier Infrastructure Review: Verify Beyond the Label",
+    "description": "What facility managers should verify when a data center claims Tier alignment: redundancy paths, concurrent maintainability, procedures, and test records."
+  },
+  {
+    "title": "Raised Floor and Confined Space Readiness: A Pre-Task Checklist for Data Center Maintenance Teams",
+    "slug": "raised-floor-and-confined-space-readiness-a-pre-task-checklist-for-data-center-maintenance-teams",
+    "image": "assets/img/posts/raised-floor-and-confined-space-readiness-a-pre-task-checklist-for-data-center-maintenance-teams.jpg",
+    "date": "2026-09-26",
+    "dateDisplay": "September 26, 2026",
+    "excerpt": "A pre-task checklist for raised floor and confined space work in data centers: space classification, atmosphere, panel handling, cabling, and rescue plans.",
+    "seoTitle": "Raised Floor & Confined Space Pre-Task Checklist",
+    "description": "A pre-task checklist for raised floor and confined space work in data centers: space classification, atmosphere, panel handling, cabling, and rescue plans."
+  },
+  {
+    "title": "Clean-Agent Fire Suppression Release Procedures: What Data Center Teams Should Practice Before an Alarm",
+    "slug": "clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm",
+    "image": "assets/img/posts/clean-agent-fire-suppression-release-procedures-what-data-center-teams-should-practice-before-an-alarm.jpg",
+    "date": "2026-09-27",
+    "dateDisplay": "September 27, 2026",
+    "excerpt": "Clean-agent fire suppression release procedures data center teams should practice before an alarm: pre-alarm actions, abort use, evacuation, and re-entry.",
+    "seoTitle": "Clean-Agent Fire Suppression Release Procedures",
+    "description": "Clean-agent fire suppression release procedures data center teams should practice before an alarm: pre-alarm actions, abort use, evacuation, and re-entry."
+  },
+  {
+    "title": "How Facilities Managers Can Use PUE Trends to Separate Cooling Waste from IT Load Growth",
+    "slug": "how-facilities-managers-can-use-pue-trends-to-separate-cooling-waste-from-it-load-growth",
+    "seoTitle": "How Facilities Managers Can Use PUE Trends to Separate",
+    "description": "When a data center's power bill rises, the first explanation is often that the IT load grew. That explanation may be right, but it can also hide a cooling…",
+    "image": "assets/img/posts/how-facilities-managers-can-use-pue-trends-to-separate-cooling-waste-from-it-load-growth.jpg",
+    "date": "2026-09-28",
+    "dateDisplay": "September 28, 2026",
+    "excerpt": "When a data center's power bill rises, the first explanation is often that the IT load grew. That explanation may be right, but it can also hide a cooling…"
+  },
+  {
+    "title": "Emergency Power Off (EPO) Drill Readiness: What Data Center Operations Teams Should Verify Before Testing",
+    "slug": "emergency-power-off-epo-drill-readiness-what-data-center-operations-teams-should-verify-before-testing",
+    "seoTitle": "Emergency Power Off (EPO) Drill Readiness",
+    "description": "An Emergency Power Off (EPO) circuit is intended for a serious emergency, but a data center team still has to prove that the response is understood…",
+    "image": "assets/img/posts/emergency-power-off-epo-drill-readiness-what-data-center-operations-teams-should-verify-before-testing.jpg",
+    "date": "2026-09-29",
+    "dateDisplay": "September 29, 2026",
+    "excerpt": "An Emergency Power Off (EPO) circuit is intended for a serious emergency, but a data center team still has to prove that the response is understood…"
+  },
+  {
+    "title": "Disaster Recovery Runbook Testing for Data Center Facilities Teams",
+    "slug": "disaster-recovery-runbook-testing-for-data-center-facilities-teams",
+    "seoTitle": "Disaster Recovery Runbook Testing for Data Center Facilities",
+    "description": "When a data center loses a utility source, cooling path, controls network, building access system, or another facility capability, can the team use its…",
+    "image": "assets/img/posts/disaster-recovery-runbook-testing-for-data-center-facilities-teams.jpg",
+    "date": "2026-09-30",
+    "dateDisplay": "September 30, 2026",
+    "excerpt": "When a data center loses a utility source, cooling path, controls network, building access system, or another facility capability, can the team use its…"
+  },
+  {
+    "title": "ISO 27001 Physical Evidence: What Data Center Facility Managers Should Organize Before an Audit",
+    "slug": "iso-27001-physical-evidence-what-data-center-facility-managers-should-organize-before-an-audit",
+    "seoTitle": "ISO 27001 Physical Evidence: What Data Center Facility",
+    "description": "When an ISO 27001 audit reaches the facility, can the data center team show how physical and environmental controls work in practice, or can it only produce…",
+    "image": "assets/img/posts/iso-27001-physical-evidence-what-data-center-facility-managers-should-organize-before-an-audit.jpg",
+    "date": "2026-10-01",
+    "dateDisplay": "October 1, 2026",
+    "excerpt": "When an ISO 27001 audit reaches the facility, can the data center team show how physical and environmental controls work in practice, or can it only produce…"
+  },
+  {
+    "title": "Arc Flash Boundary Walkthrough: What New Data Center Electricians Should Verify Before Energized Work",
+    "slug": "arc-flash-boundary-walkthrough-what-new-data-center-electricians-should-verify-before-energized-work",
+    "seoTitle": "Arc Flash Boundary Walkthrough | Data Center Training",
+    "description": "Before a qualified electrical worker opens a switchboard, switchgear lineup, UPS cabinet, panelboard, or power distribution unit, can the team explain exactly…",
+    "image": "assets/img/posts/arc-flash-boundary-walkthrough-what-new-data-center-electricians-should-verify-before-energized-work.jpg",
+    "date": "2026-10-02",
+    "dateDisplay": "October 2, 2026",
+    "excerpt": "Before a qualified electrical worker opens a switchboard, switchgear lineup, UPS cabinet, panelboard, or power distribution unit, can the team explain exactly…"
+  },
+  {
+    "title": "CRAH Unit Maintenance Readiness: What Data Center Technicians Should Verify Before Service",
+    "slug": "crah-unit-maintenance-readiness-what-data-center-technicians-should-verify-before-service",
+    "seoTitle": "CRAH Unit Maintenance Readiness | Data Center Training",
+    "description": "Before a technician opens a panel, isolates a fan, changes a filter, or works on a CRAH unit, what should the team verify so the maintenance task does not…",
+    "image": "assets/img/posts/crah-unit-maintenance-readiness-what-data-center-technicians-should-verify-before-service.jpg",
+    "date": "2026-10-03",
+    "dateDisplay": "October 3, 2026",
+    "excerpt": "Before a technician opens a panel, isolates a fan, changes a filter, or works on a CRAH unit, what should the team verify so the maintenance task does not…"
+  },
+  {
+    "title": "How Data Center Facility Managers Should Review a Capacity Plan Before Adding a New Load",
+    "slug": "how-data-center-facility-managers-should-review-a-capacity-plan-before-adding-a-new-load",
+    "seoTitle": "How Data Center Facility Managers Should Review a Capacity",
+    "description": "A new rack, high-density enclosure, battery charger, network row, or customer deployment can look like a simple purchasing request until the facility has…",
+    "image": "assets/img/posts/how-data-center-facility-managers-should-review-a-capacity-plan-before-adding-a-new-load.jpg",
+    "date": "2026-10-04",
+    "dateDisplay": "October 4, 2026",
+    "excerpt": "A new rack, high-density enclosure, battery charger, network row, or customer deployment can look like a simple purchasing request until the facility has…"
+  },
+  {
+    "title": "Preventive Maintenance Backlog Triage: How Data Center Facility Managers Should Rank Critical Work Orders",
+    "slug": "preventive-maintenance-backlog-triage-how-data-center-facility-managers-should-rank-critical-work-orders",
+    "seoTitle": "Preventive Maintenance Backlog Triage | Data Center Training",
+    "description": "A data center maintenance backlog is not just a list of overdue tasks. It is a live picture of where the facility is carrying technical risk, where…",
+    "image": "assets/img/posts/preventive-maintenance-backlog-triage-how-data-center-facility-managers-should-rank-critical-work-orders.jpg",
+    "date": "2026-10-05",
+    "dateDisplay": "October 5, 2026",
+    "excerpt": "A data center maintenance backlog is not just a list of overdue tasks. It is a live picture of where the facility is carrying technical risk, where…"
+  },
+  {
+    "title": "Static Transfer Switch Alarm Response: What Data Center Operators Should Verify Before a Load Transfer",
+    "slug": "static-transfer-switch-alarm-response-what-data-center-operators-should-verify-before-a-load-transfer",
+    "seoTitle": "Static Transfer Switch Alarm Response | Data Center Training",
+    "description": "When a static transfer switch (STS) reports a source-quality alarm, a data center operator has to decide whether the event is a nuisance indication…",
+    "image": "assets/img/posts/static-transfer-switch-alarm-response-what-data-center-operators-should-verify-before-a-load-transfer.jpg",
+    "date": "2026-10-06",
+    "dateDisplay": "October 6, 2026",
+    "excerpt": "When a static transfer switch (STS) reports a source-quality alarm, a data center operator has to decide whether the event is a nuisance indication…"
+  },
+  {
+    "title": "BMS Alarm Setpoint Changes: A Change-Control Checklist for Data Center Facility Managers",
+    "slug": "bms-alarm-setpoint-changes-a-change-control-checklist-for-data-center-facility-managers",
+    "seoTitle": "BMS Alarm Setpoint Changes: A Change-Control Checklist",
+    "description": "When a building management system alarm is too sensitive, the easy answer is to raise the threshold, add a delay, or silence the notification.",
+    "image": "assets/img/posts/bms-alarm-setpoint-changes-a-change-control-checklist-for-data-center-facility-managers.jpg",
+    "date": "2026-10-07",
+    "dateDisplay": "October 7, 2026",
+    "excerpt": "When a building management system alarm is too sensitive, the easy answer is to raise the threshold, add a delay, or silence the notification."
+  },
+  {
+    "title": "How to Choose a Data Center Training Bundle for a New Maintenance Team",
+    "slug": "how-to-choose-a-data-center-training-bundle-for-a-new-maintenance-team",
+    "seoTitle": "How to Choose a Data Center Training Bundle for a New",
+    "description": "A new data center maintenance team can be busy from its first shift: walking electrical rooms, inspecting cooling equipment, responding to alarms, coordinating…",
+    "image": "assets/img/posts/how-to-choose-a-data-center-training-bundle-for-a-new-maintenance-team.jpg",
+    "date": "2026-10-08",
+    "dateDisplay": "October 8, 2026",
+    "excerpt": "A new data center maintenance team can be busy from its first shift: walking electrical rooms, inspecting cooling equipment, responding to alarms, coordinating…"
+  },
+  {
+    "title": "ANSI/TIA-942 Design Review: What Data Center Facility Teams Should Verify Before Construction",
+    "slug": "ansi-tia-942-design-review-what-data-center-facility-teams-should-verify-before-construction",
+    "seoTitle": "ANSI/TIA-942 Design Review: What Data Center Facility Teams",
+    "description": "Before a data center project moves from drawings into construction, who verifies that the design will be operable, maintainable, and aligned with the site's…",
+    "image": "assets/img/posts/ansi-tia-942-design-review-what-data-center-facility-teams-should-verify-before-construction.jpg",
+    "date": "2026-10-09",
+    "dateDisplay": "October 9, 2026",
+    "excerpt": "Before a data center project moves from drawings into construction, who verifies that the design will be operable, maintainable, and aligned with the site's…"
+  },
+  {
+    "title": "Generator Fuel System Readiness: What Data Center Teams Should Verify Before a Load Test",
+    "slug": "generator-fuel-system-readiness-what-data-center-teams-should-verify-before-a-load-test",
+    "seoTitle": "Generator Fuel System Readiness | Data Center Training",
+    "description": "Before a data center team starts a generator load test, is the fuel system ready to support the test without creating a leak, a nuisance shutdown, or a false…",
+    "image": "assets/img/posts/generator-fuel-system-readiness-what-data-center-teams-should-verify-before-a-load-test.jpg",
+    "date": "2026-10-10",
+    "dateDisplay": "October 10, 2026",
+    "excerpt": "Before a data center team starts a generator load test, is the fuel system ready to support the test without creating a leak, a nuisance shutdown, or a false…"
+  },
+  {
+    "title": "What a New Data Center Technician Should Learn in the First 90 Days",
+    "slug": "what-a-new-data-center-technician-should-learn-in-the-first-90-days",
+    "seoTitle": "What a New Data Center Technician Should Learn in the First",
+    "description": "A new data center technician can be eager, mechanically capable, and still be unready for independent work in a live critical facility.",
+    "image": "assets/img/posts/what-a-new-data-center-technician-should-learn-in-the-first-90-days.jpg",
+    "date": "2026-10-11",
+    "dateDisplay": "October 11, 2026",
+    "excerpt": "A new data center technician can be eager, mechanically capable, and still be unready for independent work in a live critical facility."
+  },
+  {
+    "title": "Data Center Roof Maintenance Planning: How Facility Managers Can Protect Uptime During Exterior Work",
+    "slug": "data-center-roof-maintenance-planning-how-facility-managers-can-protect-uptime-during-exterior-work",
+    "seoTitle": "Data Center Roof Maintenance Planning | Data Center Training",
+    "description": "Roof repairs look like an outside-the-building project, but a data center roof protects equipment, power rooms, air-handling spaces, cable pathways…",
+    "image": "assets/img/posts/data-center-roof-maintenance-planning-how-facility-managers-can-protect-uptime-during-exterior-work.jpg",
+    "date": "2026-10-12",
+    "dateDisplay": "October 12, 2026",
+    "excerpt": "Roof repairs look like an outside-the-building project, but a data center roof protects equipment, power rooms, air-handling spaces, cable pathways…"
+  },
+  {
+    "title": "Fiber Optic Pathway Readiness: What Data Center Facility Teams Should Verify Before a New Hall Goes Live",
+    "slug": "fiber-optic-pathway-readiness-what-data-center-facility-teams-should-verify-before-a-new-hall-goes-live",
+    "seoTitle": "Fiber Optic Pathway Readiness: What Data Center Facility",
+    "description": "A new data hall can have energized racks, commissioned cooling, and a functioning monitoring platform while still carrying a hidden operational risk: the fiber…",
+    "image": "assets/img/posts/fiber-optic-pathway-readiness-what-data-center-facility-teams-should-verify-before-a-new-hall-goes-live.jpg",
+    "date": "2026-10-13",
+    "dateDisplay": "October 13, 2026",
+    "excerpt": "A new data hall can have energized racks, commissioned cooling, and a functioning monitoring platform while still carrying a hidden operational risk: the fiber…"
+  },
+  {
+    "title": "Data Center Anti-Tailgating Drills: How Security Leads Should Test Badge-and-Mantrap Controls",
+    "slug": "data-center-anti-tailgating-drills-how-security-leads-should-test-badge-and-mantrap-controls",
+    "seoTitle": "Data Center Anti-Tailgating Drills | Data Center Training",
+    "description": "Can a person enter a restricted data center zone without presenting the right credential, being challenged, or leaving a reviewable record?",
+    "image": "assets/img/posts/data-center-anti-tailgating-drills-how-security-leads-should-test-badge-and-mantrap-controls.jpg",
+    "date": "2026-10-14",
+    "dateDisplay": "October 14, 2026",
+    "excerpt": "Can a person enter a restricted data center zone without presenting the right credential, being challenged, or leaving a reviewable record?"
+  },
+  {
+    "title": "Chilled Water Valve Position: A Troubleshooting Checklist for Data Center Facilities Teams",
+    "slug": "chilled-water-valve-position-a-troubleshooting-checklist-for-data-center-facilities-teams",
+    "seoTitle": "Chilled Water Valve Position: A Troubleshooting Checklist",
+    "description": "When a data center cooling zone warms up, the first visible symptom may be a high supply-air temperature, a rising return-water temperature, or a CRAH unit…",
+    "image": "assets/img/posts/chilled-water-valve-position-a-troubleshooting-checklist-for-data-center-facilities-teams.jpg",
+    "date": "2026-10-15",
+    "dateDisplay": "October 15, 2026",
+    "excerpt": "When a data center cooling zone warms up, the first visible symptom may be a high supply-air temperature, a rising return-water temperature, or a CRAH unit…"
+  },
+  {
+    "title": "VRLA vs Lithium-Ion UPS Battery Maintenance: What Facility Managers Should Compare Before Standardizing",
+    "slug": "vrla-vs-lithium-ion-ups-battery-maintenance-what-facility-managers-should-compare-before-standardizing",
+    "seoTitle": "VRLA vs Lithium-Ion UPS Battery Maintenance",
+    "description": "Facility managers are often asked whether a UPS battery room should continue with valve-regulated lead-acid batteries, commonly called VRLA, or move toward…",
+    "image": "assets/img/posts/vrla-vs-lithium-ion-ups-battery-maintenance-what-facility-managers-should-compare-before-standardizing.jpg",
+    "date": "2026-10-16",
+    "dateDisplay": "October 16, 2026",
+    "excerpt": "Facility managers are often asked whether a UPS battery room should continue with valve-regulated lead-acid batteries, commonly called VRLA, or move toward…"
+  },
+  {
+    "title": "Data Center Incident Response Handoffs: What Facilities and NOC Teams Should Confirm in the First 15 Minutes",
+    "slug": "data-center-incident-response-handoffs-what-facilities-and-noc-teams-should-confirm-in-the-first-15-minutes",
+    "seoTitle": "Data Center Incident Response Handoffs",
+    "description": "When a data center alarm appears, the first fifteen minutes often determine whether the team contains a developing problem or spends the next hour reacting…",
+    "image": "assets/img/posts/data-center-incident-response-handoffs-what-facilities-and-noc-teams-should-confirm-in-the-first-15-minutes.jpg",
+    "date": "2026-10-17",
+    "dateDisplay": "October 17, 2026",
+    "excerpt": "When a data center alarm appears, the first fifteen minutes often determine whether the team contains a developing problem or spends the next hour reacting…"
+  },
+  {
+    "title": "Data Center Environmental Compliance Walkthrough: What EHS Managers Should Verify Before an Audit",
+    "slug": "data-center-environmental-compliance-walkthrough-what-ehs-managers-should-verify-before-an-audit",
+    "seoTitle": "Data Center Environmental Compliance Walkthrough",
+    "description": "An environmental audit at a data center is rarely limited to a single permit or a single piece of equipment. The difficult question is whether the site can…",
+    "image": "assets/img/posts/data-center-environmental-compliance-walkthrough-what-ehs-managers-should-verify-before-an-audit.jpg",
+    "date": "2026-10-18",
+    "dateDisplay": "October 18, 2026",
+    "excerpt": "An environmental audit at a data center is rarely limited to a single permit or a single piece of equipment. The difficult question is whether the site can…"
+  },
+  {
+    "title": "Data Center Fire Alarm Cause and Effect Testing: What Commissioning Teams Should Verify Before Handover",
+    "slug": "data-center-fire-alarm-cause-and-effect-testing-what-commissioning-teams-should-verify-before-handover",
+    "seoTitle": "Data Center Fire Alarm Cause and Effect Testing",
+    "description": "When a data center fire alarm system is tested before handover, is the team proving a complete, documented chain of cause and effect, or only confirming that…",
+    "image": "assets/img/posts/data-center-fire-alarm-cause-and-effect-testing-what-commissioning-teams-should-verify-before-handover.jpg",
+    "date": "2026-10-19",
+    "dateDisplay": "October 19, 2026",
+    "excerpt": "When a data center fire alarm system is tested before handover, is the team proving a complete, documented chain of cause and effect, or only confirming that…"
+  },
+  {
+    "title": "BAS Manual Override Review: What Data Center Operators Should Verify Before Returning a Control Point to Auto",
+    "slug": "bas-manual-override-review-what-data-center-operators-should-verify-before-returning-a-control-point-to-auto",
+    "seoTitle": "BAS Manual Override Review: What Data Center Operators",
+    "description": "When a building automation system (BAS) point has been placed in manual override, how does the data center team know it is safe to return that point…",
+    "image": "assets/img/posts/bas-manual-override-review-what-data-center-operators-should-verify-before-returning-a-control-point-to-auto.jpg",
+    "date": "2026-10-20",
+    "dateDisplay": "October 20, 2026",
+    "excerpt": "When a building automation system (BAS) point has been placed in manual override, how does the data center team know it is safe to return that point…"
+  },
+  {
+    "title": "Data Center Hot Work Permit Readiness: What Facilities Managers Should Verify Before Welding Near Critical Equipment",
+    "slug": "data-center-hot-work-permit-readiness-what-facilities-managers-should-verify-before-welding-near-critical-equipment",
+    "seoTitle": "Data Center Hot Work Permit Readiness | Data Center Training",
+    "description": "When a contractor needs to weld, braze, solder, cut, grind, or use another open-flame or spark-producing process inside or near a data center, who decides that…",
+    "image": "assets/img/posts/data-center-hot-work-permit-readiness-what-facilities-managers-should-verify-before-welding-near-critical-equipment.jpg",
+    "date": "2026-10-23",
+    "dateDisplay": "October 23, 2026",
+    "excerpt": "When a contractor needs to weld, braze, solder, cut, grind, or use another open-flame or spark-producing process inside or near a data center, who decides that…"
+  },
+  {
+    "title": "Data Center Fire Door Walkthrough: What Facility Managers Should Verify Before a Critical-Facilities Audit",
+    "slug": "data-center-fire-door-walkthrough-what-facility-managers-should-verify-before-a-critical-facilities-audit",
+    "seoTitle": "Data Center Fire Door Walkthrough | Data Center Training",
+    "description": "During a critical-facilities walkthrough, a fire door can look like a simple building component until a technician finds it propped open, blocked by a cart…",
+    "image": "assets/img/posts/data-center-fire-door-walkthrough-what-facility-managers-should-verify-before-a-critical-facilities-audit.jpg",
+    "date": "2026-10-24",
+    "dateDisplay": "October 24, 2026",
+    "excerpt": "During a critical-facilities walkthrough, a fire door can look like a simple building component until a technician finds it propped open, blocked by a cart…"
+  },
+  {
+    "title": "Server Room Ergonomics Checklist: How Data Center Managers Can Reduce Manual-Handling Risk During Rack Work",
+    "slug": "server-room-ergonomics-checklist-how-data-center-managers-can-reduce-manual-handling-risk-during-rack-work",
+    "seoTitle": "Server Room Ergonomics Checklist | Data Center Training",
+    "description": "Rack work looks routine until a technician has to move a dense server, lift a battery module, pull a cable bundle from an awkward position, or hold a tool…",
+    "image": "assets/img/posts/server-room-ergonomics-checklist-how-data-center-managers-can-reduce-manual-handling-risk-during-rack-work.jpg",
+    "date": "2026-10-25",
+    "dateDisplay": "October 25, 2026",
+    "excerpt": "Rack work looks routine until a technician has to move a dense server, lift a battery module, pull a cable bundle from an awkward position, or hold a tool…"
+  },
+  {
+    "title": "Raised Floor Access Readiness: What Data Center Technicians Should Check Before Opening Panels",
+    "slug": "raised-floor-access-readiness-what-data-center-technicians-should-check-before-opening-panels",
+    "seoTitle": "Raised Floor Access Readiness: What Data Center Technicians",
+    "description": "Before a data center technician lifts a raised-floor panel, can the team show that the work area, the panel, the underfloor space, and the equipment below it…",
+    "image": "assets/img/posts/raised-floor-access-readiness-what-data-center-technicians-should-check-before-opening-panels.jpg",
+    "date": "2026-10-31",
+    "dateDisplay": "October 31, 2026",
+    "excerpt": "Before a data center technician lifts a raised-floor panel, can the team show that the work area, the panel, the underfloor space, and the equipment below it…"
+  },
+  {
+    "title": "Data Center Electrical One-Line Review: What Supervisors Should Verify Before Switching",
+    "slug": "data-center-electrical-one-line-review-what-supervisors-should-verify-before-switching",
+    "seoTitle": "Data Center Electrical One-Line Review",
+    "description": "Before a planned switching event, can the supervisor prove that the one-line diagram, the equipment in front of the crew, and the approved switching procedure…",
+    "image": "assets/img/posts/data-center-electrical-one-line-review-what-supervisors-should-verify-before-switching.jpg",
+    "date": "2026-11-01",
+    "dateDisplay": "November 1, 2026",
+    "excerpt": "Before a planned switching event, can the supervisor prove that the one-line diagram, the equipment in front of the crew, and the approved switching procedure…"
+  },
+  {
+    "title": "SOC 2 Physical Controls Walkthrough: What Data Center Facility Teams Should Evidence for a Customer Audit",
+    "slug": "soc-2-physical-controls-walkthrough-what-data-center-facility-teams-should-evidence-for-a-customer-audit",
+    "seoTitle": "SOC 2 Physical Controls Walkthrough | Data Center Training",
+    "description": "When a customer audit asks how a data center protects physical access, facility teams need more than a badge-reader inventory or a security policy.",
+    "image": "assets/img/posts/soc-2-physical-controls-walkthrough-what-data-center-facility-teams-should-evidence-for-a-customer-audit.jpg",
+    "date": "2026-11-03",
+    "dateDisplay": "November 3, 2026",
+    "excerpt": "When a customer audit asks how a data center protects physical access, facility teams need more than a badge-reader inventory or a security policy."
+  },
+  {
+    "title": "Data Center Cooling Tower Blowdown Checks: What Facilities Teams Should Verify Before Chemical Service",
+    "slug": "data-center-cooling-tower-blowdown-checks-what-facilities-teams-should-verify-before-chemical-service",
+    "seoTitle": "Data Center Cooling Tower Blowdown Checks",
+    "description": "Cooling-tower blowdown looks like a routine water-treatment task, but in a data center it can affect chiller performance, condenser-water chemistry, pump…",
+    "image": "assets/img/posts/data-center-cooling-tower-blowdown-checks-what-facilities-teams-should-verify-before-chemical-service.jpg",
+    "date": "2026-11-04",
+    "dateDisplay": "November 4, 2026",
+    "excerpt": "Cooling-tower blowdown looks like a routine water-treatment task, but in a data center it can affect chiller performance, condenser-water chemistry, pump…"
+  },
+  {
+    "title": "Data Center Shift Handover Checklist: What Facility Managers Should Make Visible Before the Next Crew Takes Over",
+    "slug": "data-center-shift-handover-checklist-what-facility-managers-should-make-visible-before-the-next-crew-takes-over",
+    "seoTitle": "Data Center Shift Handover Checklist | Data Center Training",
+    "description": "A shift handover in a data center is more than passing along a list of open work orders. The next operations crew needs a trustworthy picture of equipment…",
+    "image": "assets/img/posts/data-center-shift-handover-checklist-what-facility-managers-should-make-visible-before-the-next-crew-takes-over.jpg",
+    "date": "2026-11-05",
+    "dateDisplay": "November 5, 2026",
+    "excerpt": "A shift handover in a data center is more than passing along a list of open work orders. The next operations crew needs a trustworthy picture of equipment…"
+  },
+  {
+    "title": "Generator Control Panel Alarm Triage: What Data Center Technicians Should Verify Before Escalation",
+    "slug": "generator-control-panel-alarm-triage-what-data-center-technicians-should-verify-before-escalation",
+    "seoTitle": "Generator Control Panel Alarm Triage | Data Center Training",
+    "description": "When a standby generator control panel shows an alarm, the first decision is not whether to silence the horn. It is whether the alarm represents an active…",
+    "image": "assets/img/posts/generator-control-panel-alarm-triage-what-data-center-technicians-should-verify-before-escalation.jpg",
+    "date": "2026-11-07",
+    "dateDisplay": "November 7, 2026",
+    "excerpt": "When a standby generator control panel shows an alarm, the first decision is not whether to silence the horn. It is whether the alarm represents an active…"
+  },
+  {
+    "title": "Data Center White-Space Zoning: What Facility Managers Should Verify Before a New Rack Row Goes Live",
+    "slug": "data-center-white-space-zoning-what-facility-managers-should-verify-before-a-new-rack-row-goes-live",
+    "seoTitle": "Data Center White-Space Zoning | Data Center Training",
+    "description": "Before a new rack row goes live, can the facility team prove that the white-space layout supports the intended power, cooling, connectivity, maintenance…",
+    "image": "assets/img/posts/data-center-white-space-zoning-what-facility-managers-should-verify-before-a-new-rack-row-goes-live.jpg",
+    "date": "2026-11-08",
+    "dateDisplay": "November 8, 2026",
+    "excerpt": "Before a new rack row goes live, can the facility team prove that the white-space layout supports the intended power, cooling, connectivity, maintenance…"
+  },
+  {
+    "title": "Data Center Commissioning Test Scripts: What Project Leads Should Review Before Witness Testing",
+    "slug": "data-center-commissioning-test-scripts-what-project-leads-should-review-before-witness-testing",
+    "seoTitle": "Data Center Commissioning Test Scripts",
+    "description": "Before a data center project team witnesses an integrated systems test, can everyone explain what each test step proves, what normal operation should look…",
+    "image": "assets/img/posts/data-center-commissioning-test-scripts-what-project-leads-should-review-before-witness-testing.jpg",
+    "date": "2026-11-08",
+    "dateDisplay": "November 8, 2026",
+    "excerpt": "Before a data center project team witnesses an integrated systems test, can everyone explain what each test step proves, what normal operation should look…"
+  },
+  {
+    "title": "Data Center Chiller Approach Temperature: A Troubleshooting Checklist for Facilities Teams",
+    "slug": "data-center-chiller-approach-temperature-a-troubleshooting-checklist-for-facilities-teams",
+    "seoTitle": "Data Center Chiller Approach Temperature",
+    "description": "When a data center chiller plant begins using more energy, delivering warmer chilled water, or struggling to meet a cooling target, the first question is not…",
+    "image": "assets/img/posts/data-center-chiller-approach-temperature-a-troubleshooting-checklist-for-facilities-teams.jpg",
+    "date": "2026-11-10",
+    "dateDisplay": "November 10, 2026",
+    "excerpt": "When a data center chiller plant begins using more energy, delivering warmer chilled water, or struggling to meet a cooling target, the first question is not…"
+  },
+  {
+    "title": "DCIM Alarm Escalation Drills: What Data Center Operators Should Test Before Relying on Automation",
+    "slug": "dcim-alarm-escalation-drills-what-data-center-operators-should-test-before-relying-on-automation",
+    "seoTitle": "DCIM Alarm Escalation Drills: What Data Center Operators",
+    "description": "When a data center alarm appears in a DCIM platform, can the operations team prove that the right person will receive it, understand it, acknowledge it…",
+    "image": "assets/img/posts/dcim-alarm-escalation-drills-what-data-center-operators-should-test-before-relying-on-automation.jpg",
+    "date": "2026-11-11",
+    "dateDisplay": "November 11, 2026",
+    "excerpt": "When a data center alarm appears in a DCIM platform, can the operations team prove that the right person will receive it, understand it, acknowledge it…"
+  },
+  {
+    "title": "Colocation Power Turn-Up Readiness: What Facilities Teams Should Verify Before Energizing a Customer Suite",
+    "slug": "colocation-power-turn-up-readiness-what-facilities-teams-should-verify-before-energizing-a-customer-suite",
+    "seoTitle": "Colocation Power Turn-Up Readiness Checklist",
+    "description": "A practical colocation checklist for verifying one-lines, protection, labels, permits, and communications before energizing a customer suite.",
+    "image": "assets/img/posts/colocation-power-turn-up-readiness-what-facilities-teams-should-verify-before-energizing-a-customer-suite.jpg",
+    "date": "2026-11-13",
+    "dateDisplay": "November 13, 2026",
+    "excerpt": "A practical colocation checklist for verifying one-lines, protection, labels, permits, and communications before energizing a customer suite."
+  },
+  {
+    "title": "How Data Center Managers Should Link Training Records to High-Risk Maintenance Tasks",
+    "slug": "how-data-center-managers-should-link-training-records-to-high-risk-maintenance-tasks",
+    "seoTitle": "How Data Center Managers Should Link Training Records",
+    "description": "When a data center manager reviews a maintenance window, can the team show that each person has the right training for the exact task, equipment, and level…",
+    "image": "assets/img/posts/how-data-center-managers-should-link-training-records-to-high-risk-maintenance-tasks.jpg",
+    "date": "2026-11-16",
+    "dateDisplay": "November 16, 2026",
+    "excerpt": "When a data center manager reviews a maintenance window, can the team show that each person has the right training for the exact task, equipment, and level…"
+  },
+  {
+    "title": "Data Center Airside Economizer Changeover: What Facilities Teams Should Verify Before Switching Modes",
+    "slug": "data-center-airside-economizer-changeover-what-facilities-teams-should-verify-before-switching-modes",
+    "seoTitle": "Data Center Airside Economizer Changeover",
+    "description": "When outdoor conditions become favorable, should a data center facilities team switch from compressor-based cooling to an airside economizer, and what must be…",
+    "image": "assets/img/posts/data-center-airside-economizer-changeover-what-facilities-teams-should-verify-before-switching-modes.jpg",
+    "date": "2026-11-17",
+    "dateDisplay": "November 17, 2026",
+    "excerpt": "When outdoor conditions become favorable, should a data center facilities team switch from compressor-based cooling to an airside economizer, and what must be…"
+  },
+  {
+    "title": "VRLA Battery Room Pre-Task Readiness: What Data Center Technicians Should Verify Before Service",
+    "slug": "vrla-battery-room-pre-task-readiness-what-data-center-technicians-should-verify-before-service",
+    "seoTitle": "VRLA Battery Room Pre-Task Readiness | Data Center Training",
+    "description": "Before a technician opens a cabinet, removes a battery interconnect, or starts a scheduled inspection in a VRLA battery room, what must be verified so the work…",
+    "image": "assets/img/posts/vrla-battery-room-pre-task-readiness-what-data-center-technicians-should-verify-before-service.jpg",
+    "date": "2026-11-18",
+    "dateDisplay": "November 18, 2026",
+    "excerpt": "Before a technician opens a cabinet, removes a battery interconnect, or starts a scheduled inspection in a VRLA battery room, what must be verified so the work…"
+  },
+  {
+    "title": "Clean Agent Fire Suppression Readiness: What Data Center Teams Should Verify Before a Discharge Test",
+    "slug": "clean-agent-fire-suppression-readiness-what-data-center-teams-should-verify-before-a-discharge-test",
+    "seoTitle": "Clean Agent Fire Suppression Readiness",
+    "description": "A planned clean-agent fire suppression test is not just a fire-protection vendor appointment. In a data center, it is an integrated facilities event that can…",
+    "image": "assets/img/posts/clean-agent-fire-suppression-readiness-what-data-center-teams-should-verify-before-a-discharge-test.jpg",
+    "date": "2026-11-19",
+    "dateDisplay": "November 19, 2026",
+    "excerpt": "A planned clean-agent fire suppression test is not just a fire-protection vendor appointment. In a data center, it is an integrated facilities event that can…"
+  },
+  {
+    "title": "Data Center Maintenance Window Readiness: How Operations Managers Should Sequence Critical Work",
+    "slug": "data-center-maintenance-window-readiness-how-operations-managers-should-sequence-critical-work",
+    "seoTitle": "Data Center Maintenance Window Readiness",
+    "description": "When a data center maintenance window includes electrical switching, cooling work, controls changes, and vendor activity, the hard part is often not…",
+    "image": "assets/img/posts/data-center-maintenance-window-readiness-how-operations-managers-should-sequence-critical-work.jpg",
+    "date": "2026-11-20",
+    "dateDisplay": "November 20, 2026",
+    "excerpt": "When a data center maintenance window includes electrical switching, cooling work, controls changes, and vendor activity, the hard part is often not…"
+  },
+  {
+    "title": "DCIM Asset Mapping Readiness: What Data Center Teams Should Verify Before a Dashboard Rollout",
+    "slug": "dcim-asset-mapping-readiness-what-data-center-teams-should-verify-before-a-dashboard-rollout",
+    "seoTitle": "DCIM Asset Mapping Readiness: What Data Center Teams Should",
+    "description": "A data center dashboard can look complete while its underlying asset map is wrong. If a UPS is attached to the wrong room, a CRAH unit has an outdated…",
+    "image": "assets/img/posts/dcim-asset-mapping-readiness-what-data-center-teams-should-verify-before-a-dashboard-rollout.jpg",
+    "date": "2026-11-21",
+    "dateDisplay": "November 21, 2026",
+    "excerpt": "A data center dashboard can look complete while its underlying asset map is wrong. If a UPS is attached to the wrong room, a CRAH unit has an outdated…"
+  },
+  {
+    "title": "Data Center Commissioning Startup Roles: What Project Leads Should Put in the First-Day Readiness Brief",
+    "slug": "data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief",
+    "seoTitle": "Data Center Commissioning Startup Roles",
+    "description": "When a new data center hall, expansion, or major equipment replacement reaches startup, who is allowed to decide that the facility is ready for the next test?",
+    "image": "assets/img/posts/data-center-commissioning-startup-roles-what-project-leads-should-put-in-the-first-day-readiness-brief.jpg",
+    "date": "2026-11-22",
+    "dateDisplay": "November 22, 2026",
+    "excerpt": "When a new data center hall, expansion, or major equipment replacement reaches startup, who is allowed to decide that the facility is ready for the next test?"
+  },
+  {
+    "title": "Data Center Electrical Room Housekeeping: What Facility Managers Should Check Before a Safety Walk",
+    "slug": "data-center-electrical-room-housekeeping-what-facility-managers-should-check-before-a-safety-walk",
+    "seoTitle": "Data Center Electrical Room Housekeeping",
+    "description": "Before a facility manager schedules a safety walk through a data center electrical room, what should the team check beyond whether the floor looks clean?",
+    "image": "assets/img/posts/data-center-electrical-room-housekeeping-what-facility-managers-should-check-before-a-safety-walk.jpg",
+    "date": "2026-11-23",
+    "dateDisplay": "November 23, 2026",
+    "excerpt": "Before a facility manager schedules a safety walk through a data center electrical room, what should the team check beyond whether the floor looks clean?"
+  },
+  {
+    "title": "Data Center Duty-Standby Pump Rotation: What Facilities Teams Should Verify Before Changing Lead Equipment",
+    "slug": "data-center-duty-standby-pump-rotation-what-facilities-teams-should-verify-before-changing-lead-equipment",
+    "seoTitle": "Data Center Duty-Standby Pump Rotation",
+    "description": "When a data center cooling plant has duty and standby pumps, changing the lead pump can look like a simple controls adjustment.",
+    "image": "assets/img/posts/data-center-duty-standby-pump-rotation-what-facilities-teams-should-verify-before-changing-lead-equipment.jpg",
+    "date": "2026-11-25",
+    "dateDisplay": "November 25, 2026",
+    "excerpt": "When a data center cooling plant has duty and standby pumps, changing the lead pump can look like a simple controls adjustment."
+  },
+  {
+    "title": "Data Center Capacity Planning: What Facility Managers Should Validate Before Adding a New Rack Row",
+    "slug": "data-center-capacity-planning-what-facility-managers-should-validate-before-adding-a-new-rack-row",
+    "seoTitle": "Data Center Capacity Planning: What Facility Managers Should",
+    "description": "Adding a rack row is not a simple space-allocation exercise. A facility can have open floor area and still lack usable electrical capacity, cooling headroom…",
+    "image": "assets/img/posts/data-center-capacity-planning-what-facility-managers-should-validate-before-adding-a-new-rack-row.jpg",
+    "date": "2026-11-26",
+    "dateDisplay": "November 26, 2026",
+    "excerpt": "Adding a rack row is not a simple space-allocation exercise. A facility can have open floor area and still lack usable electrical capacity, cooling headroom…"
+  },
+  {
+    "title": "Data Center Temporary Badge Closeout: What Security Leads Should Verify After Contractor Work",
+    "slug": "data-center-temporary-badge-closeout-what-security-leads-should-verify-after-contractor-work",
+    "seoTitle": "Data Center Temporary Badge Closeout | Data Center Training",
+    "description": "When an electrical, mechanical, controls, or construction contractor finishes work at a data center, can the security team prove that every temporary badge…",
+    "image": "assets/img/posts/data-center-temporary-badge-closeout-what-security-leads-should-verify-after-contractor-work.jpg",
+    "date": "2026-11-27",
+    "dateDisplay": "November 27, 2026",
+    "excerpt": "When an electrical, mechanical, controls, or construction contractor finishes work at a data center, can the security team prove that every temporary badge…"
+  },
+  {
+    "title": "Data Center Standby Generator Transfer Test: What Operations Teams Should Verify Before Simulating Utility Loss",
+    "slug": "data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss",
+    "seoTitle": "Data Center Standby Generator Transfer Test",
+    "description": "Can the site prove that a standby generator transfer test will exercise the intended electrical path without turning a planned drill into an avoidable outage?",
+    "image": "assets/img/posts/data-center-standby-generator-transfer-test-what-operations-teams-should-verify-before-simulating-utility-loss.jpg",
+    "date": "2026-11-28",
+    "dateDisplay": "November 28, 2026",
+    "excerpt": "Can the site prove that a standby generator transfer test will exercise the intended electrical path without turning a planned drill into an avoidable outage?"
+  },
+  {
+    "title": "Data Center PDU Phase Imbalance: What Electrical Teams Should Check Before a Capacity Review",
+    "slug": "data-center-pdu-phase-imbalance-what-electrical-teams-should-check-before-a-capacity-review",
+    "seoTitle": "Data Center PDU Phase Imbalance | Data Center Training",
+    "description": "When a data center adds racks, moves a customer load, or reviews available capacity, the headline number is often total amperage.",
+    "image": "assets/img/posts/data-center-pdu-phase-imbalance-what-electrical-teams-should-check-before-a-capacity-review.jpg",
+    "date": "2026-11-29",
+    "dateDisplay": "November 29, 2026",
+    "excerpt": "When a data center adds racks, moves a customer load, or reviews available capacity, the headline number is often total amperage."
+  },
+  {
+    "title": "Data Center Cooling Setpoint Changes: What Facilities Managers Should Validate Before Adjusting Supply Air",
+    "slug": "data-center-cooling-setpoint-changes-what-facilities-managers-should-validate-before-adjusting-supply-air",
+    "seoTitle": "Data Center Cooling Setpoint Changes | Data Center Training",
+    "description": "When a data center team considers changing a cooling setpoint, the question is not simply whether the room feels too warm or whether a control screen shows…",
+    "image": "assets/img/posts/data-center-cooling-setpoint-changes-what-facilities-managers-should-validate-before-adjusting-supply-air.jpg",
+    "date": "2026-12-01",
+    "dateDisplay": "December 1, 2026",
+    "excerpt": "When a data center team considers changing a cooling setpoint, the question is not simply whether the room feels too warm or whether a control screen shows…"
+  }
+]

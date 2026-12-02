@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- dct:head -->
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; object-src 'none'; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#ffffff">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="/.well-known/mcp.json" title="WebMCP manifest">
+<link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
+<script>
+/* Analytics and chat load for every visitor unless they opt out or send a GPC signal
+   (see /js/consent.js), on the first interaction (scroll, tap, key, mouse move) so they never delay rendering. */
+(function(w,d){
+  w.Tawk_API=w.Tawk_API||{};w.Tawk_API.onLoad=function(){w.Tawk_API.minimize();};
+  var ev=['pointerdown','keydown','touchstart','scroll','mousemove'];
+  function add(src,attrs){var s=d.createElement('script');s.async=true;s.src=src;for(var k in attrs)s.setAttribute(k,attrs[k]);d.head.appendChild(s);}
+  function once(fn){var done=0;return function(now){if(done)return;function go(){if(done)return;done=1;ev.forEach(function(e){w.removeEventListener(e,go,{passive:true});});fn();}
+    if(now)go();else ev.forEach(function(e){w.addEventListener(e,go,{passive:true});});};}
+  w.dctLoad={
+    analytics:once(function(){
+      add('https://analytics.ahrefs.com/analytics.js',{'data-key':'tVAd7KxwKax+pAfHx46Zgg'});
+    }),
+    chat:once(function(){
+      w.Tawk_LoadStart=new Date();add('https://embed.tawk.to/6a5a95a2096ab21d402a762c/1jtoth11r',{charset:'UTF-8',crossorigin:'*'});
+    })
+  };
+})(window,document);
+if(navigator.modelContext){var m=document.createElement('script');m.src='/js/webmcp.js';m.defer=true;document.head.appendChild(m);}
+</script>
+<script src="/js/consent.js" defer></script>
+<!-- /dct:head -->
+<title>Checkout | Data Center Training</title>
+<meta name="description" content="Secure checkout for Data Center Training courses and bundles.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="canonical" href="https://datacentertraining.us/checkout.html">
+
+<link rel="stylesheet" href="css/site.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css">
+<link rel="stylesheet" href="css/checkout.css">
+<script type="text/javascript" src="js/config.js" defer></script>
+<script src="js/nav.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="glass-nav">
+  <div class="container nav-inner">
+    <a href="./" class="logo">
+      <img class="logo-img" src="images/logo.png" alt="datacentertraining.us" width="537" height="96">
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <div class="nav-item">
+        <button type="button" class="nav-trigger active" aria-expanded="false" aria-controls="navMenu-training">Courses<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-training">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Online Training</p>
+            <a href="courses.html"><span class="nav-link-title">Course Catalog</span><span class="nav-link-desc">All 42 self-paced courses</span></a>
+            <a href="bundles.html"><span class="nav-link-title">Course Bundles</span><span class="nav-link-desc">Role-based bundles, save up to 52%</span></a>
+            <a href="who.html"><span class="nav-link-title">Courses by Role</span><span class="nav-link-desc">Find the track for your job</span></a>
+            <a href="tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span><span class="nav-link-desc">Build and price a plan in minutes</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Training by Topic</p>
+            <a href="training/"><span class="nav-link-title">All Training Programs</span></a>
+            <a href="training/data-center-technician-training.html"><span class="nav-link-title">Data Center Technician Training</span></a>
+            <a href="training/data-center-electrical-safety-training.html"><span class="nav-link-title">Data Center Electrical Safety</span></a>
+            <a href="training/nfpa-70e-training.html"><span class="nav-link-title">NFPA 70E Training</span></a>
+            <a href="training/osha-electrical-safety-training.html"><span class="nav-link-title">OSHA Electrical Safety Training</span></a>
+            <a href="training/arc-flash-training.html"><span class="nav-link-title">Arc Flash Training</span></a>
+            <a href="training/lockout-tagout-training.html"><span class="nav-link-title">Lockout/Tagout Training</span></a>
+            <a href="training/ups-battery-training.html"><span class="nav-link-title">UPS &amp; Battery Training</span></a>
+            <a href="training/generator-training.html"><span class="nav-link-title">Generator Training</span></a>
+            <a href="training/bms-dcim-training.html"><span class="nav-link-title">BMS &amp; DCIM Training</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Enrolling</p>
+            <a href="./#teams"><span class="nav-link-title">Team Training</span><span class="nav-link-desc">Seats, progress tracking, PO billing</span></a>
+            <a href="certifications.html"><span class="nav-link-title">Certificates &amp; Accreditation</span><span class="nav-link-desc">What your certificate means</span></a>
+            <a href="faq.html"><span class="nav-link-title">FAQ</span><span class="nav-link-desc">Pricing, access, and policies</span></a>
+          </div>
+          <a class="nav-feature" href="bundles.html"><span class="nav-feature-kicker">Best value</span><span class="nav-feature-title">Complete Data Center Professional Bundle</span><span class="nav-feature-text">42 courses and 182 hours of training in one enrollment. Save 52%.</span><span class="nav-feature-cta">Compare bundles &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-learn">Learn<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-3" id="navMenu-learn">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Start Here</p>
+            <a href="learn/"><span class="nav-link-title">Knowledge Center</span><span class="nav-link-desc">Every guide in one place</span></a>
+            <a href="learn/what-is-a-data-center.html"><span class="nav-link-title">Data Center 101</span><span class="nav-link-desc">How data centers work</span></a>
+            <a href="learn/glossary.html"><span class="nav-link-title">Glossary</span><span class="nav-link-desc">Data center terms, A to Z</span></a>
+            <a href="answers/"><span class="nav-link-title">Field Answers</span><span class="nav-link-desc">Short answers to operator questions</span></a>
+            <a href="learn/data-center-standards.html"><span class="nav-link-title">Standards &amp; Regulations</span><span class="nav-link-desc">TIA-942, NFPA, OSHA, ASHRAE, ISO</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Systems</p>
+            <a href="learn/data-center-power.html"><span class="nav-link-title">Power Systems</span></a>
+            <a href="learn/data-center-cooling.html"><span class="nav-link-title">Cooling Systems</span></a>
+            <a href="learn/data-center-tiers.html"><span class="nav-link-title">Tier Levels &amp; Redundancy</span></a>
+            <a href="learn/energy-efficiency-pue.html"><span class="nav-link-title">Energy Efficiency &amp; PUE</span></a>
+            <a href="learn/ai-data-centers.html"><span class="nav-link-title">AI &amp; High-Density Facilities</span></a>
+            <a href="learn/800-vdc-data-center-safety.html"><span class="nav-link-title">800 VDC Power Safety</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Operations</p>
+            <a href="learn/data-center-safety.html"><span class="nav-link-title">Safety Guide</span></a>
+            <a href="learn/data-center-security-compliance.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="learn/data-center-operations.html"><span class="nav-link-title">Operations &amp; Maintenance</span></a>
+            <a href="learn/data-center-commissioning.html"><span class="nav-link-title">Commissioning (Levels 1-5)</span></a>
+            <a href="blog/"><span class="nav-link-title">Blog: Field Guidance</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-careers">Careers<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-4" id="navMenu-careers">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Started</p>
+            <a href="careers/"><span class="nav-link-title">Careers Hub</span><span class="nav-link-desc">Why the industry is hiring</span></a>
+            <a href="careers/data-center-technician.html"><span class="nav-link-title">Data Center Technician</span><span class="nav-link-desc">The most common way in</span></a>
+            <a href="careers/entry-level-data-center-jobs.html"><span class="nav-link-title">Entry-Level Jobs</span><span class="nav-link-desc">Roles you can get without experience</span></a>
+            <a href="careers/how-to-get-into-data-centers.html"><span class="nav-link-title">How to Get Into Data Centers</span><span class="nav-link-desc">A step-by-step starting plan</span></a>
+            <a href="careers/data-center-technician-salary.html"><span class="nav-link-title">Salary Guide</span><span class="nav-link-desc">What the pay data shows</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Jobs & Roles</p>
+            <a href="careers/data-center-jobs.html"><span class="nav-link-title">All Job Roles Explained</span></a>
+            <a href="careers/data-center-electrician.html"><span class="nav-link-title">Data Center Electrician</span></a>
+            <a href="careers/critical-facilities-technician.html"><span class="nav-link-title">Critical Facilities Technician</span></a>
+            <a href="careers/data-center-engineer.html"><span class="nav-link-title">Data Center Engineer</span></a>
+            <a href="careers/data-center-jobs-by-location.html"><span class="nav-link-title">Jobs by Location</span></a>
+            <a href="careers/hyperscale-data-center-jobs.html"><span class="nav-link-title">Big Tech Data Center Jobs</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Get Hired</p>
+            <a href="careers/data-center-certifications.html"><span class="nav-link-title">Certifications Guide</span></a>
+            <a href="careers/data-center-apprenticeships.html"><span class="nav-link-title">Apprenticeships &amp; Programs</span></a>
+            <a href="careers/data-center-technician-resume.html"><span class="nav-link-title">Resume Guide</span></a>
+            <a href="careers/interview-questions.html"><span class="nav-link-title">Interview Questions</span></a>
+            <a href="careers/career-changers.html"><span class="nav-link-title">Career Changers</span></a>
+          </div>
+          <a class="nav-feature" href="quizzes/career-quiz.html"><span class="nav-feature-kicker">2-minute quiz</span><span class="nav-feature-title">Which Data Center Career Fits You?</span><span class="nav-feature-text">Answer 10 quick questions and get a matching role and training track.</span><span class="nav-feature-cta">Take the career quiz &rarr;</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="navMenu-quizzes">Quizzes &amp; Tools<svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="nav-menu nav-menu-2" id="navMenu-quizzes">
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Quizzes</p>
+            <a href="quizzes/"><span class="nav-link-title">All Quizzes</span></a>
+            <a href="quizzes/career-quiz.html"><span class="nav-link-title">Career Match Quiz</span></a>
+            <a href="quizzes/data-center-basics-quiz.html"><span class="nav-link-title">Data Center Basics</span></a>
+            <a href="quizzes/power-electrical-quiz.html"><span class="nav-link-title">Power &amp; Electrical</span></a>
+            <a href="quizzes/cooling-quiz.html"><span class="nav-link-title">Cooling &amp; HVAC</span></a>
+            <a href="quizzes/safety-quiz.html"><span class="nav-link-title">Safety</span></a>
+            <a href="quizzes/security-compliance-quiz.html"><span class="nav-link-title">Security &amp; Compliance</span></a>
+            <a href="quizzes/tiers-design-quiz.html"><span class="nav-link-title">Tiers &amp; Design</span></a>
+            <a href="quizzes/operations-quiz.html"><span class="nav-link-title">Operations &amp; Monitoring</span></a>
+          </div>
+          <div class="nav-menu-col">
+            <p class="nav-menu-label">Tools</p>
+            <a href="tools/"><span class="nav-link-title">All Tools</span></a>
+            <a href="tools/training-plan-builder.html"><span class="nav-link-title">Training Plan Builder</span></a>
+            <a href="tools/pue-calculator.html"><span class="nav-link-title">PUE Calculator</span></a>
+            <a href="tools/uptime-calculator.html"><span class="nav-link-title">Uptime &amp; Downtime Calculator</span></a>
+            <a href="tools/cooling-load-calculator.html"><span class="nav-link-title">Cooling Load Calculator</span></a>
+          </div>
+        </div>
+      </div>
+      <a href="blog/" class="nav-link">Blog</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="search.html" class="nav-search" data-search-open aria-keyshortcuts="Control+K" title="Search (Ctrl+K)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="nav-search-label">Search</span><kbd class="nav-search-kbd">Ctrl K</kbd></a>
+      <a href="cart.html" class="nav-cart" aria-label="Cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span class="nav-cart-count" data-cart-count hidden>0</span></a>
+      <a href="courses.html" class="btn btn-secondary btn-sm nav-cta">Back to Courses</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="checkout-main-wrap">
+  <div class="container">
+
+    <div class="checkout-header">
+      <h1>Checkout</h1>
+      <p>Choose your seat count and add your contact details. Learner accounts are set up the same day, with logins sent by email.</p>
+    </div>
+
+    <div class="disclosure-banner">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <span id="enrollModeNote"><strong>How enrollment works:</strong> send this request and we reply by email with your order confirmation and payment options (credit card, or purchase order for corporate accounts). Learner logins are emailed once the order is confirmed. Prefer to talk? Call <a href="tel:18664296742" style="color:inherit;text-decoration:underline;">1-866-429-6742</a> or email <a href="mailto:info@hazwoper-osha.com" style="color:inherit;text-decoration:underline;">info@hazwoper-osha.com</a>.</span>
+    </div>
+
+    <!-- SUCCESS CONFIRMATION VIEW (shown after a successful card payment) -->
+    <div id="checkoutSuccessView" class="success-view-card" hidden>
+      <div class="success-icon-wrapper">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h2>Order Confirmed!</h2>
+      <p class="success-lead">Thank you for your purchase. Your payment has been processed successfully.</p>
+      <div class="success-details-card">
+        <div class="success-detail-row"><span>Order Reference:</span><strong id="successOrderId">#---</strong></div>
+        <div class="success-detail-row"><span>Confirmation Email Sent To:</span><strong id="successUserEmail">---</strong></div>
+      </div>
+      <div class="account-notice-callout">
+        <p>Check your email inbox for your receipt and LMS account login details to start your course training immediately.</p>
+      </div>
+      <a href="/#top" class="btn btn-primary btn-lg">Return to Home</a>
+    </div>
+
+    <!-- ENROLLMENT REQUEST VIEW (shown after an enrollment request is composed: bundles, or every order while CHECKOUT_DISABLED is on) -->
+    <div id="requestSentView" class="success-view-card" hidden>
+      <h2>Your Enrollment Request Is Ready</h2>
+      <p class="success-lead">Your email app should have opened with the request below, addressed to info@hazwoper-osha.com. Press send, and our team will reply with your order confirmation and payment options.</p>
+      <p>If your email app didn't open, copy the request below and email it to <a href="mailto:info@hazwoper-osha.com">info@hazwoper-osha.com</a>, or call <a href="tel:18664296742">1-866-429-6742</a>.</p>
+      <pre id="requestSummaryText" class="request-summary-text" tabindex="0"></pre>
+      <div class="hero-ctas request-actions">
+        <button type="button" id="copyRequestBtn" class="btn btn-secondary">Copy Request</button>
+        <a id="reopenEmailLink" href="mailto:info@hazwoper-osha.com" class="btn btn-primary">Open Email Again</a>
+      </div>
+    </div>
+
+    <!-- MAIN CHECKOUT FORM -->
+    <form id="stripeCheckoutForm" class="checkout-grid">
+      <div class="checkout-main">
+        <div class="checkout-section">
+          <h2>Seats &amp; Contact Information</h2>
+          <div class="form-group">
+            <label for="seatCount">Number of learners (seats) <span class="required">*</span></label>
+            <input type="number" id="seatCount" name="seats" class="form-control" required min="1" max="10000" step="1" value="1" inputmode="numeric">
+            <p class="form-hint">Volume pricing applies automatically from 2 seats. Learner names and emails can be added after the order is confirmed.</p>
+          </div>
+          <div class="form-row-group">
+            <div class="form-group">
+              <label for="billingFirstName">First Name <span class="required">*</span></label>
+              <input type="text" id="billingFirstName" name="firstName" class="form-control" required placeholder="First Name">
+            </div>
+            <div class="form-group">
+              <label for="billingLastName">Last Name <span class="required">*</span></label>
+              <input type="text" id="billingLastName" name="lastName" class="form-control" required placeholder="Last Name">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="billingCompany">Company / Organization</label>
+            <input type="text" id="billingCompany" name="company" class="form-control" placeholder="Company Name">
+          </div>
+
+          <div class="form-row-group">
+            <div class="form-group">
+              <label for="billingPhone">Phone <span class="required">*</span></label>
+              <input type="tel" id="billingPhone" name="phone" class="form-control" required placeholder="(555) 000-0000">
+              <div id="phone-error" class="payment-error-alert" style="margin-top:6px;font-size:.82rem;" hidden></div>
+            </div>
+            <div class="form-group">
+              <label for="billingEmail">Email Address <span class="required">*</span></label>
+              <input type="email" id="billingEmail" name="email" class="form-control" required placeholder="you@example.com">
+            </div>
+          </div>
+
+          <div id="billingAddressFields">
+          <div class="form-row-group">
+            <div class="form-group">
+              <label for="billingAddress">Street Address <span class="required">*</span></label>
+              <input type="text" id="billingAddress" name="address" class="form-control" required placeholder="Street address">
+            </div>
+            <div class="form-group">
+              <label for="billingAddress2">Suite, Apt, Building</label>
+              <input type="text" id="billingAddress2" name="address2" class="form-control" placeholder="Apt, Suite, Unit, etc.">
+            </div>
+          </div>
+
+          <div class="form-row-group">
+            <div class="form-group">
+              <label for="billingCity">City <span class="required">*</span></label>
+              <input type="text" id="billingCity" name="city" class="form-control" required placeholder="City">
+            </div>
+            <div class="form-group">
+              <label for="billingState">State <span class="required">*</span></label>
+              <select id="billingState" name="state" class="form-control" required>
+                <option value="">Select a State</option>
+                <option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-group">
+            <div class="form-group">
+              <label for="billingZip">Zip / Postal Code <span class="required">*</span></label>
+              <input type="text" id="billingZip" name="zip" class="form-control" required placeholder="Zip Code">
+            </div>
+            <div class="form-group">
+              <label for="billingCountry">Country <span class="required">*</span></label>
+              <select id="billingCountry" name="country" class="form-control" required>
+                <option value="US" selected>United States</option>
+                <option value="CA">Canada</option>
+              </select>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="checkout-section" id="requestSection">
+          <h2>Notes for Our Team</h2>
+          <div class="form-group">
+            <label for="requestNotes">Anything we should know? (optional)</label>
+            <textarea id="requestNotes" name="notes" class="form-control" rows="3" placeholder="Purchase order number, invoicing contact, deadline, more courses to add, or questions about SCORM or instructor-led delivery"></textarea>
+          </div>
+          <p class="form-hint">No payment is taken on this page, and sending a request doesn't commit you to buy.</p>
+          <div id="request-error" class="payment-error-alert" hidden></div>
+          <button type="submit" id="submitRequestBtn" class="btn btn-primary btn-block btn-pay">Send Enrollment Request</button>
+        </div>
+
+        <div class="checkout-section" id="paymentSection" hidden>
+          <h2>Payment</h2>
+
+          <div class="stripe-card-wrapper">
+            <div id="payment-element"><!-- Stripe Card Element mounts here --></div>
+            <div id="payment-error" class="payment-error-alert" hidden></div>
+          </div>
+
+          <button type="submit" id="submitPaymentBtn" class="btn btn-primary btn-block btn-pay">
+            <span class="btn-text">Place Order</span>
+            <span class="btn-spinner" hidden></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="checkout-sidebar">
+        <div class="order-summary-card">
+          <h2>Order Summary</h2>
+          <div class="summary-line-item">
+            <div class="summary-course-info">
+              <span class="summary-course-name" id="summaryCourseName">Data Center Design Fundamentals</span>
+              <span class="summary-qty" id="summaryCourseQty">Qty: 1</span>
+            </div>
+            <span class="summary-amount" id="summaryCourseAmount">$312.99</span>
+          </div>
+          <p class="summary-includes" id="summaryCourseIncludes" hidden></p>
+          <hr class="summary-divider">
+          <div class="summary-row"><span>Subtotal</span><span id="summarySubtotal">$312.99</span></div>
+          <div class="summary-row" id="summaryDiscountRow" hidden><span id="summaryDiscountLabel">Volume discount</span><span id="summaryDiscount">-$0.00</span></div>
+          <div class="summary-row summary-total"><span>Total</span><span id="summaryTotal">$312.99</span></div>
+
+          <div class="account-notice-callout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            <p>Each learner gets their own login and a certificate of completion for every course they finish. Team managers can track progress and completions from the dashboard.</p>
+          </div>
+        </div>
+      </div>
+    </form>
+
+  </div>
+</main>
+
+<footer class="site-footer site-footer-slim">
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 HAZWOPER-OSHA Training, LLC. All Rights Reserved. &middot; <a href="tel:18664296742" style="color:inherit;">1-866-429-6742</a> &middot; <a href="mailto:info@hazwoper-osha.com" style="color:inherit;">info@hazwoper-osha.com</a></p>
+      <p class="footer-legal-links"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/accessibility.html">Accessibility</a><a href="/privacy.html#choices" data-privacy-choices>Your Privacy Choices</a><a href="https://hazwoper-osha.com/refund-policy" target="_blank" rel="noopener">Refund Policy</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/checkout.js" defer></script>
+
+</body>
+</html>
