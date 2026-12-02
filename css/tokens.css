@@ -1,12 +1,13 @@
 /* ════════════════════════════════════════════════════════════════
    datacentertraining.us — design tokens (remake)
 
-   Direction: a plain, technical reference look. Paper-grey page, ink text,
-   one accent (a deep switchgear green) used sparingly, IBM Plex for type.
+   Direction: a plain, technical reference look. Lavender-grey paper, plum-ink
+   text, one accent (a deep plum violet) used sparingly, IBM Plex for type.
    Rules this file enforces, from the unslop / senior-eye guides:
    - Neutrals are lightly tinted, never pure grey, never #000/#fff grounds.
-   - One accent, roughly a tenth of the screen or less. Near-black is the
-     second emphasis fill, not a second hue. No indigo/violet.
+   - One accent, roughly a tenth of the screen or less. Aubergine ink is the
+     second emphasis fill, not a second hue. The old electric indigo and
+     indigo-to-violet gradient are gone; the purple is deeper and redder.
    - No gradients, glows, or blurred orbs: the old gradient tokens resolve
      to solid fills so every rule that used them goes flat.
    - One corner language (soft-square), no pills next to rectangles.
@@ -15,34 +16,34 @@
    ════════════════════════════════════════════════════════════════ */
 
 :root {
-  /* ── Neutrals (green-grey tint, chroma ≈ 0.01) ── */
-  --bg:        #f3f4f1;   /* page ground */
-  --surface:   #fafbf8;   /* raised fill step (2-3% lighter than the page) */
-  --hover:     #eaece7;   /* row hover: one fill step darker */
-  --text:      #1a2420;   /* primary ink */
-  --text-body: #2c3631;   /* long-form body */
-  --text-2:    #545e58;   /* secondary (~68% toward the page), 6:1 on --bg */
-  --text-3:    #5c6660;   /* captions; kept at WCAG AA for small sizes */
-  --text-4:    #848c87;   /* placeholder / disabled */
-  --faint:     #c6cbc5;   /* index numbers, dividers */
-  --hairline:  rgba(26,36,32,0.11);   /* 1px separator, ~11% of ink */
-  --field:     rgba(26,36,32,0.22);   /* input edge, 3:1 against the page */
+  /* ── Neutrals (violet-grey tint, chroma ≈ 0.01) ── */
+  --bg:        #f4f3f6;   /* page ground */
+  --surface:   #fbfafc;   /* raised fill step (2-3% lighter than the page) */
+  --hover:     #ebe9ef;   /* row hover: one fill step darker */
+  --text:      #1f1a26;   /* primary ink */
+  --text-body: #332d3b;   /* long-form body */
+  --text-2:    #5a5363;   /* secondary (~68% toward the page), 6:1 on --bg */
+  --text-3:    #5e5768;   /* captions; kept at WCAG AA for small sizes */
+  --text-4:    #8a8492;   /* placeholder / disabled */
+  --faint:     #cdc8d3;   /* index numbers, dividers */
+  --hairline:  rgba(31,26,38,0.11);   /* 1px separator, ~11% of ink */
+  --field:     rgba(31,26,38,0.22);   /* input edge, 3:1 against the page */
 
   /* ── Accent: one hue ── */
-  --accent:      #1e6a46;  /* switchgear green: primary action, focus, links */
-  --accent-link: #175638;  /* link text and hover fill */
-  --accent-tint: rgba(30,106,70,0.08);
-  --indigo:      #1a2420;  /* legacy name: now near-black */
-  --x-blue:      #1a2420;
+  --accent:      #6a2fa0;  /* plum violet: primary action, focus, links */
+  --accent-link: #56237f;  /* link text and hover fill */
+  --accent-tint: rgba(106,47,160,0.08);
+  --indigo:      #2a1838;  /* legacy name: aubergine ink */
+  --x-blue:      #1f1a26;
   --heat:        #a8431a;  /* warnings / hazard only */
   --heat-bg:     rgba(168,67,26,0.08);
-  --live:        #2a7d4f;
+  --live:        #2a7d4f;   /* status green, used only for real status */
 
   /* ── Legacy gradient tokens: solid fills now ── */
-  --grad-blue:  #1a2420;
+  --grad-blue:  #2a1838;
   --grad-warm:  #a8431a;
-  --grad-green: #1e6a46;
-  --grad-cta:   #1a2420;   /* CTA bands and the featured bundle: ink, not a gradient */
+  --grad-green: #6a2fa0;
+  --grad-cta:   #2a1838;   /* CTA bands and the featured bundle: aubergine, not a gradient */
 
   /* ── Type ── */
   --font: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -62,9 +63,10 @@
   --sh-panel:   none;
   --sh-lift:    none;
   --sh-cta:     none;
-  --sh-overlay: 0 1px 2px rgba(26,36,32,0.06), 0 8px 24px rgba(26,36,32,0.10);
+  --sh-overlay: 0 1px 2px rgba(31,26,38,0.06), 0 8px 24px rgba(31,26,38,0.10);
 
-  --track:  #dfe2dc;
+  --ink-deep: #2a1838;   /* aubergine: CTA band, featured bundle, menu promo */
+  --track:  #e2dfe7;
 
   /* ── Layout (4px grid) ── */
   --max-read: 720px;
@@ -73,8 +75,8 @@
 }
 
 .glass-chip {
-  background: rgba(250,251,248,0.10);
-  border: 1px solid rgba(250,251,248,0.22);
+  background: rgba(251,250,252,0.10);
+  border: 1px solid rgba(251,250,252,0.22);
 }
 
 @keyframes pulse-dot {

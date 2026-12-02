@@ -663,7 +663,7 @@ html.nav-hidden .glass-nav { transform: translateY(-100%); box-shadow: none; }
 /* Nav collapses earlier than other content — 5 links + phone + CTA + logo need more
    room than the general 680px content breakpoint gives them (they'd otherwise wrap
    mid-word, e.g. "Who It's For" splitting across 3 lines). */
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .main-nav { position: fixed; top: 60px; left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch;
     padding: 12px var(--pad-x) 20px; border-bottom: 1px solid var(--hairline); box-shadow: var(--sh-card);
     display: none; gap: 4px; }
@@ -1520,13 +1520,13 @@ b, strong { font-weight: 600; }
 .btn-secondary { background: transparent; border: 1px solid var(--field); color: var(--text); box-shadow: none; }
 .btn-secondary:hover { background: var(--hover); border-color: var(--text-3); }
 .btn-dark { background: var(--text); color: var(--surface); }
-.btn-dark:hover { background: #0f1613; }
-.btn-outline-light { background: transparent; border: 1px solid rgba(250,251,248,0.35); color: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
-.btn-outline-light:hover { background: rgba(250,251,248,0.08); border-color: var(--surface); }
+.btn-dark:hover { background: var(--ink-deep); }
+.btn-outline-light { background: transparent; border: 1px solid rgba(251,250,252,0.35); color: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.btn-outline-light:hover { background: rgba(251,250,252,0.08); border-color: var(--surface); }
 /* On the light hero the outline button is ink on paper. */
 .hero .btn-outline-light, .hub-hero .btn-outline-light { border-color: var(--field); color: var(--text); }
 .hero .btn-outline-light:hover, .hub-hero .btn-outline-light:hover { background: var(--hover); border-color: var(--text-3); }
-.text-link { font-weight: 500; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(23,86,56,0.35); }
+.text-link { font-weight: 500; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(86,35,127,0.35); }
 .text-link:hover { text-decoration-color: currentColor; }
 @media (max-width: 600px) { .btn, .btn-lg { min-height: 48px; } }
 
@@ -1546,21 +1546,23 @@ div.feature-card h3 { margin-top: 0; }
 .stat-tile { border-top: 1px solid var(--hairline); padding-top: 16px; }
 
 /* ── CTA band: solid ink, left aligned ── */
-.cta-block, .cta-section { background: var(--text); box-shadow: none; border-radius: var(--r-panel); text-align: left; }
+.cta-block, .cta-section { background: var(--ink-deep); box-shadow: none; border-radius: var(--r-panel); text-align: left; }
 .cta-section { border-radius: 0; }
 .cta-block::before, .cta-block::after { content: none; }
 .cta-block h2 { font-weight: 400; font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.01em; color: var(--surface); max-width: 24ch; }
-.cta-block p { margin: 12px 0 0; max-width: 60ch; color: rgba(250,251,248,0.75); font-size: 17px; }
+.cta-block p { margin: 12px 0 0; max-width: 60ch; color: rgba(251,250,252,0.75); font-size: 17px; }
 .cta-block .hero-ctas { justify-content: flex-start; }
 .cta-block .btn-primary { background: var(--surface); color: var(--text); }
-.cta-block .btn-primary:hover { background: #e3e6e0; }
+.cta-block .btn-primary:hover { background: #e9e1f2; }
 .glass-chip { color: var(--surface); }
-.glass-chip:hover { background: rgba(250,251,248,0.08); border-color: var(--surface); }
+.glass-chip:hover { background: rgba(251,250,252,0.08); border-color: var(--surface); }
 
 /* ── Nav ── */
 .glass-nav { background: var(--bg); box-shadow: none; }
 html.nav-hidden .glass-nav { box-shadow: none; }
-.main-nav a.nav-feature, .main-nav a.nav-feature:hover { background: var(--text); box-shadow: none; transform: none; }
+.main-nav a.nav-feature { background: var(--accent); box-shadow: none; transform: none; color: var(--surface); transition: background-color .15s ease; }
+.main-nav a.nav-feature:hover, .main-nav a.nav-feature:focus-visible { background: var(--accent-link); color: var(--surface); transform: none; }
+.nav-feature-kicker { color: rgba(251,250,252,0.78); }
 .nav-feature-title { font-weight: 500; }
 .nav-feature-cta, .nav-link-title { font-weight: 500; }
 .nav-menu { box-shadow: var(--sh-overlay); }
@@ -1569,7 +1571,7 @@ html.nav-hidden .glass-nav { box-shadow: none; }
 .course-hero-eyebrow { background: none; padding: 0; border-radius: 0; margin-bottom: 12px; }
 .course-hero h1 { font-weight: 400; letter-spacing: -0.015em; line-height: 1.1; font-size: clamp(30px, 4.2vw, 48px); }
 .bundle-card { box-shadow: none; border: 1px solid var(--hairline); border-radius: var(--r-card); background: var(--surface); }
-.bundle-card-featured { background: var(--text); box-shadow: none; border-color: var(--text); }
+.bundle-card-featured { background: var(--ink-deep); box-shadow: none; border-color: var(--ink-deep); }
 .bundle-card h2, .bundle-card h3 { font-weight: 500; }
 .bundle-card-hours, .bundle-card-featured .bundle-card-hours { font-weight: 400; }
 .bundle-card-featured .btn-primary { background: var(--surface); color: var(--text); }
@@ -1614,8 +1616,8 @@ code, kbd, .nav-search-kbd, .search-kbd { font-family: var(--mono); }
   *, *::before, *::after { transition-duration: 0s !important; animation: none !important; }
 }
 
-/* The brand mark in ink, so the page keeps one accent hue. */
-.logo-img, .footer-logo img, .site-footer img[src*="logo"] { filter: grayscale(1) brightness(0.32) contrast(1.2); }
+/* The brand mark shifted from the old electric indigo to the plum accent. */
+.logo-img, .footer-logo img, .site-footer img[src*="logo"] { filter: hue-rotate(32deg) saturate(0.72) brightness(0.82); }
 /* Long-form headings: medium weight, not bold. */
 main h2 { font-weight: 500; letter-spacing: -0.01em; }
 main h3 { font-weight: 500; }
@@ -1626,3 +1628,36 @@ main h3 { font-weight: 500; }
 }
 .hero-card-title, .hero-card-sub { text-align: left; }
 .prose h2, .guide-body h2, .legal-page h2 { font-weight: 500; }
+
+/* Top provider bar in aubergine; its link in a light lavender instead of yellow. */
+.provider-trust-bar { background: var(--ink-deep); font-weight: 400; }
+.provider-trust-bar strong { font-weight: 500; }
+.provider-trust-bar a { color: #d8c3f0; font-weight: 500; }
+
+/* Menu: six groups now, so tighten the header and give each menu room. */
+.main-nav { gap: 24px; }
+.nav-trigger { font-size: 15px; font-weight: 500; color: var(--text-2); }
+.nav-trigger.active { font-weight: 500; color: var(--accent-link); }
+.nav-menu { padding: 24px; gap: 8px 24px; border: 1px solid var(--hairline); }
+.nav-menu-3 { grid-template-columns: repeat(3, 220px); }
+.nav-menu-4 { grid-template-columns: repeat(3, 200px) 240px; }
+.main-nav .nav-menu a { padding: 8px 12px; border-radius: var(--r-thumb); transition: background-color .15s ease, color .15s ease; }
+.nav-link-title { font-size: 15px; font-weight: 500; }
+.nav-link-desc { font-size: 13px; font-weight: 400; }
+.nav-menu-label { padding: 4px 12px 8px; }
+.main-nav a.nav-feature { padding: 20px; gap: 8px; border-radius: var(--r-card); }
+.nav-feature-title { font-size: 17px; }
+.nav-feature-text { font-size: 14px; }
+.nav-feature-cta { font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1180px) and (min-width: 1081px) {
+  .main-nav { gap: 18px; }
+  .nav-trigger { font-size: 14px; }
+  .nav-search-kbd { display: none; }
+}
+@media (max-width: 1080px) {
+  .main-nav { background: var(--bg); box-shadow: var(--sh-overlay); }
+  .nav-menu { border: 0; padding: 0 0 12px; box-shadow: none; background: none; }
+  .nav-menu-1, .nav-menu-2, .nav-menu-3, .nav-menu-4 { grid-template-columns: 1fr; }
+  .nav-menu-label { padding: 12px 0 4px; }
+  .main-nav .nav-menu a { padding: 8px 12px 8px 0; }
+}

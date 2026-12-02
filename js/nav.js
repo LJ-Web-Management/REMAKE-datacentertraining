@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function () {
   if (mainNav && !mainNav.classList.contains('nav-js')) {
     mainNav.classList.add('nav-js');
     var items = Array.prototype.slice.call(mainNav.querySelectorAll('.nav-item'));
-    var desktop = window.matchMedia('(min-width: 961px) and (hover: hover)');
+    var desktop = window.matchMedia('(min-width: 1081px) and (hover: hover)');
     var setOpen = function (item, open) {
       item.classList.toggle('open', open);
       item.querySelector('.nav-trigger').setAttribute('aria-expanded', open ? 'true' : 'false');

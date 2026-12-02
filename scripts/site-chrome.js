@@ -35,6 +35,7 @@ function prefixFor(rel) {
 }
 
 function link(P, target) {
+  if (/^(https?:|tel:|mailto:)/.test(target)) return target;
   if (target === '') return P || './';
   if (target.startsWith('#')) return (P || './') + target;
   return P + target;
@@ -48,11 +49,12 @@ function targetFile(target) {
 
 function sectionOf(rel) {
   const p = pagePath(rel);
-  if (/^(courses\.html|courses\/|bundles\.html|who\.html|certifications\.html|faq\.html|checkout\.html|training\/)/.test(p)) return 'training';
-  if (p.startsWith('learn/') || p.startsWith('answers/')) return 'learn';
+  if (p.startsWith('training/')) return 'topics';
+  if (/^(courses\.html|courses\/|bundles\.html|who\.html|checkout\.html|cart\.html|course-request\.html)/.test(p)) return 'training';
+  if (/^(about|contact|certifications|faq|privacy|terms|accessibility|search)\.html|^developers\//.test(p)) return 'company';
+  if (p.startsWith('learn/') || p.startsWith('answers/') || p.startsWith('blog/')) return 'learn';
   if (p.startsWith('careers/')) return 'careers';
   if (p.startsWith('quizzes/') || p.startsWith('tools/')) return 'quizzes';
-  if (p.startsWith('blog/')) return 'blog';
   return '';
 }
 
@@ -60,150 +62,221 @@ function navData(d) {
   const n = d.courses.length;
   const hours = d.courses.reduce((sum, c) => sum + c.duration_hours, 0);
   const save = Math.max(...d.bundles.map((b) => b.savings_percent));
+  const track = (name) => 'courses.html?track=' + encodeURIComponent(name).replace(/%20/g, '+');
   return [
     {
       id: 'training',
       label: 'Courses',
       columns: [
         {
-          label: 'Online Training',
+          label: 'Find a course',
           links: [
-            { href: 'courses.html', title: 'Course Catalog', desc: 'All ' + n + ' self-paced courses' },
-            { href: 'bundles.html', title: 'Course Bundles', desc: 'Role-based bundles, save up to ' + save + '%' },
-            { href: 'who.html', title: 'Courses by Role', desc: 'Find the track for your job' },
-            { href: 'tools/training-plan-builder.html', title: 'Training Plan Builder', desc: 'Build and price a plan in minutes' }
+            { href: 'courses.html', title: 'Course catalog', desc: 'All ' + n + ' self-paced courses' },
+            { href: 'bundles.html', title: 'Bundles', desc: 'Role-based tracks, save up to ' + save + '%' },
+            { href: 'who.html', title: 'Courses by role', desc: 'Find the track for your job' },
+            { href: 'tools/training-plan-builder.html', title: 'Training plan builder', desc: 'Build and price a plan' },
+            { href: 'course-request.html', title: 'Request a course', desc: 'Tell us what is missing' }
           ]
         },
         {
-          label: 'Training by Topic',
+          label: 'By track',
           links: [
-            { href: 'training/', title: 'All Training Programs' },
-            { href: 'training/data-center-technician-training.html', title: 'Data Center Technician Training' },
-            { href: 'training/data-center-electrical-safety-training.html', title: 'Data Center Electrical Safety' },
-            { href: 'training/nfpa-70e-training.html', title: 'NFPA 70E Training' },
-            { href: 'training/osha-electrical-safety-training.html', title: 'OSHA Electrical Safety Training' },
-            { href: 'training/arc-flash-training.html', title: 'Arc Flash Training' },
-            { href: 'training/lockout-tagout-training.html', title: 'Lockout/Tagout Training' },
-            { href: 'training/ups-battery-training.html', title: 'UPS & Battery Training' },
-            { href: 'training/generator-training.html', title: 'Generator Training' },
-            { href: 'training/bms-dcim-training.html', title: 'BMS & DCIM Training' }
+            { href: track('Power & Electrical'), title: 'Power & Electrical' },
+            { href: track('Cooling & Efficiency'), title: 'Cooling & Efficiency' },
+            { href: track('Operations'), title: 'Operations' },
+            { href: track('Security & Compliance'), title: 'Security & Compliance' },
+            { href: track('Design & Planning'), title: 'Design & Planning' },
+            { href: track('Monitoring & Automation'), title: 'Monitoring & Automation' }
           ]
         },
         {
           label: 'Enrolling',
           links: [
-            { href: '#teams', title: 'Team Training', desc: 'Seats, progress tracking, PO billing' },
-            { href: 'certifications.html', title: 'Certificates & Accreditation', desc: 'What your certificate means' },
-            { href: 'faq.html', title: 'FAQ', desc: 'Pricing, access, and policies' }
+            { href: '#teams', title: 'Team training', desc: 'Seats, tracking, PO billing' },
+            { href: 'certifications.html', title: 'Certificates & accreditation', desc: 'What your certificate means' },
+            { href: 'faq.html', title: 'FAQ', desc: 'Pricing, access, policies' },
+            { href: 'cart.html', title: 'Your cart' }
           ]
         }
       ],
       feature: { href: 'bundles.html', kicker: 'Best value', title: 'Complete Data Center Professional Bundle', text: n + ' courses and ' + hours + ' hours of training in one enrollment. Save ' + save + '%.', cta: 'Compare bundles' }
     },
     {
+      id: 'topics',
+      label: 'Training',
+      columns: [
+        {
+          label: 'Electrical safety',
+          links: [
+            { href: 'training/data-center-electrical-safety-training.html', title: 'Electrical safety' },
+            { href: 'training/nfpa-70e-training.html', title: 'NFPA 70E' },
+            { href: 'training/osha-electrical-safety-training.html', title: 'OSHA electrical safety' },
+            { href: 'training/arc-flash-training.html', title: 'Arc flash' },
+            { href: 'training/lockout-tagout-training.html', title: 'Lockout/tagout' },
+            { href: 'training/switchgear-safety-training.html', title: 'Switchgear safety' }
+          ]
+        },
+        {
+          label: 'Critical systems',
+          links: [
+            { href: 'training/ups-battery-training.html', title: 'UPS & battery' },
+            { href: 'training/generator-training.html', title: 'Generators' },
+            { href: 'training/liquid-cooling-training.html', title: 'Liquid cooling' },
+            { href: 'training/refrigeration-safety-training.html', title: 'Refrigeration safety' },
+            { href: 'training/bms-dcim-training.html', title: 'BMS & DCIM' },
+            { href: 'training/building-automation-training.html', title: 'Building automation' }
+          ]
+        },
+        {
+          label: 'Operations & roles',
+          links: [
+            { href: 'training/data-center-technician-training.html', title: 'Technician training' },
+            { href: 'training/data-center-safety-training.html', title: 'Safety training' },
+            { href: 'training/data-center-security-training.html', title: 'Security' },
+            { href: 'training/commissioning-training.html', title: 'Commissioning' },
+            { href: 'training/preventive-maintenance-training.html', title: 'Preventive maintenance' },
+            { href: 'training/business-continuity-training.html', title: 'Business continuity' },
+            { href: 'training/data-center-safety-training-by-location.html', title: 'Safety training by state' }
+          ]
+        }
+      ],
+      feature: { href: 'training/', kicker: 'All topics', title: 'Every training program', text: 'Each topic page shows the courses that cover it, with hours and prices.', cta: 'See all training' }
+    },
+    {
       id: 'learn',
       label: 'Learn',
       columns: [
         {
-          label: 'Start Here',
+          label: 'Start here',
           links: [
-            { href: 'learn/', title: 'Knowledge Center', desc: 'Every guide in one place' },
-            { href: 'learn/what-is-a-data-center.html', title: 'Data Center 101', desc: 'How data centers work' },
-            { href: 'learn/glossary.html', title: 'Glossary', desc: 'Data center terms, A to Z' },
-            { href: 'answers/', title: 'Field Answers', desc: 'Short answers to operator questions' },
-            { href: 'learn/data-center-standards.html', title: 'Standards & Regulations', desc: 'TIA-942, NFPA, OSHA, ASHRAE, ISO' }
+            { href: 'learn/', title: 'Knowledge center', desc: 'Every guide in one place' },
+            { href: 'learn/what-is-a-data-center.html', title: 'Data center 101', desc: 'How data centers work' },
+            { href: 'learn/glossary.html', title: 'Glossary', desc: 'Terms, A to Z' },
+            { href: 'answers/', title: 'Field answers', desc: 'Short answers to operator questions' },
+            { href: 'learn/data-center-standards.html', title: 'Standards & regulations', desc: 'TIA-942, NFPA, OSHA, ASHRAE, ISO' }
           ]
         },
         {
           label: 'Systems',
           links: [
-            { href: 'learn/data-center-power.html', title: 'Power Systems' },
-            { href: 'learn/data-center-cooling.html', title: 'Cooling Systems' },
-            { href: 'learn/data-center-tiers.html', title: 'Tier Levels & Redundancy' },
-            { href: 'learn/energy-efficiency-pue.html', title: 'Energy Efficiency & PUE' },
-            { href: 'learn/ai-data-centers.html', title: 'AI & High-Density Facilities' },
-            { href: 'learn/800-vdc-data-center-safety.html', title: '800 VDC Power Safety' }
+            { href: 'learn/data-center-power.html', title: 'Power systems' },
+            { href: 'learn/data-center-cooling.html', title: 'Cooling systems' },
+            { href: 'learn/data-center-tiers.html', title: 'Tier levels & redundancy' },
+            { href: 'learn/energy-efficiency-pue.html', title: 'Energy efficiency & PUE' },
+            { href: 'learn/ai-data-centers.html', title: 'AI & high-density facilities' },
+            { href: 'learn/800-vdc-data-center-safety.html', title: '800 VDC power safety' }
           ]
         },
         {
           label: 'Operations',
           links: [
-            { href: 'learn/data-center-safety.html', title: 'Safety Guide' },
-            { href: 'learn/data-center-security-compliance.html', title: 'Security & Compliance' },
-            { href: 'learn/data-center-operations.html', title: 'Operations & Maintenance' },
-            { href: 'learn/data-center-commissioning.html', title: 'Commissioning (Levels 1-5)' },
-            { href: 'blog/', title: 'Blog: Field Guidance' }
+            { href: 'learn/data-center-safety.html', title: 'Safety guide' },
+            { href: 'learn/data-center-security-compliance.html', title: 'Security & compliance' },
+            { href: 'learn/data-center-operations.html', title: 'Operations & maintenance' },
+            { href: 'learn/data-center-commissioning.html', title: 'Commissioning (levels 1-5)' }
           ]
         }
-      ]
+      ],
+      feature: { href: 'blog/', kicker: 'Blog', title: 'Field guidance', text: 'Articles on safety, operations, and working in data centers.', cta: 'Read the blog' }
     },
     {
       id: 'careers',
       label: 'Careers',
       columns: [
         {
-          label: 'Get Started',
+          label: 'Get started',
           links: [
-            { href: 'careers/', title: 'Careers Hub', desc: 'Why the industry is hiring' },
-            { href: 'careers/data-center-technician.html', title: 'Data Center Technician', desc: 'The most common way in' },
-            { href: 'careers/entry-level-data-center-jobs.html', title: 'Entry-Level Jobs', desc: 'Roles you can get without experience' },
-            { href: 'careers/how-to-get-into-data-centers.html', title: 'How to Get Into Data Centers', desc: 'A step-by-step starting plan' },
-            { href: 'careers/data-center-technician-salary.html', title: 'Salary Guide', desc: 'What the pay data shows' }
+            { href: 'careers/', title: 'Careers hub', desc: 'Why the industry is hiring' },
+            { href: 'careers/data-center-technician.html', title: 'Data center technician', desc: 'The most common way in' },
+            { href: 'careers/entry-level-data-center-jobs.html', title: 'Entry-level jobs', desc: 'Roles that need no experience' },
+            { href: 'careers/how-to-get-into-data-centers.html', title: 'How to get in', desc: 'A step-by-step plan' },
+            { href: 'careers/data-center-technician-salary.html', title: 'Salary guide', desc: 'What the pay data shows' }
           ]
         },
         {
-          label: 'Jobs & Roles',
+          label: 'Jobs & roles',
           links: [
-            { href: 'careers/data-center-jobs.html', title: 'All Job Roles Explained' },
-            { href: 'careers/data-center-electrician.html', title: 'Data Center Electrician' },
-            { href: 'careers/critical-facilities-technician.html', title: 'Critical Facilities Technician' },
-            { href: 'careers/data-center-engineer.html', title: 'Data Center Engineer' },
-            { href: 'careers/data-center-jobs-by-location.html', title: 'Jobs by Location' },
-            { href: 'careers/hyperscale-data-center-jobs.html', title: 'Big Tech Data Center Jobs' }
+            { href: 'careers/data-center-jobs.html', title: 'All job roles' },
+            { href: 'careers/data-center-electrician.html', title: 'Electrician' },
+            { href: 'careers/critical-facilities-technician.html', title: 'Critical facilities technician' },
+            { href: 'careers/data-center-engineer.html', title: 'Engineer' },
+            { href: 'careers/data-center-jobs-by-location.html', title: 'Jobs by location' },
+            { href: 'careers/hyperscale-data-center-jobs.html', title: 'Big tech data center jobs' }
           ]
         },
         {
-          label: 'Get Hired',
+          label: 'Get hired',
           links: [
-            { href: 'careers/data-center-certifications.html', title: 'Certifications Guide' },
-            { href: 'careers/data-center-apprenticeships.html', title: 'Apprenticeships & Programs' },
-            { href: 'careers/data-center-technician-resume.html', title: 'Resume Guide' },
-            { href: 'careers/interview-questions.html', title: 'Interview Questions' },
-            { href: 'careers/career-changers.html', title: 'Career Changers' }
+            { href: 'careers/data-center-certifications.html', title: 'Certifications guide' },
+            { href: 'careers/data-center-apprenticeships.html', title: 'Apprenticeships' },
+            { href: 'careers/data-center-technician-resume.html', title: 'Resume guide' },
+            { href: 'careers/interview-questions.html', title: 'Interview questions' },
+            { href: 'careers/career-changers.html', title: 'Career changers' }
           ]
         }
       ],
-      feature: { href: 'quizzes/career-quiz.html', kicker: '2-minute quiz', title: 'Which Data Center Career Fits You?', text: 'Answer 10 quick questions and get a matching role and training track.', cta: 'Take the career quiz' }
+      feature: { href: 'quizzes/career-quiz.html', kicker: '2-minute quiz', title: 'Which data center career fits you?', text: 'Answer 10 questions and get a matching role and training track.', cta: 'Take the career quiz' }
     },
     {
       id: 'quizzes',
-      label: 'Quizzes & Tools',
+      label: 'Tools',
       columns: [
         {
-          label: 'Quizzes',
+          label: 'Calculators',
           links: [
-            { href: 'quizzes/', title: 'All Quizzes' },
-            { href: 'quizzes/career-quiz.html', title: 'Career Match Quiz' },
-            { href: 'quizzes/data-center-basics-quiz.html', title: 'Data Center Basics' },
-            { href: 'quizzes/power-electrical-quiz.html', title: 'Power & Electrical' },
-            { href: 'quizzes/cooling-quiz.html', title: 'Cooling & HVAC' },
-            { href: 'quizzes/safety-quiz.html', title: 'Safety' },
-            { href: 'quizzes/security-compliance-quiz.html', title: 'Security & Compliance' },
-            { href: 'quizzes/tiers-design-quiz.html', title: 'Tiers & Design' },
-            { href: 'quizzes/operations-quiz.html', title: 'Operations & Monitoring' }
+            { href: 'tools/', title: 'All tools' },
+            { href: 'tools/training-plan-builder.html', title: 'Training plan builder' },
+            { href: 'tools/pue-calculator.html', title: 'PUE calculator' },
+            { href: 'tools/uptime-calculator.html', title: 'Uptime & downtime' },
+            { href: 'tools/cooling-load-calculator.html', title: 'Cooling load' }
           ]
         },
         {
-          label: 'Tools',
+          label: 'Quizzes',
           links: [
-            { href: 'tools/', title: 'All Tools' },
-            { href: 'tools/training-plan-builder.html', title: 'Training Plan Builder' },
-            { href: 'tools/pue-calculator.html', title: 'PUE Calculator' },
-            { href: 'tools/uptime-calculator.html', title: 'Uptime & Downtime Calculator' },
-            { href: 'tools/cooling-load-calculator.html', title: 'Cooling Load Calculator' }
+            { href: 'quizzes/', title: 'All quizzes' },
+            { href: 'quizzes/career-quiz.html', title: 'Career match' },
+            { href: 'quizzes/data-center-basics-quiz.html', title: 'Data center basics' },
+            { href: 'quizzes/power-electrical-quiz.html', title: 'Power & electrical' },
+            { href: 'quizzes/cooling-quiz.html', title: 'Cooling & HVAC' }
+          ]
+        },
+        {
+          label: 'More quizzes',
+          links: [
+            { href: 'quizzes/safety-quiz.html', title: 'Safety' },
+            { href: 'quizzes/security-compliance-quiz.html', title: 'Security & compliance' },
+            { href: 'quizzes/tiers-design-quiz.html', title: 'Tiers & design' },
+            { href: 'quizzes/operations-quiz.html', title: 'Operations & monitoring' }
           ]
         }
       ]
+    },
+    {
+      id: 'company',
+      label: 'Company',
+      columns: [
+        {
+          label: 'About',
+          links: [
+            { href: 'about.html', title: 'About us', desc: 'Who runs the training' },
+            { href: 'certifications.html', title: 'Accreditation', desc: 'IACET, BBB, reviews' },
+            { href: 'https://hazwoper-osha.com/certificate-verification', title: 'Verify a certificate', desc: 'Check a learner record' },
+            { href: 'https://hazwoper-osha.com/', title: 'HAZWOPER OSHA Training', desc: 'Our parent company' }
+          ]
+        },
+        {
+          label: 'Help',
+          links: [
+            { href: 'contact.html', title: 'Contact us', desc: 'Sales and support' },
+            { href: 'faq.html', title: 'FAQ' },
+            { href: 'https://hazwoper-osha.com/refund-policy', title: 'Refund policy' },
+            { href: 'search.html', title: 'Search the site' },
+            { href: 'developers/', title: 'Developers & AI agents' }
+          ]
+        }
+      ],
+      feature: { href: 'tel:18664296742', kicker: 'Talk to us', title: '1-866-429-6742', text: 'Questions about team enrollment, purchase orders, or which courses fit a role.', cta: 'Call now' }
     }
   ];
 }
@@ -238,10 +311,9 @@ function header(rel, d) {
       '      </div>'
     ].join('\n');
   });
-  const blogCurrent = page === 'blog/index.html' ? ' aria-current="page"' : '';
   const cta = page === 'checkout.html'
-    ? '<a href="' + link(P, 'courses.html') + '" class="btn btn-secondary btn-sm nav-cta">Back to Courses</a>'
-    : '<a href="' + link(P, 'courses.html') + '" class="btn btn-primary btn-sm nav-cta">Courses</a>';
+    ? '<a href="' + link(P, 'courses.html') + '" class="btn btn-secondary btn-sm nav-cta">Back to courses</a>'
+    : '<a href="' + link(P, 'courses.html') + '" class="btn btn-primary btn-sm nav-cta">All courses</a>';
   return [
     '<header class="glass-nav">',
     '  <div class="container nav-inner">',
@@ -251,7 +323,6 @@ function header(rel, d) {
     '',
     '    <nav class="main-nav" id="mainNav" aria-label="Main">',
     groups.join('\n'),
-    '      <a href="' + link(P, 'blog/') + '" class="nav-link' + (section === 'blog' ? ' active' : '') + '"' + blogCurrent + '>Blog</a>',
     '    </nav>',
     '',
     '    <div class="nav-actions">',
