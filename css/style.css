@@ -1416,7 +1416,9 @@ body { overflow-wrap: break-word; }
    - Type: IBM Plex, light display weights, no negative tracking under 24px,
      no letter-spaced uppercase labels, no small bold (max 500 under 24px).
    - No eyebrows, pulsing dots, or badges that show no state.
-   - Headings align with the content under them (left), never centered.
+   - Section heads, single-column heroes, CTA bands, and reading columns are
+     centered on the page. Split layouts (the homepage hero, course, guide,
+     tool, and cart pages) keep their text left, aligned with the columns.
    - Heroes and CTA bands are flat: page ground or solid ink, no gradients,
      no blurred orbs, no gradient text.
    - Icons in tinted tiles removed; link grids are ruled lists.
@@ -1446,23 +1448,27 @@ b, strong { font-weight: 600; }
 .search-hit-type, .search-hit-type[data-type] { background: none; padding: 0; color: var(--text-3); font-size: 12px; }
 .role-picker-result-tag { background: none; padding: 0; font-size: 14px; }
 
-/* ── Section heads: left, aligned with what follows ── */
+/* ── Section heads: centered over the grid, list, or column they introduce ── */
 .section { padding: clamp(48px, 7vw, 96px) 0; }
 .section + .section-alt, .section-alt + .section { border-top: 1px solid var(--hairline); }
 .section-alt { background: var(--bg); }
-.section-head { margin: 0 0 clamp(24px, 4vw, 40px); max-width: 64ch; text-align: left; }
+.section-head { margin: 0 auto clamp(24px, 4vw, 40px); max-width: 64ch; text-align: center; }
 .section-head h1, .section-head h2 {
   margin-top: 0; font-size: clamp(26px, 3.2vw, 36px); font-weight: 400; letter-spacing: -0.01em; line-height: 1.15;
 }
 .section-head p { margin-top: 12px; font-size: 17px; color: var(--text-2); line-height: 1.55; }
-.cta-row { justify-content: flex-start; }
+.cta-row { justify-content: center; }
 
-/* ── Heroes: page ground, ink type, left aligned ── */
+/* ── Heroes: page ground, ink type. The split homepage hero stays left;
+   single-column hub heroes are centered. ── */
 .hero, .hub-hero {
   background: var(--bg); color: var(--text); border-bottom: 1px solid var(--hairline);
-  padding: clamp(48px, 8vw, 96px) 0 clamp(40px, 6vw, 72px); text-align: left;
+  padding: clamp(48px, 8vw, 96px) 0 clamp(40px, 6vw, 72px);
 }
-.hero-inner { align-items: start; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 96px); }
+.hero { text-align: left; }
+.hub-hero { text-align: center; }
+/* The course snapshot sits level with the middle of the copy, not stuck to the top. */
+.hero-inner { align-items: center; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr); gap: clamp(32px, 6vw, 96px); }
 .hero h1, .hub-hero h1 {
   margin: 0; max-width: 18ch; color: var(--text);
   font-size: clamp(36px, 5.4vw, 64px); font-weight: 300; letter-spacing: -0.02em; line-height: 1.04;
@@ -1472,17 +1478,23 @@ b, strong { font-weight: 600; }
   margin: 24px 0 0; max-width: 60ch; color: var(--text-2); font-size: clamp(17px, 1.6vw, 19px); line-height: 1.55;
 }
 .hero p.lede strong { font-weight: 500; color: var(--text); }
-.hero-ctas, .hub-hero .hero-ctas { justify-content: flex-start; margin-top: 32px; }
-.hub-hero .breadcrumb { justify-content: flex-start; color: var(--text-3); }
+.hero-ctas { justify-content: flex-start; margin-top: 32px; }
+.hub-hero .hero-ctas { justify-content: center; margin-top: 32px; }
+.hub-hero .breadcrumb { justify-content: center; color: var(--text-3); }
 .hub-hero .breadcrumb a { color: var(--text-2); }
 .hub-hero .breadcrumb span[aria-current] { color: var(--text); }
-.hub-hero h1, .hub-hero .lede { margin-left: 0; margin-right: 0; }
+.hub-hero h1, .hub-hero .lede { margin-left: auto; margin-right: auto; }
 
 /* Facts under the hero: a quiet line of figures, not a metric strip. */
-.hero-meta, .hub-hero .hero-meta { justify-content: flex-start; gap: 8px 32px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hairline); }
+.hero-meta { justify-content: flex-start; gap: 8px 32px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--hairline); }
+.hub-hero .hero-meta { justify-content: center; }
+/* Four figures make a tidy 2 x 2 block instead of three and a straggler. */
+.hero-meta:has(> li:nth-child(4):last-child) { display: grid; grid-template-columns: repeat(2, max-content); gap: 10px 48px; }
 .hero-meta li { font-size: 14px; color: var(--text-3); }
 .hero-meta strong { display: inline; color: var(--text); font-size: 14px; font-weight: 500; margin-right: 4px; font-variant-numeric: tabular-nums; }
 .hero-links { color: var(--text-3); font-size: 14px; gap: 4px 20px; }
+/* The "Free resources:" label takes its own line so the links stay together on the next. */
+.hero-links-label { flex-basis: 100%; }
 .hero-links a { color: var(--text); font-weight: 400; border-bottom: 1px solid var(--field); }
 .hero-links a:hover { border-bottom-color: var(--text); }
 
@@ -1498,8 +1510,8 @@ b, strong { font-weight: 600; }
 
 /* ── Standards strip: a sentence with links, not floating pills ── */
 .trust-strip { background: var(--bg); padding: 20px 0; }
-.trust-strip-inner { justify-content: flex-start; text-align: left; gap: 8px 16px; font-weight: 400; font-size: 14px; }
-.trust-badges { justify-content: flex-start; gap: 4px 20px; }
+.trust-strip-inner { justify-content: center; text-align: center; gap: 8px 16px; font-weight: 400; font-size: 14px; }
+.trust-badges { justify-content: center; gap: 4px 20px; }
 .badge, .badge:hover {
   background: none; border: 0; box-shadow: none; transform: none; padding: 0; border-radius: 0;
   font-size: 14px; font-weight: 400; color: var(--text); font-family: var(--mono);
@@ -1545,13 +1557,13 @@ div.feature-card h3 { margin-top: 0; }
 .stat-label { font-size: 15px; color: var(--text-2); }
 .stat-tile { border-top: 1px solid var(--hairline); padding-top: 16px; }
 
-/* ── CTA band: solid ink, left aligned ── */
-.cta-block, .cta-section { background: var(--ink-deep); box-shadow: none; border-radius: var(--r-panel); text-align: left; }
+/* ── CTA band: solid ink, centered ── */
+.cta-block, .cta-section { background: var(--ink-deep); box-shadow: none; border-radius: var(--r-panel); text-align: center; }
 .cta-section { border-radius: 0; }
 .cta-block::before, .cta-block::after { content: none; }
-.cta-block h2 { font-weight: 400; font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.01em; color: var(--surface); max-width: 24ch; }
-.cta-block p { margin: 12px 0 0; max-width: 60ch; color: rgba(251,250,252,0.75); font-size: 17px; }
-.cta-block .hero-ctas { justify-content: flex-start; }
+.cta-block h2 { font-weight: 400; font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.01em; color: var(--surface); max-width: 24ch; margin-left: auto; margin-right: auto; }
+.cta-block p { margin: 12px auto 0; max-width: 60ch; color: rgba(251,250,252,0.75); font-size: 17px; }
+.cta-block .hero-ctas { justify-content: center; }
 .cta-block .btn-primary { background: var(--surface); color: var(--text); }
 .cta-block .btn-primary:hover { background: #e9e1f2; }
 .glass-chip { color: var(--surface); }
@@ -1609,7 +1621,8 @@ code, kbd, .nav-search-kbd, .search-kbd { font-family: var(--mono); }
   .hero-card { max-width: none; margin: 0; }
 }
 @media (max-width: 600px) {
-  .hero-meta:has(> li:nth-child(4):last-child) { text-align: left; margin-left: 0; max-width: none; }
+  .hero-meta:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; text-align: left; margin-left: 0; max-width: none; }
+  .hub-hero .hero-meta:has(> li:nth-child(4):last-child) { text-align: center; margin-right: 0; }
   .badge { border-radius: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1621,11 +1634,8 @@ code, kbd, .nav-search-kbd, .search-kbd { font-family: var(--mono); }
 /* Long-form headings: medium weight, not bold. */
 main h2 { font-weight: 500; letter-spacing: -0.01em; }
 main h3 { font-weight: 500; }
-/* Narrow reading columns line up with the page grid instead of floating centered. */
-@media (min-width: 900px) {
-  .section > .container-read { max-width: var(--max-grid); }
-  .section > .container-read > * { max-width: var(--max-read); }
-}
+/* Narrow reading columns (about, FAQ, legal, developer docs, search) sit
+   centered on the page, under their centered section heads. */
 .hero-card-title, .hero-card-sub { text-align: left; }
 .prose h2, .guide-body h2, .legal-page h2 { font-weight: 500; }
 
@@ -1661,3 +1671,52 @@ main h3 { font-weight: 500; }
   .nav-menu-label { padding: 12px 0 4px; }
   .main-nav .nav-menu a { padding: 8px 12px 8px 0; }
 }
+
+/* ════════════════════════════════════════════════════════════════
+   Centering and formatting pass
+   ════════════════════════════════════════════════════════════════ */
+
+/* Featured bundle: its title picked up the global heading ink and vanished
+   into the aubergine card. */
+.bundle-card-featured h2, .bundle-card-featured h3 { color: var(--surface); }
+
+/* Quiz pages (main.quiz-page): the quiz is a centered column, so the
+   breadcrumb, title, and facts line center over it. */
+.quiz-page > .container > .breadcrumb { justify-content: center; }
+.quiz-page .course-hero { text-align: center; }
+.quiz-page .course-hero h1, .quiz-page .course-hero-hook { margin-left: auto; margin-right: auto; }
+.quiz-page .course-pills { justify-content: center; }
+
+/* Empty cart: the heading centers with the empty-state message under it.
+   A cart with items keeps it left, over the list and the order summary. */
+.cart-section:has(.cart-empty:not([hidden])) .breadcrumb { justify-content: center; }
+.cart-section:has(.cart-empty:not([hidden])) .cart-title,
+.cart-section:has(.cart-empty:not([hidden])) .cart-lede { text-align: center; margin-left: auto; margin-right: auto; }
+
+/* 404: the message centers in its column; the search box and links fill it. */
+.not-found .eyebrow, .not-found h1, .not-found-lede, .not-found h2, .not-found-help { text-align: center; }
+.not-found .eyebrow { display: block; }
+.not-found-search input { border-radius: var(--r-pill); }
+
+/* Row labels in the privacy tables sit on the first line of their row,
+   not floating in the middle of a tall row. */
+.standards-table tbody th { vertical-align: top; padding-top: 10px; padding-bottom: 10px; }
+@media (max-width: 640px) { .standards-table tbody th { padding-top: 8px; padding-bottom: 8px; } }
+
+/* Page titles and panel headings use the site's light display weights
+   instead of the leftover bold. */
+.cart-title, .request-title, .legal-page h1, .not-found h1 { font-weight: 400; letter-spacing: -0.015em; }
+.contact-form-title { font-size: clamp(21px, 2.6vw, 26px); font-weight: 500; letter-spacing: -0.01em; }
+.course-main-content h2, .cart-empty h2, .cart-summary h2, .request-sent h2, .not-found h2, .glossary-letter { font-weight: 500; }
+
+/* Course rows inside articles keep ink titles, like every other course list. */
+.prose .course-row .course-main h3 a:not(.btn) { color: inherit; }
+.prose .course-row:hover .course-main h3 a:not(.btn) { color: var(--accent-link); }
+
+/* Search results: type labels share one width so the titles beside them
+   line up in a column. */
+.search-hit-top { align-items: baseline; }
+.search-hit-type, .search-hit-type[data-type] { min-width: 56px; }
+
+/* Centered paragraphs: no single word stranded on the last line. */
+.section-head p, .cta-block p, .hub-hero .lede, .quiz-page .course-hero-hook, .not-found-lede { text-wrap: pretty; }

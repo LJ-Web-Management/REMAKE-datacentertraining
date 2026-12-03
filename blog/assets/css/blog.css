@@ -23,21 +23,23 @@
 /* ============ HERO SECTION ============ */
 .blog-hero {
   margin-bottom: 36px;
+  text-align: center;
 }
 
 .blog-hero .eyebrow {
   display: block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--accent-link);
   margin-bottom: 12px;
 }
 
 .blog-hero h1 {
-  font-size: clamp(28px, 4vw, 44px);
-  letter-spacing: -0.03em;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 400;
+  letter-spacing: -0.015em;
   line-height: 1.12;
   color: var(--text);
   margin: 0 0 12px;
@@ -45,7 +47,8 @@
 
 .blog-hero p {
   color: var(--text-2);
-  margin: 0;
+  margin: 0 auto;
+  text-wrap: pretty;
   font-size: 16px;
   max-width: 640px;
   line-height: 1.65;
@@ -169,18 +172,18 @@
 }
 
 .post-card .post-date {
-  font-size: 11.5px;
-  font-weight: 650;
+  font-size: 13px;
+  font-weight: 500;
   color: var(--accent-link);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  text-transform: none;
+  letter-spacing: 0;
   margin-bottom: 8px;
 }
 
 .post-card h2 {
   margin: 0;
   font-size: 19px;
-  font-weight: 650;
+  font-weight: 500;
   letter-spacing: -0.01em;
   color: var(--text);
   line-height: 1.35;
@@ -294,7 +297,7 @@
   align-items: center;
   gap: 6px;
   margin-bottom: 22px;
-  font-weight: 600;
+  font-weight: 500;
   font-size: 13.5px;
   color: var(--text-2);
   transition: color 0.15s ease;
@@ -305,17 +308,17 @@
 }
 
 .post-header .post-date {
-  font-size: 12px;
-  font-weight: 650;
+  font-size: 14px;
+  font-weight: 500;
   color: var(--accent-link);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  text-transform: none;
+  letter-spacing: 0;
   margin-bottom: 8px;
 }
 
 .post-header h1 {
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-weight: 400;
+  letter-spacing: -0.015em;
   color: var(--text);
   margin: 8px 0 26px;
   font-size: clamp(28px, 3.5vw, 40px);
@@ -368,6 +371,7 @@
 
 .post-content h2 {
   font-size: 24px;
+  font-weight: 500;
 }
 
 .post-content h3 {
@@ -477,8 +481,8 @@
 
 .related-posts h2 {
   font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--text);
   margin: 0 0 18px;
 }
@@ -501,7 +505,7 @@
 .related-grid .post-card h3 {
   margin: 0;
   font-size: 15px;
-  font-weight: 650;
+  font-weight: 500;
   line-height: 1.4;
   color: var(--text);
   transition: color 0.15s ease;
@@ -514,7 +518,7 @@
 .related-all {
   display: inline-block;
   margin-top: 18px;
-  font-weight: 600;
+  font-weight: 500;
   font-size: 14px;
   color: var(--accent-link);
   text-decoration: none;
